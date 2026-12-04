@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://brynious.github.io/osmosfeed/index.html</id>
+    <title>osmos::feed</title>
+    <updated>2026-12-04T09:54:07.757Z</updated>
+    <generator>osmosfeed 1.15.1</generator>
+    <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
+    <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Localize a React App for German-Speaking Users with i18next]]></title>
+        <id>6b120e2e36eb2314b84420d5</id>
+        <link href="https://www.freecodecamp.org/news/localize-react-app-german-i18next/"/>
+        <updated>2026-12-04T00:49:50.000Z</updated>
+        <summary type="html"><![CDATA[If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Deploy Genkit Apps on Cloudflare Workers]]></title>
+        <id>6b119ff79e7a3c1966d84f64</id>
+        <link href="https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/"/>
+        <updated>2026-12-03T16:59:35.000Z</updated>
+        <summary type="html"><![CDATA[Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also]]></summary>
+        <author>
+            <name>Orim Dominic Adah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[translate3d()]]></title>
+        <id>https://css-tricks.com/?page_id=394943</id>
+        <link href="https://css-tricks.com/almanac/functions/t/translate3d/"/>
+        <updated>2026-12-03T16:26:16.000Z</updated>
+        <summary type="html"><![CDATA[The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.
+translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Gabriel Shoyombo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent]]></title>
+        <id>6b118fdc26a8630a01dc18dc</id>
+        <link href="https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/"/>
+        <updated>2026-12-03T15:50:52.000Z</updated>
+        <summary type="html"><![CDATA[An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Math Behind Using LoRA to Fine-Tune LLMs]]></title>
+        <id>6b105e86d822001f7d611b1a</id>
+        <link href="https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/"/>
+        <updated>2026-12-02T18:08:06.000Z</updated>
+        <summary type="html"><![CDATA[If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a]]></summary>
+        <author>
+            <name>Dev J. Shah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Use SQLAlchemy ORM to Work with Databases in Python]]></title>
+        <id>6b1049f4ae28eaa526daa1aa</id>
+        <link href="https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/"/>
+        <updated>2026-12-02T16:40:20.000Z</updated>
+        <summary type="html"><![CDATA[Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje]]></summary>
+        <author>
+            <name>Bala Priya C</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
+        <id>https://css-tricks.com/?p=396152</id>
+        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
+        <updated>2026-12-02T15:03:43.000Z</updated>
+        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
+@font-face {
+  font-family: "NewFont";
+  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
+  font-display: swap;
+  font-weight: 200 700;
+}
+It’s declared on …
+Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[alpha()]]></title>
+        <id>https://css-tricks.com/?page_id=398844</id>
+        <link href="https://css-tricks.com/almanac/functions/a/alpha/"/>
+        <updated>2026-12-01T17:39:54.000Z</updated>
+        <summary type="html"><![CDATA[The CSS alpha() function takes a relative color and adds transparency to it.
+alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Social Engineering Attacks work and How to Defend Against Them]]></title>
+        <id>6b0efd53f95e25e6b6366733</id>
+        <link href="https://www.freecodecamp.org/news/social-engineering-attacks-developers/"/>
+        <updated>2026-12-01T17:01:07.000Z</updated>
+        <summary type="html"><![CDATA[Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Standardize Healthcare Data Using OMOP CDM and PySpark]]></title>
+        <id>6b0ef9214de318dc98dd0ba7</id>
+        <link href="https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/"/>
+        <updated>2026-12-01T16:43:13.000Z</updated>
+        <summary type="html"><![CDATA[Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d]]></summary>
+        <author>
+            <name>Lakshmi Mahabaleshwara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Learn Cybersecurity for Back End Developers]]></title>
+        <id>6b0eec38d8ddb3a3496c77d9</id>
+        <link href="https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/"/>
+        <updated>2026-12-01T15:48:08.000Z</updated>
+        <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
+        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
+        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
+        <updated>2026-12-01T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Secure Password Generator with Python]]></title>
+        <id>6b0e018d2cb66b3df319a012</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/"/>
+        <updated>2026-11-30T23:06:53.000Z</updated>
+        <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
+        <author>
+            <name>Sameer Qaiser</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS]]></title>
+        <id>6b0d8efba84f8b699f29755c</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/"/>
+        <updated>2026-11-30T14:58:03.000Z</updated>
+        <summary type="html"><![CDATA[Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure]]></summary>
+        <author>
+            <name>Abanoub Kerols</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
+        <id>https://css-tricks.com/?p=395601</id>
+        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
+        <updated>2026-11-30T14:51:09.000Z</updated>
+        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
+CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Little Magic In December’s Hustle (2026 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</id>
+        <link href="https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"/>
+        <updated>2026-11-30T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
+        <id>https://css-tricks.com/?p=398761</id>
+        <link href="https://css-tricks.com/using-light-dark-without-getting-caught-out/"/>
+        <updated>2026-11-27T16:01:31.000Z</updated>
+        <summary type="html"><![CDATA[I honestly hadn't thought about "getting caught" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.
+Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
+        <id>https://css-tricks.com/?p=398743</id>
+        <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
+        <updated>2026-11-25T15:32:42.000Z</updated>
+        <summary type="html"><![CDATA[Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.
+We’re going full 2013-meets-2026 with an art-directed piece that …
+RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Style Queries as Conditional Modifiers]]></title>
+        <id>https://css-tricks.com/?p=398126</id>
+        <link href="https://css-tricks.com/css-style-queries-as-conditional-modifiers/"/>
+        <updated>2026-11-25T14:06:34.000Z</updated>
+        <summary type="html"><![CDATA[Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.
+Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Kevin Powell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using Fallbacks for a Robust Front-End]]></title>
+        <id>https://css-tricks.com/?p=396490</id>
+        <link href="https://css-tricks.com/using-frontend-fallbacks/"/>
+        <updated>2026-11-23T14:21:44.000Z</updated>
+        <summary type="html"><![CDATA[It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.
+Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Steve Frenzel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dev Material Archive]]></title>
+        <id>https://css-tricks.com/?p=398239</id>
+        <link href="https://css-tricks.com/dev-material-archive/"/>
+        <updated>2026-11-23T14:18:50.000Z</updated>
+        <summary type="html"><![CDATA[A new resource resurrecting lost web-dev articles and posts:
+This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to 
+…
+Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
+        <id>https://css-tricks.com/?p=397535</id>
+        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
+        <updated>2026-11-20T15:03:47.000Z</updated>
+        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
+The book draws …
+Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[scroll-state()]]></title>
+        <id>https://css-tricks.com/?page_id=397984</id>
+        <link href="https://css-tricks.com/almanac/functions/s/scroll-state/"/>
+        <updated>2026-11-19T14:57:54.000Z</updated>
+        <summary type="html"><![CDATA[The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.
+scroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>John Rhea</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When Everything Has Changed, What Do We Do Next?]]></title>
+        <id>https://css-tricks.com/?p=398054</id>
+        <link href="https://css-tricks.com/when-everything-has-changed/"/>
+        <updated>2026-11-18T14:55:21.000Z</updated>
+        <summary type="html"><![CDATA[It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …
+When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet AI 2027 Conference (Dec 1)]]></title>
+        <id>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</id>
+        <link href="https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"/>
+        <updated>2026-11-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Iris Lješnjanin)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Sped Up The Build: How Can Accessibility Testing Keep Up?]]></title>
+        <id>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</id>
+        <link href="https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"/>
+        <updated>2026-11-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Andrew Chung)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Staggering Scroll-Driven Animations with animation-range-start]]></title>
+        <id>https://css-tricks.com/?p=395816</id>
+        <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
+        <updated>2026-11-16T16:47:05.000Z</updated>
+        <summary type="html"><![CDATA[Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.
+Staggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Lee Meyer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[10 Big Ol’ 2027 Black Friday Deals]]></title>
+        <id>https://css-tricks.com/?p=397800</id>
+        <link href="https://css-tricks.com/2027-front-end-black-friday-deals/"/>
+        <updated>2026-11-13T14:05:24.000Z</updated>
+        <summary type="html"><![CDATA[A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.
+10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond 12 Columns: Designing Layouts With Personality]]></title>
+        <id>https://css-tricks.com/?p=397598</id>
+        <link href="https://css-tricks.com/beyond-12-columns/"/>
+        <updated>2026-11-12T16:06:55.000Z</updated>
+        <summary type="html"><![CDATA[Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.
+Beyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Andy Clarke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Should You Actually Add AI To That? A Four-Question Audit For Product Teams]]></title>
+        <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</id>
+        <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
+        <updated>2026-11-12T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Victor Yocco)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
+        <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
+        <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
+        <updated>2026-11-06T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Paul Boag)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Making Immersive LLM Chat Experiences More Accessible]]></title>
+        <id>https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/</id>
+        <link href="https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/"/>
+        <updated>2026-11-05T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Eric Bailey)</name>
+        </author>
+    </entry>
+</feed>
