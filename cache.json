@@ -1,12 +1,6 @@
 {
   "sources": [
     {
-      "title": "Release notes from osmosfeed",
-      "feedUrl": "https://github.com/osmoscraft/osmosfeed/releases.atom",
-      "siteUrl": "https://github.com/osmoscraft/osmosfeed/releases",
-      "articles": []
-    },
-    {
       "title": "CSS-Tricks",
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
@@ -286,109 +280,1580 @@
       ]
     },
     {
-      "title": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More",
-      "feedUrl": "https://www.freecodecamp.org/news/rss/",
-      "siteUrl": "https://www.freecodecamp.org/news/",
+      "title": "Alex Podelko",
+      "feedUrl": "https://alexanderpodelko.com/blog/feed/",
+      "siteUrl": "https://alexanderpodelko.com/blog",
+      "articles": []
+    },
+    {
+      "title": "Eric Bailey",
+      "feedUrl": "https://ericwbailey.website/feed/feed.xml",
+      "siteUrl": "https://ericwbailey.website/feed/feed.xml",
       "articles": [
         {
-          "id": "6b120e2e36eb2314b84420d5",
-          "author": "Reetain Raina",
-          "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
-          "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
-          "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4496,
-          "title": "How to Localize a React App for German-Speaking Users with i18next",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
+          "id": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
+          "author": null,
+          "description": "This is an article about user preferences. It is also about the larger framework of decisions designers sit inside of when employing them, and the outcomes that they can create.\nI wrote this article because the power dynamics and downstream effects surrounding user preferences is something multiple accessibility practitioners I know are aware of. My, and their thinking about these dynamics and end results is worth being aware of.\nDiscussing the concerns that surround how user preferences are introduced can also be, ahem, counterproductive to healthy working relationships when brought up in the moment. So, I am writing it out here instead for people to read and digest at their own pace.\nWhat are user preferences?\nFor the uninitiated, user preferences are different modes you can set in your …",
+          "link": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": 1540,
+          "title": "User preferences, exclusion, and understanding what you’re deciding",
+          "imageUrl": "https://ericwbailey.website/img/posts/user-preferences-exclusion-and-understanding-what-youre-deciding/share-image-facebook.png"
+        }
+      ]
+    },
+    {
+      "title": "Theresa O’Connor",
+      "feedUrl": "https://tess.oconnor.cx/feed",
+      "siteUrl": "https://tess.oconnor.cx",
+      "articles": []
+    },
+    {
+      "title": "Ahmad Shadeed",
+      "feedUrl": "https://ishadeed.com/feed.xml",
+      "siteUrl": "https://ishadeed.com/",
+      "articles": [
+        {
+          "id": "https://ishadeed.com/article/web-personality/",
+          "author": null,
+          "description": "A look at why websites started to look the same, and how we got here.",
+          "link": "https://ishadeed.com/article/web-personality/",
+          "publishedOn": "2026-11-26T00:00:00.000Z",
+          "wordCount": 5405,
+          "title": "The web is losing its personality",
+          "imageUrl": "https://ishadeed.com/assets/web-personality/thumb.jpg"
         },
         {
-          "id": "6b119ff79e7a3c1966d84f64",
-          "author": "Orim Dominic Adah",
-          "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
-          "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
-          "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4942,
-          "title": "How to Deploy Genkit Apps on Cloudflare Workers",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
+          "id": "https://ishadeed.com/article/beyond-the-viewport/",
+          "author": null,
+          "description": "Why testing for the viewport size isn't enough, and a look at a tool I built to help in solving that.",
+          "link": "https://ishadeed.com/article/beyond-the-viewport/",
+          "publishedOn": "2026-11-05T00:00:00.000Z",
+          "wordCount": 2865,
+          "title": "Beyond the viewport: Introducing Site Seeing",
+          "imageUrl": "https://ishadeed.com/assets/beyond-the-viewport/thumb.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Articles - Amy Hupe",
+      "feedUrl": "https://amyhupe.co.uk/atom.xml",
+      "siteUrl": "https://amyhupe.co.uk/atom.xml",
+      "articles": []
+    },
+    {
+      "title": "Ana Rodrigues",
+      "feedUrl": "https://ohhelloana.blog/feed.xml",
+      "siteUrl": "https://ohhelloana.blog/feed.xml",
+      "articles": [
+        {
+          "id": "https://ohhelloana.blog/i-spared-no-expense/",
+          "author": null,
+          "description": "Earlier this year, Pawel from NN1 Dev Club sent me a message inviting me to do a talk. According to him, the topic was simple: “whatever excites you at the moment”. This invitation came around the time I was having a big girl cry over an article that was going viral, claiming that people like me wouldn’t have a job soon because of AI. I really didn’t want to say no to this opportunity, so I gave myself a mission: build the ideas that had been sitting in my notebooks for years, and do it for no one but me.\nThen I pulled a classic: I submitted a title and description before writing the actual talk. But here we are! I Spared No Expense exists, and it has already made a few appearances: first at NN1 Dev Club, then at the London .NET User Group, and as a five-minute demo at Async in Brighton.\nThe talk is about how two very unserious side projects came about. It also follows my ongoing move away from free tech towards European services, which has had an impact on how I build things... and on my bank account.\nI want to tinker with it, add more ideas and keep working on it. I’d also love to take it to more local communities. If you run an event and this sounds like something your community would enjoy, let me know!\nNext up is a lightning talk version at NDC London, followed by dotnetsheff in March, and I’m genuinely excited about both.\nMandatory selfie with the hands-free microphone that always makes me feel like Britney Spears:",
+          "link": "https://ohhelloana.blog/i-spared-no-expense/",
+          "publishedOn": "2026-11-20T00:00:00.000Z",
+          "wordCount": 1338,
+          "title": "A new talk in my pocket",
+          "imageUrl": "https://ohhelloana.blog/assets/icons/og.png"
+        }
+      ]
+    },
+    {
+      "title": "Andrew Betts",
+      "feedUrl": "https://trib.tv/feed",
+      "siteUrl": "https://trib.tv/",
+      "articles": []
+    },
+    {
+      "title": null,
+      "feedUrl": "https://grayduck.mn/feeds/all.atom.xml",
+      "siteUrl": "https://grayduck.mn/",
+      "articles": []
+    },
+    {
+      "title": "Ben Myers",
+      "feedUrl": "https://benmyers.dev/feed.xml",
+      "siteUrl": "https://benmyers.dev/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Bob Monsour's personal website",
+      "feedUrl": "https://bobmonsour.com/feed.xml",
+      "siteUrl": "https://www.bobmonsour.com/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Bram.us",
+      "feedUrl": "https://www.bram.us/feed/",
+      "siteUrl": "https://www.bram.us",
+      "articles": [
+        {
+          "id": "https://www.bram.us/?p=37027",
+          "author": "Bramus!",
+          "description": "I scratched my own itch (again 😅) and built CodePen Commander — a CLI cdpn command to sync local folders with CodePen 2.0 Pens, deploy them, and manage privacy rules right from the terminal.",
+          "link": "https://www.bram.us/2026/11/19/codepen-commander-cli-tool-cdpn/",
+          "publishedOn": "2026-11-19T22:51:03.000Z",
+          "wordCount": 3928,
+          "title": "CodePen Commander — Sync, serve, and build local CodePen 2.0 Pens straight from the CLI",
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/11/cdpn-cli-hero.png"
+        }
+      ]
+    },
+    {
+      "title": "bkardell.com rss feed",
+      "feedUrl": "https://bkardell.com/blog/feed.rss",
+      "siteUrl": "http://bkardell.com/",
+      "articles": []
+    },
+    {
+      "title": "screenspan.net",
+      "feedUrl": "https://screenspan.net/rss.xml",
+      "siteUrl": "https://screenspan.net/rss.xml",
+      "articles": []
+    },
+    {
+      "title": "Bruce Lawson's  personal site",
+      "feedUrl": "https://brucelawson.co.uk/feed/",
+      "siteUrl": "https://brucelawson.co.uk",
+      "articles": []
+    },
+    {
+      "title": "DEV Community: Burton Smith",
+      "feedUrl": "https://dev.to/feed/stuffbreaker",
+      "siteUrl": "https://dev.to/stuffbreaker",
+      "articles": [
+        {
+          "id": "https://dev.to/stuffbreaker/give-more-dimes-3bmp",
+          "author": "Burton Smith",
+          "description": "When I used to teach martial arts, one of the things we would discuss is the \"warm glow\" effect (or contagious positivity). One of the ways we would reinforce the point was with the 1972 psychology experiment by Alice Isen and Paul Levin involving some loose change and a payphone.\nI know I'm dating myself a little here, but back in the day when we used payphones, after hanging up the phone we always did one thing - check the coin return to see if the phone accidentally returned our money or someone forgot to collect their change.\nThis experiment tapped into that behavior to see what happens when people do find something in there. The test was simple:\nResearchers watched people using public phone booths in shopping malls. For some of the unsuspecting callers, the researchers secretly planted a dime (10¢) in the coin return slot to give them a small, pleasant surprise.\nRight as each person stepped out of the phone booth, an actor working with the researchers walked past and \"accidentally\" dropped a folder full of papers onto the ground.\nRoughly 88% (14 out of 16) of the people who found the coin stopped to help pick up the papers, compared to only 4% (1 out of 25) of the people who did not find a coin.\nMost of us are in an industry where it is our job to look for mistakes or find the shortcomings in others' work, which can make hard to recognize the positives and forget what affect small acts of kindness can have one someone.\nIt's amazing what a minor, trivial boost in happiness can dramatically increase empathy, generosity, and positive social behavior toward strangers. Give more dimes.",
+          "link": "https://dev.to/stuffbreaker/give-more-dimes-3bmp",
+          "publishedOn": "2026-11-26T22:34:08.000Z",
+          "wordCount": 1607,
+          "title": "Give More Dimes",
+          "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyn1cy07e8aqp0r6bgixm.jpg"
         },
         {
-          "id": "6b118fdc26a8630a01dc18dc",
-          "author": "Beau Carnes",
-          "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
-          "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
-          "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1644,
-          "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
-          "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
+          "id": "https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja",
+          "author": "Burton Smith",
+          "description": "Design system icons often appear dozens of times on one screen, and inline SVG can create a separate subtree per instance. For our monochrome icons, CSS masks removed that markup, simplified updates, and made theming across Shadow DOM easier.\nHere's how the approach works, where it scales, and when SVG may still be a better choice.\nOriginally, every one of our icon components resolved to an SVG string. The component parsed the string, cloned an <svg> element, inserted it into its shadow root, and synchronized the node on updates.\nThat meant every icon on the page carried its own SVG subtree. On icon-heavy screens with lots of menus, tables, toolbars, trees, etc., the same small glyph was parsed, cloned, and stored over and over again.\nIt also created a fragile update path that produced rea…",
+          "link": "https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja",
+          "publishedOn": "2026-11-17T12:37:33.000Z",
+          "wordCount": 5546,
+          "title": "Using CSS Masks to Improve Icons in Design Systems",
+          "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq91n3dw3crygzvtdgg9d.png"
+        }
+      ]
+    },
+    {
+      "title": "Chris Coyier",
+      "feedUrl": "https://chriscoyier.net/feed/",
+      "siteUrl": "https://chriscoyier.net",
+      "articles": [
+        {
+          "id": "https://chriscoyier.net/?p=30012",
+          "author": "Chris Coyier",
+          "description": "I was in charge of the mashed potatoes for Thanksgiving. I watched the swearing guy’s advice. I read the New York Times Cooking stuff. I called my mom. I wrote up my own notes. And then I passed what I had to CodePen AI to make a little recipe website, which it was happy to […]",
+          "link": "https://chriscoyier.net/2026/12/02/quick-holiday-project-mashed-potatoes/",
+          "publishedOn": "2026-12-02T21:23:22.000Z",
+          "wordCount": 1157,
+          "title": "Quick Holiday Project: Mashed Potatoes",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvSU1HXzA3NjYtNzY4eDEwMjQuanBlZyIsInR4dCI6IkxpdHRsZSBXZWJzaXRlcyBmb3IgdGhlIEhvbWVWaWV3IiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6IiIsImJsb2dfaWQiOjc0MDc0MjQ4fQ.vQF5YZ2L3xIFPCL8N6hM9_kTHmN-xeXzenFuSohOPvoMQ"
         },
         {
-          "id": "6b105e86d822001f7d611b1a",
-          "author": "Dev J. Shah",
-          "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
-          "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
-          "publishedOn": "2026-12-02T18:08:06.000Z",
-          "wordCount": 4899,
-          "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
+          "id": "https://chriscoyier.net/?p=29997",
+          "author": "Chris Coyier",
+          "description": "I bought the game DragonWood on Marc Grabanski’s recommendation. We had our annual hang out and hike trip recently and this year we invites some extra dudes and their boys. We hiked, we ate, we hung out, and it was great. I saw Marc and his boy brought the game DragonWood, and while I didn’t […]",
+          "link": "https://chriscoyier.net/2026/11/30/quick-holiday-project-dragonwood-rules/",
+          "publishedOn": "2026-11-30T15:13:43.000Z",
+          "wordCount": 1389,
+          "title": "Quick Holiday Project: DragonWood Rules",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvSU1HXzA3NjUtNzY4eDEwMjQuanBlZyIsInR4dCI6Ikp1c3QgQnVpbGQgV2Vic2l0ZXMiLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NzQwNzQyNDh9.R-cIiXoavpgQMl3S5B83xD8mVR7OSxh0GEiRlMTWtUwMQ"
         },
         {
-          "id": "6b1049f4ae28eaa526daa1aa",
-          "author": "Bala Priya C",
-          "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
-          "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
-          "publishedOn": "2026-12-02T16:40:20.000Z",
-          "wordCount": 3198,
-          "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
+          "id": "https://chriscoyier.net/?p=29965",
+          "author": "Chris Coyier",
+          "description": "A DM: Well, thank you! We really did recently launch CodePen AI and WebMCP Support. Who is this person I don’t recognize? Tricia Troth. Never met her. But she’s at OpenAI, eh? And a decent number of followers. That tracks. I feel like there are people like Tricia at companies like OpenAI that aren’t that […]",
+          "link": "https://chriscoyier.net/2026/11/22/the-idiot-files-how-i-let-my-x-account-get-hacked/",
+          "publishedOn": "2026-11-22T20:30:33.000Z",
+          "wordCount": 1377,
+          "title": "The Idiot Files: How I Let My X Account Get Hacked",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJ0eHQiOiJUaGUgSWRpb3QgRmlsZXM6IEhvdyBJIExldCBNeSBYIEFjY291bnQgR2V0IEhhY2tlZCIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo3NDA3NDI0OH0.7xPJ7lisiRLkztEMj7swpYAiy_tUt6mLqejmTrM7cZ0MQ"
         },
         {
-          "id": "6b0efd53f95e25e6b6366733",
-          "author": "Reetain Raina",
-          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
-          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-          "publishedOn": "2026-12-01T17:01:07.000Z",
-          "wordCount": 5403,
-          "title": "How Social Engineering Attacks work and How to Defend Against Them",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
+          "id": "https://chriscoyier.net/?p=29957",
+          "author": "Chris Coyier",
+          "description": "Chris Enns shared in the ShopTalk Show Discord last month a review video for the YoloCam S7. It hit me at the right time, so I pulled the trigger. Here’s a short background. I was using my Canon 5D Mark IV with a 50mm prime lens. Kind of a lot of firepower for a webcam. […]",
+          "link": "https://chriscoyier.net/2026/11/21/yolocam-s7/",
+          "publishedOn": "2026-11-21T17:13:54.000Z",
+          "wordCount": 1476,
+          "title": "YoloCam S7",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvU2NyZWVuc2hvdC0yMDI2LTExLTIxLWF0LTkuMDQuNDctQU0tMTAyNHg2MDEucG5nIiwidHh0IjoiWW9sb0NhbSBTNyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo3NDA3NDI0OH0.MYTbHMuxkpgsUci2ahSqKwiFwVZmOAWn71JIjz_SAOkMQ"
         },
         {
-          "id": "6b0ef9214de318dc98dd0ba7",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
-          "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4567,
-          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
+          "id": "https://chriscoyier.net/?p=29948",
+          "author": "Chris Coyier",
+          "description": "I’m one of those lucky few that was trying to get on an airplane on Friday evening, November 13th. Just for my own memories and whatnot, I thought I’d write up my journey. I was visiting friends in Wichita, Kansas. My flight back home to the Redmond, Oregon, airport was that Friday at 3:37pm. Naturally, […]",
+          "link": "https://chriscoyier.net/2026/11/18/ground-stoppage-1825-15/",
+          "publishedOn": "2026-11-19T01:43:04.000Z",
+          "wordCount": 1398,
+          "title": "Ground Stoppage: $1,825.15",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvcGV4ZWxzLXBob3RvLTMwMjIwNzI4LTEwMjR4NjgzLmpwZWciLCJ0eHQiOiJib29vb29vb29vb28iLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NzQwNzQyNDh9.O_g-o1b42k5bM05wMsEylDqNW8d3OM4B14JphWcvJasMQ"
         },
         {
-          "id": "6b0eec38d8ddb3a3496c77d9",
-          "author": "Beau Carnes",
-          "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
-          "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
-          "publishedOn": "2026-12-01T15:48:08.000Z",
-          "wordCount": 1616,
-          "title": "Learn Cybersecurity for Back End Developers",
-          "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
+          "id": "https://chriscoyier.net/?p=29903",
+          "author": "Chris Coyier",
+          "description": "I had my little Smashburgers in Bend website on Astro on Cloudflare Pages. While I 💜 both of those things, CodePen hosting is more than capable, and that’s obviously extremely fun and satisfying for me. I had the Smashburgers site on Astro way back when because they supported multi-page view transitions in a really nice […]",
+          "link": "https://chriscoyier.net/2026/11/06/got-them-little-side-projects-moved-to-codepen-hosting/",
+          "publishedOn": "2026-11-06T23:42:31.000Z",
+          "wordCount": 1220,
+          "title": "Got Them Little Side Projects Moved to CodePen Hosting",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvU2NyZWVuc2hvdC0yMDI2LTExLTA2LWF0LTMuNDIuMDItUE0tMTAyNHg3MzIucG5nIiwidHh0IjoiR290IFRoZW0gTGl0dGxlIFNpZGUgUHJvamVjdHMgTW92ZWQgdG8gQ29kZVBlbiBIb3N0aW5nIiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6ImhrLWdyb3Rlc2siLCJibG9nX2lkIjo3NDA3NDI0OH0.O4R4zR7hwJs_1kHccQV0-y_fF6Mqc26uKS7LqEr4RbgMQ"
+        }
+      ]
+    },
+    {
+      "title": "daverupert.com",
+      "feedUrl": "https://daverupert.com/atom.xml",
+      "siteUrl": "https://daverupert.com",
+      "articles": [
+        {
+          "id": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
+          "author": null,
+          "description": "There’s a community standard out there called Conventional Commit for structured git-commit messages. If you don’t know about it already, it recommends a strict type(scope?): description format for describing a code change in a repo.\nA normal git commit history might look like this:\n> git log --oneline\n\n9d30ff6 fix typo\n3062496 oops\nd0b38ad shit\nb5f8df7 redesign site\n\nThat’s all well and good, but lacks a bit of structure and detail for a big project with lots of contributors. That’s where Conventional Commit comes in. Instead of a git-commit message like add login page, it might look like this:\nfeat: add user login endpoint\n\nOr you can “scope” it to a particular section of your application:\nfeat(auth): add user login endpoint\n\nThere’s even a ! flag to signal a breaking change to your cowo…",
+          "link": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
+          "publishedOn": "2026-11-13T16:55:00.000Z",
+          "wordCount": 2076,
+          "title": "Conventional Commit rules everything around me",
+          "imageUrl": null
         },
         {
-          "id": "6b0e018d2cb66b3df319a012",
-          "author": "Sameer Qaiser",
-          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
-          "publishedOn": "2026-11-30T23:06:53.000Z",
-          "wordCount": 2187,
-          "title": "How to Build a Secure Password Generator with Python",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
+          "id": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
+          "author": null,
+          "description": "Have you ever wanted to display all variants of a Button next to each other in your Storybook like your designer did in Figma? But then you come to a screeching halt when you realize :hover, :active, :focus don’t work without user-interaction? Blergh. Whatever can we do?\nI got nerd-sniped by this problem in the ShopTalk Discord when Nils said he was trying to build a simple state machine demo for his components. A handful of immediate options came to my head:\nStyle states using .is-hover utility classes (à la SMACSS)\nCreate a system of [data-state=\"hover\"] attributes and copy over styles\nBuild some over-the-top Playwright-based screenshot contraption\nEach of those approaches has trade-offs for me. I don’t want to ship extra component styles or manage duplicate global styles. And if I’m bui…",
+          "link": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
+          "publishedOn": "2026-11-06T15:50:00.000Z",
+          "wordCount": 1924,
+          "title": "Pseudo-pseudo-classes for maximum interactive demos!",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "dbushell.com (blog)",
+      "feedUrl": "https://dbushell.com/rss.xml",
+      "siteUrl": "https://dbushell.com/blog/",
+      "articles": [
+        {
+          "id": "https://dbushell.com/2026/11/30/no-javascript-november-challenge/",
+          "author": null,
+          "description": "For the entire month of November I blocked JavaScript by default in my web browser. The idea of “Noscript November”† came to me when I had to dismiss one of the Beeb’s incessant nag modals for the umpteenth time that day. Dear BBC: no I won’t sign up, but thank you accessibility team for a wonderful […]",
+          "link": "https://dbushell.com/2026/11/30/no-javascript-november-challenge/",
+          "publishedOn": "2026-11-30T15:00:00.000Z",
+          "wordCount": 3172,
+          "title": "Noscript November challenge",
+          "imageUrl": "https://dbushell.com/images/articles/2026-11-30-no-javascript-november-challenge.png"
         },
         {
-          "id": "6b0d8efba84f8b699f29755c",
-          "author": "Abanoub Kerols",
-          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
-          "publishedOn": "2026-11-30T14:58:03.000Z",
-          "wordCount": 16358,
-          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
+          "id": "https://dbushell.com/2026/11/25/web-industry/",
+          "author": null,
+          "description": "I’ve been drafting my personal “year in review” and one topic stood out as needing its own follow-up. So let’s get that out of the way! Twenty twenty six, what an uneventful year, eh? That’s sarcasm. The entire year has been nothing but incessant chatbot addicts toking their token pipes and […]",
+          "link": "https://dbushell.com/2026/11/25/web-industry/",
+          "publishedOn": "2026-11-25T10:00:00.000Z",
+          "wordCount": 2641,
+          "title": "The year the web industry gave up",
+          "imageUrl": "https://dbushell.com/images/articles/2026-11-25-web-industry.png"
+        },
+        {
+          "id": "https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/",
+          "author": null,
+          "description": "I have to hand it to Andreas Kling’s chatbot, it really got the vibes just right with the Ladybird web browser. I honestly didn’t think a chatbot was capable of slopping out a renderer of this quality. I was wrong to discriminate against chatbots. […]",
+          "link": "https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/",
+          "publishedOn": "2026-11-24T10:00:00.000Z",
+          "wordCount": 2097,
+          "title": "Ladybird is freakin’ awesome!",
+          "imageUrl": "https://dbushell.com/images/articles/2026-11-24-ladybird-is-freakin-awesome.png"
+        },
+        {
+          "id": "https://dbushell.com/2026/11/19/we-dont-need-chatbots/",
+          "author": null,
+          "description": "“You’ve been working hard, why not take a weekend vacation!” Your chatbot says, after a 72 hour unattended session. It says that New York is nice this time of year. You ask it to book the cheapest flights. Half the airlines respond with a 429 code because your residential IP is part of five botnets. […]",
+          "link": "https://dbushell.com/2026/11/19/we-dont-need-chatbots/",
+          "publishedOn": "2026-11-19T15:00:00.000Z",
+          "wordCount": 2899,
+          "title": "Where we’re going, we don’t need chatbots",
+          "imageUrl": "https://dbushell.com/images/articles/2026-11-19-we-dont-need-chatbots.png"
+        },
+        {
+          "id": "https://dbushell.com/2026/11/16/visited-links/",
+          "author": null,
+          "description": "A few weeks ago Kev Quirk asked: Do you use :visited on links? — and I said to myself: No! I don’t use visited links… but why don’t I use visited links? TL;DR: I’ve gone and styled visited links, and they’re purple. Blue and purple I did a cursory five minutes of research and found Wikipedia still […]",
+          "link": "https://dbushell.com/2026/11/16/visited-links/",
+          "publishedOn": "2026-11-16T15:00:00.000Z",
+          "wordCount": 2377,
+          "title": "Visited links are purple",
+          "imageUrl": "https://dbushell.com/images/articles/2026-11-16-visited-links.png"
+        },
+        {
+          "id": "https://dbushell.com/2026/11/15/RSS010/",
+          "author": null,
+          "description": "This is an RSS-only post, thank you for subscribing :) My RSS-only posts have a permalink for those who prefer reading from my website. That link is hidden and unindexed. URLs can be linked to but in the spirit of “RSS Club” I’d prefer if my RSS-only posts were only linked to from other RSS-only […]",
+          "link": "https://dbushell.com/2026/11/15/RSS010/",
+          "publishedOn": "2026-11-15T15:00:00.000Z",
+          "wordCount": 2667,
+          "title": "RSS Club #010: Chatbots",
+          "imageUrl": "https://dbushell.com/assets/images/ogimage.png"
+        },
+        {
+          "id": "https://dbushell.com/2026/11/09/dark-mode/",
+          "author": null,
+          "description": "Apple invented dark mode again! They’re calling the new feature Adaptive Dark Mode™. I’m learning that other browsers already had a similar feature. I assumed people relied on add-ons like Dark Reader (and millions do). Regardless, pushing what is effectively an accessibility option to the forefront […]",
+          "link": "https://dbushell.com/2026/11/09/dark-mode/",
+          "publishedOn": "2026-11-09T15:00:00.000Z",
+          "wordCount": 2671,
+          "title": "I was wrong about dark mode",
+          "imageUrl": "https://dbushell.com/images/articles/2026-11-09-dark-mode.png"
+        }
+      ]
+    },
+    {
+      "title": "Emery Blogger",
+      "feedUrl": "https://emeryblogger.wordpress.com/feed/",
+      "siteUrl": "https://emeryblogger.wordpress.com",
+      "articles": []
+    },
+    {
+      "title": "Blog @ Erwin Hofman",
+      "feedUrl": "https://www.erwinhofman.com/rss.xml",
+      "siteUrl": "https://www.erwinhofman.com/blog/",
+      "articles": []
+    },
+    {
+      "title": "Tech Notes",
+      "feedUrl": "https://neugierig.org/software/blog/atom.xml",
+      "siteUrl": "https://neugierig.org/software/blog/",
+      "articles": []
+    },
+    {
+      "title": "Go Make Things",
+      "feedUrl": "https://gomakethings.com/feed/index.xml",
+      "siteUrl": "https://gomakethings.com/articles",
+      "articles": [
+        {
+          "id": "https://gomakethings.com/articles/show-them-the-lie/",
+          "author": null,
+          "description": "Lately, I’ve been hearing more in leftist media about the idea of solidarity with people want to harm you or people you care about but are actually victims of the same oppressive systems you are.\nThere’s basically two schools of thought…\n Show no quarter. Punch all Nazis. The only path to victory is class solidarity.  I believe in class solidarity, but also in punching Nazis and not tolerating intolerance.",
+          "link": "https://gomakethings.com/articles/show-them-the-lie/",
+          "publishedOn": "2026-11-29T14:30:00.000Z",
+          "wordCount": 6591,
+          "title": "Show them the lie",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
+          "id": "https://gomakethings.com/articles/gardening-updates-for-november-2026/",
+          "author": null,
+          "description": "I’ve been doing a lot of digital gardening this week!\n I added content to the guides on Anarchy and Anti-Work (they had previously been placeholders). I wrote guides on the ResizeObserver and MutationObserver APIs. I made some small updates to the Array Methods guide, and removed the standalone guide on Array.prototype.slice().  Enjoy!",
+          "link": "https://gomakethings.com/articles/gardening-updates-for-november-2026/",
+          "publishedOn": "2026-11-20T14:30:00.000Z",
+          "wordCount": 5911,
+          "title": "Gardening updates for November 2026",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
+          "id": "https://gomakethings.com/articles/yes-i-want-to-pay-for-that/",
+          "author": null,
+          "description": "My last psychiatrist was terrible.\nBefore every session, you fill out a form talking about how you’re feeling and so on as a way to evaluate whether or not your ADHD meds are working properly. For months, I’d invariably mention something about feeling pretty shitty about the political climate: ICE kidnapping people, trans folks having their very right to exist attacked, and so on.\nIn our session, she’d always ask me, without fail:",
+          "link": "https://gomakethings.com/articles/yes-i-want-to-pay-for-that/",
+          "publishedOn": "2026-11-19T14:30:00.000Z",
+          "wordCount": 6428,
+          "title": "Yes, I want to pay for that",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
+          "id": "https://gomakethings.com/articles/life-after-coding/",
+          "author": null,
+          "description": "Lately, I’ve been giving a lot of thought to what I would do if I wasn’t a web developer.\nIt’s not the first time I’ve thought about this, but the way AI is negatively affecting every aspect of our industry has pushed it top-of-mind again for me.\nI’m not alone, either.\nI posted about this in a handful of online communities I’m in, and so many developers are struggling with these same feelings.",
+          "link": "https://gomakethings.com/articles/life-after-coding/",
+          "publishedOn": "2026-11-18T14:30:00.000Z",
+          "wordCount": 6180,
+          "title": "Life after coding",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
+          "id": "https://gomakethings.com/articles/wasting-time/",
+          "author": null,
+          "description": "I saw this on one of the social sites the other day, but I can’t remember which (or who shared it)…\n “Wasting time” might be one of the strangest accusations we’ve ever invented. Apparently you can waste 2:00 p.m. by sitting under a tree doing nothing.\nThe afternoon was going to pass either way. The Earth was going to rotate either way. But because you didn’t convert those hours into money, errands or improvement, we decided the time itself was wasted.",
+          "link": "https://gomakethings.com/articles/wasting-time/",
+          "publishedOn": "2026-11-17T14:30:00.000Z",
+          "wordCount": 5976,
+          "title": "Wasting Time",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
+          "id": "https://gomakethings.com/articles/for-and-against/",
+          "author": null,
+          "description": "Yesterday, good internet friend Baldur Bjarnason shared a series of shorts he made on why he doesn’t use generative AI, and it got me thinking about how much of my career has spent being against things.\nEarly in my career, I was for web performance and accessibility and building cool things.\nBut as JavaScript frameworks became increasingly ubiquitous, we saw the things I was for start to degrade rapidly. Sites got slower and harder to use.",
+          "link": "https://gomakethings.com/articles/for-and-against/",
+          "publishedOn": "2026-11-11T14:30:00.000Z",
+          "wordCount": 6238,
+          "title": "For and against",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        }
+      ]
+    },
+    {
+      "title": "Heather Buchel",
+      "feedUrl": "https://heather-buchel.com/feed/feed.xml",
+      "siteUrl": "https://heather-buchel.com/feed/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Ilya Grigorik",
+      "feedUrl": "https://ilya.grigorik.com/essays/rss/",
+      "siteUrl": "https://ilya.grigorik.com/",
+      "articles": []
+    },
+    {
+      "title": "jakelazaroff.com",
+      "feedUrl": "https://jakelazaroff.com/rss.xml",
+      "siteUrl": "https://jakelazaroff.com/",
+      "articles": []
+    },
+    {
+      "title": "James Garbutt",
+      "feedUrl": "https://43081j.com/feed.xml",
+      "siteUrl": "https://43081j.com/",
+      "articles": []
+    },
+    {
+      "title": "🤓Jecelyn Yeen 🤓",
+      "feedUrl": "https://jec.fish/index.xml",
+      "siteUrl": "https://jec.fish/index.xml",
+      "articles": []
+    },
+    {
+      "title": "Joyee Cheung's Blog",
+      "feedUrl": "https://joyeecheung.github.io/blog/atom.xml",
+      "siteUrl": "https://joyeecheung.github.io/blog/atom.xml",
+      "articles": []
+    },
+    {
+      "title": "Karolina Szczur",
+      "feedUrl": "https://karolinaszczur.com/feed/feed.xml",
+      "siteUrl": "https://karolinaszczur.com/feed/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Kevin Farrugia",
+      "feedUrl": "https://imkev.dev/feed",
+      "siteUrl": "https://imkev.dev/",
+      "articles": []
+    },
+    {
+      "title": "Lea Verou’s blog",
+      "feedUrl": "https://lea.verou.me/feed.xml",
+      "siteUrl": "https://lea.verou.me/feed.xml",
+      "articles": [
+        {
+          "id": "https://lea.verou.me/blog/2026/nudeps/",
+          "author": null,
+          "description": "The goal is light-build, not no-build\nYou npm install a package (e.g. vue), you write import { createApp } from \"vue\", and it works — as long as there is a bundler in between.\nWithout one, the browser has no idea what \"vue\" is: it only understands URLs, and node_modules/ was never meant to be deployed.\nSo even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.\nBut bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:\nthings that work fine in the browser can break in the build.\nEarlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.\n…",
+          "link": "https://lea.verou.me/blog/2026/nudeps/",
+          "publishedOn": "2026-11-19T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Nudeps: bundler-like imports, none of the baggage",
+          "imageUrl": null
+        },
+        {
+          "id": "https://lea.verou.me/blog/2026/tag/",
+          "author": null,
+          "description": "Group photo of the W3C TAG in July 2022 with me to the left of Sir Tim Berners-Lee (inventor of the Web and TAG chair emeritus).\nPhoto credit: Dan Appelquist\nI had the great honor of being elected to the TAG by the W3C membership in 2020 and again in 2022, serving two terms from 2021 to 2025.\nAfter a two-year break, this year I’m running to return, thanks to Google, Microsoft, and OpenJS Foundation pooling resources to make it possible. 💙\nThe W3C Technical Architecture Group (TAG) is the Working Group that ensures that Web Platform technologies are usable and follow consistent design principles, whether they are created inside or outside W3C. It advocates for the needs of everyone who uses the Web and everyone who works on the Web.\nIf you work for a company that is a W3C Member, please co…",
+          "link": "https://lea.verou.me/blog/2026/tag/",
+          "publishedOn": "2026-11-11T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Candidate Statement for the 2026 W3C TAG Election",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "tink",
+      "feedUrl": "https://tink.uk/feed.xml",
+      "siteUrl": "https://tink.uk",
+      "articles": []
+    },
+    {
+      "title": "Posts on Lucas Pardue - Bits && Pieces",
+      "feedUrl": "https://lucaspardue.com/post/index.xml",
+      "siteUrl": "https://lucaspardue.com/post/",
+      "articles": []
+    },
+    {
+      "title": "Manuel Matuzović - Blog",
+      "feedUrl": "https://www.matuzo.at/feed.xml",
+      "siteUrl": "https://matuzo.at/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Marc-Antoine Ruel's website",
+      "feedUrl": "https://maruel.ca/index.xml",
+      "siteUrl": "https://maruel.ca/",
+      "articles": []
+    },
+    {
+      "title": "These Yaks Ain't Gonna Shave Themselves",
+      "feedUrl": "https://polotek.net/index.xml",
+      "siteUrl": "https://polotek.net/",
+      "articles": []
+    },
+    {
+      "title": "Mark Nottingham",
+      "feedUrl": "https://mnot.net/blog/index.atom",
+      "siteUrl": "https://mnot.net/blog/",
+      "articles": []
+    },
+    {
+      "title": "Marvin Hagemeister",
+      "feedUrl": "https://marvinh.dev/feed.xml",
+      "siteUrl": null,
+      "articles": [
+        {
+          "id": "https://marvinh.dev/blog/bike-computer/",
+          "author": null,
+          "description": "Modern bike computers are exposed to all elements and have to function under extreme conditions. Whether it's heat, cold or heavy rain, they are expected to perform flawlessly. And they are packed with features too: Route navigation via GPS, lights, tracking your current gear (for electronic groupsets) and lots of athlete sensor data like heart rate, power data (sometimes left + right leg individually), cadence and much more.\nNaturally, this piqued my curiosity because all of that has one thing in common: It consumes energy! How efficient can you make that? A bike computer has limited battery and there are cyclists who sometimes ride days through remote areas without power. This must come with crazy optimizations on both the software and hardware level.\n\n  Bike computer connected to a rada…",
+          "link": "https://marvinh.dev/blog/bike-computer/",
+          "publishedOn": "2026-11-10T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Building a bike computer from scratch",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Matthew Somerville",
+      "feedUrl": "https://dracos.co.uk/feed/",
+      "siteUrl": "https://dracos.co.uk/",
+      "articles": [
+        {
+          "id": "https://dracos.co.uk/wrote/iphone-everything-is-a-web-app/",
+          "author": null,
+          "description": "Can things not just work nicely for a sustained period of time",
+          "link": "https://dracos.co.uk/wrote/iphone-everything-is-a-web-app/",
+          "publishedOn": "2026-11-20T08:41:00.000Z",
+          "wordCount": 340,
+          "title": "On iPhone, everything is a web app, or is it?",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "firt.dev",
+      "feedUrl": "https://firt.dev/feed/feed.xml",
+      "siteUrl": "https://firt.dev/feed/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "moh_kohn",
+      "feedUrl": "https://mohkohn.co.uk/rss.xml",
+      "siteUrl": "https://mohkohn.co.uk/",
+      "articles": []
+    },
+    {
+      "title": "Monica Dinculescu",
+      "feedUrl": "https://meowni.ca/atom.xml",
+      "siteUrl": "https://meowni.ca/atom.xml",
+      "articles": []
+    },
+    {
+      "title": "Aerotwist Blog",
+      "feedUrl": "https://aerotwist.com/blog/feed/",
+      "siteUrl": "https://aerotwist.com/",
+      "articles": []
+    },
+    {
+      "title": "puru's blog",
+      "feedUrl": "https://puruvj.dev/rss.xml",
+      "siteUrl": "https://puruvj.dev/writing",
+      "articles": []
+    },
+    {
+      "title": "remy sharp's b:log",
+      "feedUrl": "https://remysharp.com/feed.xml",
+      "siteUrl": "https://remysharp.com",
+      "articles": [
+        {
+          "id": "on-ffconf-2026",
+          "author": null,
+          "description": "It's been two weeks since the latest FFConf and I've been busy to the point that I've not had a huge amount of time to let it all sink in.\nAt the after-party often people ask are we glad now it's all done, but there's always the last 5% to be done after the event - and it's all critical. Admittedly that split is more like 1:5 between me and Julie - Julie has some of the last payments to make (speakers), sorting out dates for 2027 and a number of other bits that I'm hidden from.\nDue to timing, it was also Julie's birthday on Wednesday and I returned to work on Thursday, so I can see why I've not had a huge amount of time to reflect.\nThat all said, let's have a go.",
+          "link": "https://remysharp.com/2026/11/27/on-ffconf-2026",
+          "publishedOn": "2026-11-27T00:00:00.000Z",
+          "wordCount": 1734,
+          "title": "On FFConf 2026 [blog]",
+          "imageUrl": "https://remysharp.com/images/ffconf-speakers-2026.avif"
+        },
+        {
+          "id": "2026-11-26-b2e11563",
+          "author": null,
+          "description": "Simon points an LLM to create every variation of ways a select box can be styled - because (and I'd agree), Chrome's select box is ugly.\nThis is the kind of tedium that LLMs should be used for (though I wonder if it could, or would have been created using code pre-LLM era… 🤷).\nI'll be pinching that style and adding to my mini bank of CSS tweaks - Lea's outline trick being another one.\nOriginal link: simonwillison.net/[…]/select-styling",
+          "link": "https://remysharp.com/links/2026-11-26-b2e11563",
+          "publishedOn": "2026-11-26T10:08:25.000Z",
+          "wordCount": 620,
+          "title": "Select Styling Specimens [link]",
+          "imageUrl": null
+        },
+        {
+          "id": "2026-11-19-493a0242",
+          "author": null,
+          "description": "This is a really good bit of writing (and reading). I'm not a huge fan of the animations, partly because they are constantly jittery, but also because there was some jankiness when being forced to scroll to the next part - BUT it did slow down how I read it and let me sit with the thoughts longer.\nI particularly liked:\n\nOur job is to know the rule cold, and then break it on purpose, in public, with a reason.\n\nHard agree on this particular point.\nI also enjoyed how it didn't try to argue for or against AI but to talk think about our (human) role today and acknowledge that this is a working draft that can, should and will change even after 6 months.\nOriginal link: www.human-md.ai",
+          "link": "https://remysharp.com/links/2026-11-19-493a0242",
+          "publishedOn": "2026-11-19T13:08:45.000Z",
+          "wordCount": 675,
+          "title": "HUMAN.md by Briana (Mazzio) May [link]",
+          "imageUrl": null
+        },
+        {
+          "id": "yesteryear",
+          "author": null,
+          "description": "Excellent psychological thriller.\nI really enjoyed this book from debut author Caro Claire Burke - reading it on holiday over 5 days, probably not the \"ideal\" holiday read though - it's heavy stuff.\nFollowing the character of Natalie - who from the first few chapters I really quickly disliked their entire ethos. But it's never as simple as a horrible person, and we're able to look under the surface of what made this Tradwife and the impact on her life.\nThe story is split between two times where Natalie is in the modern world and one that's very much not the modern world (where activities include washing clothes takes the entire day and leave her hands completely numb).\nIt's hard to talk about the details of the story without giving too much up about the arc of the story - which I don't want to give away.\nI will say that it's brilliantly written and the characters are wonderfully complicated and flawed, and the Natalie character is written as complex without being compromising.\nThe content is hard work, and if like me you're not a fan of the Tradwife movement and what it really represents in society, the payoff is worthwhile.",
+          "link": "https://remysharp.com/books/2026/yesteryear",
+          "publishedOn": "2026-11-05T00:00:00.000Z",
+          "wordCount": 946,
+          "title": "Yesteryear [book]",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Richard MacManus",
+      "feedUrl": "https://ricmac.org/feed/",
+      "siteUrl": "https://ricmac.org/",
+      "articles": [
+        {
+          "id": "https://ricmac.org/?p=10006762",
+          "author": "Richard MacManus",
+          "description": "Why I redesigned my personal website using a classic ReadWriteWeb theme from 2009. Also, how I used Claude to do this.\nThe post Redesign Notes: ReadWriteWeb Theme & Using Claude appeared first on Richard MacManus.",
+          "link": "https://ricmac.org/2026/11/26/redesign-notes-readwriteweb-theme-using-claude/",
+          "publishedOn": "2026-11-26T12:15:57.000Z",
+          "wordCount": 3010,
+          "title": "Redesign Notes: ReadWriteWeb Theme & Using Claude",
+          "imageUrl": "https://ricmac.org/wp-content/uploads/2026/11/rww-theme-1280x720-1.png"
+        }
+      ]
+    },
+    {
+      "title": "Webventures",
+      "feedUrl": "https://webventures.rejh.nl/feed.xml",
+      "siteUrl": "https://webventures.rejh.nlfeed.xml",
+      "articles": []
+    },
+    {
+      "title": "Sarah Higley",
+      "feedUrl": "https://sarahmhigley.com/feed.xml",
+      "siteUrl": "https://sarahmhigley.com/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Sara Joy",
+      "feedUrl": "https://sarajoy.dev/rss.xml",
+      "siteUrl": "https://sarajoy.dev/",
+      "articles": []
+    },
+    {
+      "title": "Sara Soueidan — UI developer",
+      "feedUrl": "https://www.sarasoueidan.com/blog/index.xml",
+      "siteUrl": "https://www.sarasoueidan.com/blog/index.xml",
+      "articles": [
+        {
+          "id": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
+          "author": null,
+          "description": "What do you usually think about when you think about focus indicators? Probably outlines? Maybe borders and background color changes, too? That’s what I would normally think about.\nWhen we talk about focus indicators, the discussion usually revolves around outlines, borders, and maybe background color changes, because these styles for focus indicators are universal—you can modify these properties on all focusable elements in a similar manner. You may even design one universal outline that would apply to all the focusable elements on a page and call it a day.\nBut there’s another, more context-specific focus indicator that is not as widely included in the discussion: the caret.\nWhen you tab your way through a page to a text input field, the browser, by default, usually shows two focus indica…",
+          "link": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
+          "publishedOn": "2026-11-16T00:00:00.000Z",
+          "wordCount": 6075,
+          "title": "The CSS caret-* properties and custom caret accessibility",
+          "imageUrl": "https://sarasoueidan.com/og.png"
+        }
+      ]
+    },
+    {
+      "title": "Scott Hanselman's Blog",
+      "feedUrl": "http://feeds.hanselman.com/ScottHanselman",
+      "siteUrl": "https://www.hanselman.com/blog/",
+      "articles": []
+    },
+    {
+      "title": null,
+      "feedUrl": "https://serena.nz/feed.xml",
+      "siteUrl": "https://serena.nz",
+      "articles": []
+    },
+    {
+      "title": "Sia Karamalegos | Blog",
+      "feedUrl": "https://sia.codes/feed/feed.xml",
+      "siteUrl": "https://sia.codes/feed/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "localghost",
+      "feedUrl": "https://localghost.dev/feed.xml",
+      "siteUrl": "https://localghost.dev/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Stefan Judis Web Development",
+      "feedUrl": "https://www.stefanjudis.com/rss.xml",
+      "siteUrl": "https://www.stefanjudis.com/rss.xml",
+      "articles": [
+        {
+          "id": "https://www.stefanjudis.com/blog/web-weekly-204/",
+          "author": null,
+          "description": "Guten Tag! Guten Tag! 👋\n\nHave you heard of CSS mixins? Are you interested in using the interestfor attribute? And are you annoyed by Apple's iOS monopoly and would like things to change?\nTurn on the Web Weekly tune and find some answers below. Enjoy!\n::: song by=\"David\" title=\"Ryan Beatty - Phantom\" youtube=\"h5jxwuMbuTY\"\nIt's a smooth Elton John-esque modern easy listening song.\n:::\nDo you want to share your favorite song with the Web Weekly community? Hit reply; there are six more songs left in the queue.\nIf you enjoy Web Weekly, share it with your friends and family.\n🦋 Bluesky\n🐘 Mastodon\n💼 LinkedIn\nA quick \"repost\" really helps this indie newsletter out. Thank you! ❤️\n\n      \n          \nSponsored\nThe AI assistant that never clocks out (and doesn’t live on your laptop)\n\nAI agents are …",
+          "link": "https://www.stefanjudis.com/blog/web-weekly-204/",
+          "publishedOn": "2026-11-29T23:00:00.000Z",
+          "wordCount": null,
+          "title": "Web Weekly #204 (#blogPost)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.stefanjudis.com/blog/web-weekly-203/",
+          "author": null,
+          "description": "Guten Tag! Guten Tag! 👋\n\nAre you ready to use scroll-driven animations now that they work in every browser? Do you know what scroll-target-group does? And do you know of good places to discover fancy fonts?\nTurn on the Web Weekly tune and find some answers below. Enjoy!\n::: song by=\"Gab\" title=\"Katy Hurt - Unfinished Business\" youtube=\"3simw2b2ctM\"\nIt’s one of my favorite songs and I think it’ll be a nice vibe for a coffee and css catchup. :)\n:::\nDo you want to share your favorite song with the Web Weekly community? Hit reply; there's only one more song left in the queue. 😱\nYou might know that I'm no font person, but here are some fancy fonts I came across recently.\nAllo is a new open-source font and I really like the look of it. It's a variable font coming with controllable weight, roun…",
+          "link": "https://www.stefanjudis.com/blog/web-weekly-203/",
+          "publishedOn": "2026-11-22T23:00:00.000Z",
+          "wordCount": null,
+          "title": "Web Weekly #203 (#blogPost)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.stefanjudis.com/blog/web-weekly-202/",
+          "author": null,
+          "description": "Guten Tag! Guten Tag! 👋\n\nHave you heard that ariaNotify is now baseline newly available? And do you wonder if JPEG XL is better than AVIF? And what's your take on Safari's new adaptive dark mode?\nTurn on the Web Weekly tune and find some answers below. Enjoy!\n::: song by=\"Pablo\" title=\"Modeselektor - Sónar Festival 2026\" youtube=\"tXzWwMk-0Ak\"\nI love Modeselektor, an iteration of Apparat as Moderat, and this trippy one long hour concert at Sónar is energizing.\n:::\nDo you want to share your favorite song with the Web Weekly community? Hit reply; there are two more songs left in the queue.\nDeno and Astro joined Cloudflare. Nuxt and Svelte belong to Vercel. Tailwind and Remix joined Shopify. Anthropic acquired Bun, and OpenAI got the people from Pierre Computer Company (I'm just calling them …",
+          "link": "https://www.stefanjudis.com/blog/web-weekly-202/",
+          "publishedOn": "2026-11-19T23:00:00.000Z",
+          "wordCount": null,
+          "title": "Web Weekly #202 (#blogPost)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.stefanjudis.com/blog/knowember-2026/",
+          "author": null,
+          "description": "I discovered Robert's knowember page and thing it's a lovely idea. So here we go!\nA photo\n\nThis year I discovered a new love for long distance cycling and participated in multiple 200km+ events. The photo was taken on the way to this year's Berlin bike marathon. If you're into video bike content, here's the tour of me and my friends on YouTube.\nWhere in the world I blog from\n\nI'm based in Berlin, Germany. I've been living here for almost twenty years and don't see myself living anywhere else.\nWhat my blog is mostly about\n\nThis blog used to be heavily focused on tech and Frontend topics but with the current changes in the industry I might open it up for any topic I feel like writing about.\nAnd that's it. Short and sweet. As mentioned above, Robert’s responsible for Knowember and you can check more posts on his site.\n\n\n          \n          \n            Reply to Stefan",
+          "link": "https://www.stefanjudis.com/blog/knowember-2026/",
+          "publishedOn": "2026-11-19T23:00:00.000Z",
+          "wordCount": 1748,
+          "title": "Knowember 2026 (#blogPost)",
+          "imageUrl": "https://res.cloudinary.com/dfcwuxv3l/image/upload/w_1280,h_669,c_fill,q_auto,f_auto/w_900,c_fit,co_rgb:232129,g_south_west,x_70,y_160,l_text:oswald_84_bold_line_spacing_-34:Knowember%202026/w_900,c_fit,co_rgb:232129,g_north_west,x_70,y_540,l_text:ubuntu_38:%40stefanjudis/stefan-judis-website/social-image-with-new-dude"
+        }
+      ]
+    },
+    {
+      "title": "Stephanie Eckles",
+      "feedUrl": "https://thinkdobecreate.com/feed/",
+      "siteUrl": "https://thinkdobecreate.com/feed/",
+      "articles": []
+    },
+    {
+      "title": "Blogccasion",
+      "feedUrl": "https://blog.tomayac.com/feed/feed.xml",
+      "siteUrl": "https://blog.tomayac.com/feed/feed.xml",
+      "articles": [
+        {
+          "id": "https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/",
+          "author": null,
+          "description": "I'm but a mere immigrant in Spain 🇪🇸—albeit, I guess, a mostly welcome one, as they throw the Beckham law at me and call me an expat—but as such, I can't vote in the #29N elections. If you can, please do your best in the #Elecciones29N and keep us on track toward a world with climate action, renter protection, immigration friendliness, calling out injustice, and, with greetings from the German #FCKAfD movement: #FCKVox. ¡Gracias!\nThis post appeared first on https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/.",
+          "link": "https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/",
+          "publishedOn": "2026-11-29T10:55:43.000Z",
+          "wordCount": null,
+          "title": "On the 2026 general elections in Spain",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Tiger Oakes",
+      "feedUrl": "https://tigeroakes.com/posts/rss.xml",
+      "siteUrl": "https://tigeroakes.com/",
+      "articles": []
+    },
+    {
+      "title": "Timo Tijhof",
+      "feedUrl": "https://timotijhof.net/feed/",
+      "siteUrl": "https://timotijhof.net",
+      "articles": []
+    },
+    {
+      "title": "Tom Loosemore",
+      "feedUrl": "https://loosemore.com/feed/",
+      "siteUrl": "https://loosemore.com",
+      "articles": [
+        {
+          "id": "http://loosemore.com/?p=648",
+          "author": "Tom Loosemore",
+          "description": "“Meta has committed to a voluntary monitoring and reporting scheme with the ICO to ensure we can scrutinise the technology, the user experience and feedback as it is developing.” The Information Commission’s Office will receive ‘voluntary’ insight from Meta into Muse‘s UK launch. The UK regulators seem to understand the potential significance of personal AI […]",
+          "link": "https://loosemore.com/2026/11/25/ai-agents-a-new-dimension-of-disintermediation/",
+          "publishedOn": "2026-11-25T10:05:50.000Z",
+          "wordCount": 3379,
+          "title": "AI agents: a new dimension of disintermediation",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/38292.png"
+        },
+        {
+          "id": "http://loosemore.com/?p=645",
+          "author": "Tom Loosemore",
+          "description": "The voice techies at ElevenLabs are claiming they have a magic answer to AI agents calling up public services and causing agentic flooding. Public services can either ‘block all agents’, or use clever tech like theirs to ‘increase capacity’. That’s both a false binary, and ignores the biggest issue completely. Agentic flooding is a problem […]",
+          "link": "https://loosemore.com/2026/11/23/agentic-flooding-will-be-a-policy-crisis-not-just-a-capacity-crunch/",
+          "publishedOn": "2026-11-23T12:48:28.000Z",
+          "wordCount": 3206,
+          "title": "Agentic flooding will be a policy crisis, not just a capacity crunch.",
+          "imageUrl": null
+        },
+        {
+          "id": "http://loosemore.com/?p=638",
+          "author": "Tom Loosemore",
+          "description": "I’m sad but not surprised to learn that the wonderful folk at Democracy Club have had to put some constraints on the use of their awesome election data API. This is to stop bulk data scraper bots from overwhelming their whole service. There’s no point publishing open data if shitty bots take down your whole […]",
+          "link": "https://loosemore.com/2026/11/20/on-democracy-club-having-to-block-bots/",
+          "publishedOn": "2026-11-20T11:56:46.000Z",
+          "wordCount": 3269,
+          "title": "On Democracy Club having to block bots",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-20-at-11.55.56.png"
+        },
+        {
+          "id": "http://loosemore.com/?p=626",
+          "author": "Tom Loosemore",
+          "description": "From 1 May 2026* you can appeal if your landlord tries to increase your rent. A tribunal then determines the fair rent. I think the intent behind this policy is pretty admirable. I also think it’s doomed in its current form. AI Agents like Meta’s Muse will make it unsustainable for taxpayers and landlords alike. […]",
+          "link": "https://loosemore.com/2026/11/19/why-the-governments-flagship-rent-policy-wont-survive-contact-with-ai/",
+          "publishedOn": "2026-11-19T11:31:14.000Z",
+          "wordCount": 3842,
+          "title": "Why the Government’s flagship rent policy won’t survive contact with AI",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-19-at-11.17.19.png"
+        },
+        {
+          "id": "http://loosemore.com/?p=621",
+          "author": "Tom Loosemore",
+          "description": "The four main UK digital regulators* jointly published an fascinating open letter yesterday about personal AI agents such as Meta’s Muse. It warns those who have launched or are about to launch AI agents in the UK (aka all the big tech players) that they should first talk to regulators “early and openly”. “Some firms […]",
+          "link": "https://loosemore.com/2026/11/17/latest-agentic-score-regulators-2-0-government/",
+          "publishedOn": "2026-11-17T09:58:19.000Z",
+          "wordCount": 3410,
+          "title": "Latest Agentic Score: Regulators 2 – 0 Government",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-17-at-10.22.03.png"
+        },
+        {
+          "id": "http://loosemore.com/?p=617",
+          "author": "Tom Loosemore",
+          "description": "Meta’s Muse announced yesterday that it would now be able to phone US businesses on behalf of its paid subscribers. AI Agents like Muse will limit their impact to your online services. They have the potential to vastly increase demand across telephony too. And who’s to say that it’s not a reasonable adjustment for a […]",
+          "link": "https://loosemore.com/2026/11/16/ai-agents-hit-the-phones/",
+          "publishedOn": "2026-11-16T12:57:07.000Z",
+          "wordCount": 3241,
+          "title": "AI Agents Hit The Phones",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/muse-screengrab-cream.png"
+        },
+        {
+          "id": "http://loosemore.com/?p=609",
+          "author": "Tom Loosemore",
+          "description": "Dame Antonia Romeo’s lecture at the LSE last Tuesday made the case for rewiring the state. Her big idea is small Frontier Teams inside departments, with an explicit licence to reimagine how public services are designed and operated, including the internal processes behind them, rather than just automating the tasks they already do. I know […]",
+          "link": "https://loosemore.com/2026/11/13/what-the-cabinet-secretarys-new-frontier-teams-will-need/",
+          "publishedOn": "2026-11-13T11:03:32.000Z",
+          "wordCount": 4149,
+          "title": "What the Cabinet Secretary’s new Frontier Teams will need",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-13-at-11.05.01.png"
+        },
+        {
+          "id": "http://loosemore.com/?p=598",
+          "author": "Tom Loosemore",
+          "description": "I’ve recently been playing with a bunch of personal AI agents such as Meta’s Muse, Claude’s Duet, Instinct and Openclaw. I’m learning a lot about how they tend to behave, both from the perspective of a user, but also as a service owner via my WhenIsBins.com agentic testbed. For example, I’ve written code so WhenIsBins […]",
+          "link": "https://loosemore.com/2026/11/09/user-research-with-ai-agents-to-disprove-a-hypothesis/",
+          "publishedOn": "2026-11-09T12:49:14.000Z",
+          "wordCount": 3784,
+          "title": "User research with AI Agents to disprove a hypothesis",
+          "imageUrl": "https://s0.wp.com/i/blank.jpg?m=1383295312i"
+        },
+        {
+          "id": "http://loosemore.com/?p=589",
+          "author": "Tom Loosemore",
+          "description": "I’ve been playing with a preview of Duet, Claude’s forthcoming personal agent. It’s positioned as being focused on work-related stuff, but of course I asked it about bin collections. I then had a chat with it about how it had found the data. Gratifyingly, it used the WhenIsBins connector which I’d add to Claude’s Connector […]",
+          "link": "https://loosemore.com/2026/11/06/duet-is-a-polite-agent/",
+          "publishedOn": "2026-11-06T09:13:22.000Z",
+          "wordCount": 3260,
+          "title": "Duet is a polite agent",
+          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/29912.png"
+        }
+      ]
+    },
+    {
+      "title": "Coder's Block",
+      "feedUrl": "https://codersblock.com/rss.xml",
+      "siteUrl": "https://codersblock.com",
+      "articles": []
+    },
+    {
+      "title": "Yoav's blog thing",
+      "feedUrl": "https://blog.yoav.ws/feed/feed.xml",
+      "siteUrl": "https://blog.yoav.ws/feed/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "Zach Leatherman",
+      "feedUrl": "https://www.zachleat.com/web/feed/",
+      "siteUrl": "https://www.zachleat.com/web/feed/atom.xml",
+      "articles": [
+        {
+          "id": "https://www.zachleat.com/web/npm-audit-report/",
+          "author": null,
+          "description": "Meaningful Audits are Important\nLook at these two npm audit outputs generated this morning and tell me which project is more secure:\n$ npm audit\n# uh… 521 lines of vulnerability reports truncated\n78 vulnerabilities (7 low, 23 moderate, 46 high, 2 critical)\n$ npm audit\nfound 0 vulnerabilities\nWhich project is more secure? The one with 0 vulnerabilities, right? Not necessarily!\nThe former was created from a fresh create-gatsby command to make a Gatsby project. The latter was created from a fresh create-next-app to create a Next.js project (defaults selected for both).\nSpicy take incoming: both Next.js and Gatsby have similarly egregious security footprints but Next sweeps their vulnerability reports under the rug.\nDependency Hide and Seek\nnext (v16.4.6 at time of writing) bypasses node_modul…",
+          "link": "https://www.zachleat.com/web/npm-audit-report/",
+          "publishedOn": "2026-11-24T06:00:00.000Z",
+          "wordCount": null,
+          "title": "Your Tools are Hiding npm Audits from You",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Cassidy Williams",
+      "feedUrl": "https://cassidoo.co/rss.xml",
+      "siteUrl": "https://cassidoo.co/",
+      "articles": [
+        {
+          "id": "https://cassidoo.co/post/social-media-timers/",
+          "author": null,
+          "description": "I made a resolution this year to actually obey my app limits on my phone... and it went well!",
+          "link": "https://cassidoo.co/post/social-media-timers/",
+          "publishedOn": "2026-12-03T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Taming my social media habits in 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/books-for-3-year-old/",
+          "author": null,
+          "description": "My kids love these books, and might be a good fit for the kids in your life, too!",
+          "link": "https://cassidoo.co/post/books-for-3-year-old/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Books my 3-year-old loves",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/watches-2026/",
+          "author": null,
+          "description": "I use multiple watches for multiple reasons, and it's been an interesting experiment.",
+          "link": "https://cassidoo.co/post/watches-2026/",
+          "publishedOn": "2026-12-01T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Regular watches vs. Apple Watch vs. Pebble Watch",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/dying-indies/",
+          "author": null,
+          "description": "So many startups and products are shutting down, seemingly all at once. There's a few reasons why that could be.",
+          "link": "https://cassidoo.co/post/dying-indies/",
+          "publishedOn": "2026-11-17T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Why are all the indie-friendly products dying at the same time?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/kakuro-zone-game/",
+          "author": null,
+          "description": "I built a printable, mobile-friendly kakuro number logic game!",
+          "link": "https://cassidoo.co/post/kakuro-zone-game/",
+          "publishedOn": "2026-11-14T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Building Kakuro Zone",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/writing-to-me-with-ai/",
+          "author": null,
+          "description": "I'm getting a whole lot of generated messages lately, and I think we have to do better!",
+          "link": "https://cassidoo.co/post/writing-to-me-with-ai/",
+          "publishedOn": "2026-11-13T05:16:45.000Z",
+          "wordCount": null,
+          "title": "Writing to me with AI",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/hacking-samsung-tv-screen/",
+          "author": null,
+          "description": "I used Nathan Clark's CleanFrame project to make my 2021 Samsung TV work and feel better!",
+          "link": "https://cassidoo.co/post/hacking-samsung-tv-screen/",
+          "publishedOn": "2026-11-08T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Hacking a new home screen for my Samsung TV",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Citation Needed",
+      "feedUrl": "https://www.citationneeded.news/rss/",
+      "siteUrl": "https://www.citationneeded.news/",
+      "articles": [
+        {
+          "id": "6b0e351dbfe0f805d55b5664",
+          "author": "Molly White",
+          "description": "AI Financial borrowed against nearly all its WLFI tokens on a lending platform co-founded by a World Liberty Financial executive. Now the loan is in trouble.",
+          "link": "https://www.citationneeded.news/ai-financial-dolomite-concrete/",
+          "publishedOn": "2026-12-01T14:31:59.000Z",
+          "wordCount": null,
+          "title": "Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders",
+          "imageUrl": null
+        },
+        {
+          "id": "6b0b2cfebfe0f805d55ae68a",
+          "author": "Molly White",
+          "description": "To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.",
+          "link": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+          "publishedOn": "2026-11-29T01:34:00.000Z",
+          "wordCount": null,
+          "title": "Trump’s crypto company scrambles to save a loan backed by its own token",
+          "imageUrl": null
+        },
+        {
+          "id": "6b03593abfe0f805d55a7500",
+          "author": "Molly White",
+          "description": "After a blue wave, the “crypto president” can’t save bitcoin’s price, Washington is bracing for subpoenas, and a Trump-linked company distances itself",
+          "link": "https://www.citationneeded.news/issue-112/",
+          "publishedOn": "2026-11-24T17:05:51.000Z",
+          "wordCount": null,
+          "title": "Issue 112 – We have a lot of advisers",
+          "imageUrl": null
+        },
+        {
+          "id": "6af3948adddabae29b4f6f47",
+          "author": "Molly White",
+          "description": "Crypto and AI super PACs went undefeated in races they were always going to win. In competitive ones, most of their money backed losers.",
+          "link": "https://www.citationneeded.news/crypto-ai-lost-the-midterms/",
+          "publishedOn": "2026-11-13T14:51:39.000Z",
+          "wordCount": null,
+          "title": "How crypto and AI lost the midterms, and why they say they didn’t",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Colton Voege",
+      "feedUrl": "https://colton.dev/feed/feed.xml",
+      "siteUrl": "https://colton.dev/feed/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "eieio.games",
+      "feedUrl": "https://eieio.games/feed.xml",
+      "siteUrl": "https://eieio.games",
+      "articles": []
+    },
+    {
+      "title": "Infrequently Noted",
+      "feedUrl": "https://infrequently.org/feed/",
+      "siteUrl": "https://infrequently.org/feed/feed.xml",
+      "articles": [
+        {
+          "id": "https://infrequently.org/2026/11/app-stores-pwas-and-corruption/",
+          "author": null,
+          "description": "While I'm not shy about my pro-democracy, anti-authoritarian politics, this blog has kept to a more technical lane, veering into policy only out of necessity. As the scale of the web's setbacks at the hands of proprietary forces became clear, it became urgent to explain them and raise the alarm. But politics are inescapable now; the abuses inherent in centralised control of native app platforms aren't just enabling violent repression on foreign shores, but threaten the democracy I call home.\nNot coincidentally, the same forces have driven up prices for consumers and businesses. The control demanded by app stores has served to excuse insufficient platform security while concentrating wealth to a shocking degree, warping public policy along the way.\nThe moral outrages of ICE are just the lat…",
+          "link": "https://infrequently.org/2026/11/app-stores-pwas-and-corruption/",
+          "publishedOn": "2026-11-08T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Corruption Is A Cost-of-Living Issue: App Store Edition",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Joel Hawksley",
+      "feedUrl": "https://hawksley.org/feed.xml",
+      "siteUrl": "https://hawksley.org/",
+      "articles": []
+    },
+    {
+      "title": "Julia Evans",
+      "feedUrl": "https://jvns.ca/atom.xml",
+      "siteUrl": "https://jvns.ca/atom.xml",
+      "articles": []
+    },
+    {
+      "title": "Lucy McPhail's blog",
+      "feedUrl": "https://lucymcphail.com/atom.xml",
+      "siteUrl": "https://lucymcphail.com",
+      "articles": []
+    },
+    {
+      "title": "samwho.dev",
+      "feedUrl": "https://samwho.dev/rss.xml",
+      "siteUrl": "https://samwho.dev/rss.xml",
+      "articles": []
+    },
+    {
+      "title": "xkcd.com",
+      "feedUrl": "https://xkcd.com/atom.xml",
+      "siteUrl": "https://xkcd.com/",
+      "articles": [
+        {
+          "id": "https://store.xkcd.com/",
+          "author": null,
+          "description": "<a href=\"https://store.xkcd.com/\"><img src=\"https://imgs.xkcd.com/store_news/news_back.png\" srcset=\"https://imgs.xkcd.com/store_news/news_back_2x.png 2x\" alt=\"The xkcd store is back, with shirts, stickers, and posters for sale.\" title=\"xkcd store news\" /></ a>",
+          "link": "https://store.xkcd.com/",
+          "publishedOn": "2026-12-03T00:00:00.000Z",
+          "wordCount": null,
+          "title": "the xkcd store is back",
+          "imageUrl": null
+        },
+        {
+          "id": "https://xkcd.com/3332/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/dark_water.png\" title=\"The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.\" alt=\"The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.\" />",
+          "link": "https://xkcd.com/3332/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Dark Water",
+          "imageUrl": null
+        },
+        {
+          "id": "https://xkcd.com/3331/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/home_advice.png\" title=\"'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'\" alt=\"'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'\" />",
+          "link": "https://xkcd.com/3331/",
+          "publishedOn": "2026-11-30T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Home Advice",
+          "imageUrl": null
+        },
+        {
+          "id": "https://xkcd.com/3330/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/tiny_squirrels.png\" title=\"It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.\" alt=\"It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.\" />",
+          "link": "https://xkcd.com/3330/",
+          "publishedOn": "2026-11-27T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Tiny Squirrels",
+          "imageUrl": null
+        },
+        {
+          "id": "https://xkcd.com/3329/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/cesium_atom.png\" title=\"We've all chipped in to buy the retiring committee chair a gold-plated cesium atom.\" alt=\"We've all chipped in to buy the retiring committee chair a gold-plated cesium atom.\" />",
+          "link": "https://xkcd.com/3329/",
+          "publishedOn": "2026-11-25T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Cesium Atom",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "developer.chrome.com: Blog",
+      "feedUrl": "https://developer.chrome.com/blog/feed.xml",
+      "siteUrl": "https://developer.chrome.com/blog/",
+      "articles": []
+    },
+    {
+      "title": "MDN Blog",
+      "feedUrl": "https://developer.mozilla.org/en-US/blog/rss.xml",
+      "siteUrl": "https://developer.mozilla.org/en-US/blog/",
+      "articles": []
+    },
+    {
+      "title": "Open Web Advocacy\n    RSS Feed",
+      "feedUrl": "https://open-web-advocacy.org/feed.xml",
+      "siteUrl": "https://open-web-advocacy.org/feed.xml",
+      "articles": [
+        {
+          "id": "https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
+          "author": null,
+          "description": "Apple was legally required to comply with the Digital Markets Act 1,000 days ago. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.\nArticle 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations be effective in achieving their objectives. A compliance measure that leaves 100% of consumers and businesses unable to enjoy their rights to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is demonstrably ineffective and therefore does not comply with the DMA.\nLast Day to Sign\nSigning closes:\n      \n\n      \nThis is a critical opportunity to secure a future in which browsers, browser engines and web…",
+          "link": "https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/ja/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
+          "author": null,
+          "description": "Apple was legally required to comply with the Digital Markets Act 1,000 days ago. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.\nArticle 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations be effective in achieving their objectives. A compliance measure that leaves 100% of consumers and businesses unable to enjoy their rights to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is demonstrably ineffective and therefore does not comply with the DMA.\nLast Day to Sign\nSigning closes:\n      \n\n      \nThis is a critical opportunity to secure a future in which browsers, browser engines and web…",
+          "link": "https://open-web-advocacy.org/ja/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/es/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
+          "author": null,
+          "description": "Apple was legally required to comply with the Digital Markets Act 1,000 days ago. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.\nArticle 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations be effective in achieving their objectives. A compliance measure that leaves 100% of consumers and businesses unable to enjoy their rights to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is demonstrably ineffective and therefore does not comply with the DMA.\nLast Day to Sign\nSigning closes:\n      \n\n      \nThis is a critical opportunity to secure a future in which browsers, browser engines and web…",
+          "link": "https://open-web-advocacy.org/es/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+          "author": null,
+          "description": "In comments to Politico regarding our open letter, the European Commission acknowledged the letter and noted that browsers are “effectively the entry point to the web” and one of the main ways publishers reach readers. They went on to say that “browser competition is one of the priorities of the Digital Markets Act”. The EU Commission also stated it is in talks to ensure rival browsers “can effectively compete” with Safari on iPhones and iPads.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\n# An Extraordinary Coalition in Defence of the Web\nThe letter has garnered incredible support. We want to say a massive thank you to all the organisations, businesses and individuals that have stepped forward to defend the web's ability to compete fairly as an open platform for cons…",
+          "link": "https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+          "publishedOn": "2026-11-27T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/ja/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+          "author": null,
+          "description": "In comments to Politico regarding our open letter, the European Commission acknowledged the letter and noted that browsers are “effectively the entry point to the web” and one of the main ways publishers reach readers. They went on to say that “browser competition is one of the priorities of the Digital Markets Act”. The EU Commission also stated it is in talks to ensure rival browsers “can effectively compete” with Safari on iPhones and iPads.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\n# An Extraordinary Coalition in Defence of the Web\nThe letter has garnered incredible support. We want to say a massive thank you to all the organisations, businesses and individuals that have stepped forward to defend the web's ability to compete fairly as an open platform for cons…",
+          "link": "https://open-web-advocacy.org/ja/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+          "publishedOn": "2026-11-27T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+          "author": null,
+          "description": "In comments to Politico regarding our open letter, the European Commission acknowledged the letter and noted that browsers are “effectively the entry point to the web” and one of the main ways publishers reach readers. They went on to say that “browser competition is one of the priorities of the Digital Markets Act”. The EU Commission also stated it is in talks to ensure rival browsers “can effectively compete” with Safari on iPhones and iPads.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\n# An Extraordinary Coalition in Defence of the Web\nThe letter has garnered incredible support. We want to say a massive thank you to all the organisations, businesses and individuals that have stepped forward to defend the web's ability to compete fairly as an open platform for cons…",
+          "link": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
+          "publishedOn": "2026-11-27T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
+          "author": null,
+          "description": "More than two and a half years after Apple was required to comply with the Digital Markets Act (DMA) on 7 March 2024, not a single browser vendor has been able to upgrade its existing EU users from Apple’s WebKit engine to its own. Apple's technical and legal barriers continue to prevent meaningful browser competition, allowing it to limit the capabilities of the web on iOS and keep developers and consumers locked into its proprietary App Store ecosystem. These barriers deny us, and our customers, the genuine browser choice and web app competition the DMA was designed to enable.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\nToday, Open Web Advocacy is joining forces with an extraordinary coalition of businesses, industry associations and civil society organisations fr…",
+          "link": "https://open-web-advocacy.org/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
+          "publishedOn": "2026-11-23T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Europe Rallies for a Free and Competitive Web on iOS",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/ja/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
+          "author": null,
+          "description": "More than two and a half years after Apple was required to comply with the Digital Markets Act (DMA) on 7 March 2024, not a single browser vendor has been able to upgrade its existing EU users from Apple’s WebKit engine to its own. Apple's technical and legal barriers continue to prevent meaningful browser competition, allowing it to limit the capabilities of the web on iOS and keep developers and consumers locked into its proprietary App Store ecosystem. These barriers deny us, and our customers, the genuine browser choice and web app competition the DMA was designed to enable.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\nToday, Open Web Advocacy is joining forces with an extraordinary coalition of businesses, industry associations and civil society organisations fr…",
+          "link": "https://open-web-advocacy.org/ja/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
+          "publishedOn": "2026-11-23T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Europe Rallies for a Free and Competitive Web on iOS",
+          "imageUrl": null
+        },
+        {
+          "id": "https://open-web-advocacy.org/es/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
+          "author": null,
+          "description": "More than two and a half years after Apple was required to comply with the Digital Markets Act (DMA) on 7 March 2024, not a single browser vendor has been able to upgrade its existing EU users from Apple’s WebKit engine to its own. Apple's technical and legal barriers continue to prevent meaningful browser competition, allowing it to limit the capabilities of the web on iOS and keep developers and consumers locked into its proprietary App Store ecosystem. These barriers deny us, and our customers, the genuine browser choice and web app competition the DMA was designed to enable.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\nToday, Open Web Advocacy is joining forces with an extraordinary coalition of businesses, industry associations and civil society organisations fr…",
+          "link": "https://open-web-advocacy.org/es/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
+          "publishedOn": "2026-11-23T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Europe Rallies for a Free and Competitive Web on iOS",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Patrick Brosset",
+      "feedUrl": "https://patrickbrosset.com/feed.xml",
+      "siteUrl": "https://patrickbrosset.com/feed.xml",
+      "articles": [
+        {
+          "id": "https://patrickbrosset.com/lab/beatpad",
+          "author": null,
+          "description": "A beat maker pad that works with touch, mouse, and keyboard. Sample sounds from the microphone, tweak every pad, and use it as a WebMIDI controller for a DAW like GarageBand.",
+          "link": "https://patrickbrosset.com/lab/beatpad",
+          "publishedOn": "2026-11-27T00:00:00.000Z",
+          "wordCount": null,
+          "title": "BeatPad",
+          "imageUrl": null
+        },
+        {
+          "id": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
+          "author": null,
+          "description": "I've been playing with CSS mixins recently, and I'm super excited about what this new CSS construct will bring to the way we write CSS. I think the CSS we'll write when CSS mixins are available will look very different from the CSS we write today.\nWhat's a mixin?\nIn its simplest form, a mixin is a named piece of CSS code that you define once and can reuse elsewhere in a style sheet. In that sense, it's very similar to a custom property (also known as a CSS variable) or a CSS function.\nThe big difference is what mixins can hold:\nA custom property holds a single value (or part of a value).\nA CSS function is similar: it can only be used as part of a CSS property value.\nA mixin, however, holds any number of declarations, including nested rules.\nSo, instead of just returning the value red, a mi…",
+          "link": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
+          "publishedOn": "2026-11-25T00:00:00.000Z",
+          "wordCount": 2064,
+          "title": "The beauty of CSS mixins",
+          "imageUrl": "/assets/mixin-zen-garden.png"
+        },
+        {
+          "id": "https://patrickbrosset.com/lab/mixins-zen-garden",
+          "author": null,
+          "description": "An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.",
+          "link": "https://patrickbrosset.com/lab/mixins-zen-garden",
+          "publishedOn": "2026-11-25T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Mixin Zen Garden",
+          "imageUrl": null
+        },
+        {
+          "id": "https://patrickbrosset.com/lab/alpha-shared-transparency",
+          "author": null,
+          "description": "The CSS alpha() function is now Baseline Newly available, so all 3 major browser engines support it, e.g. alpha(from red / 0.5). This fake OS uses it to drive a bunch of borders, backgrounds, and shadows that all react to the same transparency value in different ways.",
+          "link": "https://patrickbrosset.com/lab/alpha-shared-transparency",
+          "publishedOn": "2026-11-13T00:00:00.000Z",
+          "wordCount": null,
+          "title": "One transparency value to rule them all, with CSS <code>alpha()</code>",
+          "imageUrl": null
+        },
+        {
+          "id": "https://patrickbrosset.com/lab/who-shipped-first",
+          "author": null,
+          "description": "Which browser engine, Chromium, Gecko or WebKit, shipped web features first? Totals, trend over time, and a feature list, built from the web-features dataset.",
+          "link": "https://patrickbrosset.com/lab/who-shipped-first",
+          "publishedOn": "2026-11-10T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Who shipped first?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://patrickbrosset.com/slides/oredev-2026/#printout",
+          "author": null,
+          "description": "The early web was a playground. We hacked table layouts, sliced images, and spent hours on rounded corners. The tools were limited, but we made things anyway. Constraints fueled our creativity. That spirit is the web's most important legacy. In this talk, we'll trace an arc from Netscape-era hacks to modern web techniques, showing how creative abuses of technology can become the standards of the era. Along the way, we'll push today's newest features in ways they probably weren't designed for. Because it's fun and fun is how we learn, but more importantly, because that's how we make the web better together.",
+          "link": "https://patrickbrosset.com/slides/oredev-2026/#printout",
+          "publishedOn": "2026-11-05T00:00:00.000Z",
+          "wordCount": 4962,
+          "title": "Fun never gets old: 30 years of creative constraints on the web",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Chromium Blog",
+      "feedUrl": "https://blog.chromium.org/rss.xml",
+      "siteUrl": "https://blog.chromium.org/",
+      "articles": []
+    },
+    {
+      "title": "webrtcHacks",
+      "feedUrl": "https://webrtchacks.com/feed/",
+      "siteUrl": "https://webrtchacks.com/",
+      "articles": [
+        {
+          "id": "https://webrtchacks.com/?p=5142",
+          "author": "Sam Bhattacharyya",
+          "description": "Sam Bhattacharyya puts WebGPU, WebGL, WASM, and WebNN to the test on a virtual background and walks through practical examples using LiteRT.js, Longpipe, and Dawn.\nThe post WebGPU Wins for WebRTC Video Effects appeared first on webrtcHacks.",
+          "link": "https://webrtchacks.com/webgpu-wins-for-webrtc-video-effects/",
+          "publishedOn": "2026-12-01T13:00:00.000Z",
+          "wordCount": null,
+          "title": "WebGPU Wins for WebRTC Video Effects",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "TuneTheWeb Blog",
+      "feedUrl": "https://www.tunetheweb.com/rss.xml",
+      "siteUrl": "https://www.tunetheweb.com",
+      "articles": []
+    },
+    {
+      "title": "CSS Wizardry",
+      "feedUrl": "https://csswizardry.com/feed",
+      "siteUrl": "https://csswizardry.com/",
+      "articles": [
+        {
+          "id": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
+          "author": null,
+          "description": "Prebid 11.55 cuts repeated auction and configuration work, while Firefox prepares to stream request bodies without buffering them in full.",
+          "link": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
+          "publishedOn": "2026-12-02T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Web-Perf Wednesday 020 – Prebid Cuts Repeated Auction Work",
+          "imageUrl": null
+        },
+        {
+          "id": "https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/",
+          "author": null,
+          "description": "Firefox 161 adds Compression Dictionary Transport, making much smaller repeat downloads worth testing while browser support remains limited.",
+          "link": "https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/",
+          "publishedOn": "2026-11-25T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Web-Perf Wednesday 019 – Firefox Ships Dictionary Compression",
+          "imageUrl": null
+        },
+        {
+          "id": "https://csswizardry.com/2026/11/web-perf-wednesday-018-soft-navigations-lift-the-crux-pass-rate/",
+          "author": null,
+          "description": "CrUX’s latest data shows how including SPA soft navigations will raise Core Web Vitals pass rates without sites suddenly becoming faster.",
+          "link": "https://csswizardry.com/2026/11/web-perf-wednesday-018-soft-navigations-lift-the-crux-pass-rate/",
+          "publishedOn": "2026-11-18T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Web-Perf Wednesday 018 – Soft Navigations Lift the CrUX Pass Rate",
+          "imageUrl": null
+        },
+        {
+          "id": "https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/",
+          "author": null,
+          "description": "Prebid 11.48 makes its jsDelivr manifest cacheable, removing 67 KB of repeat downloads for sites that use the web bundler.",
+          "link": "https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/",
+          "publishedOn": "2026-11-11T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Web-Perf Wednesday 017 – Prebid Stops Re-downloading Its Manifest",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "HTTP Toolkit",
+      "feedUrl": "https://httptoolkit.com/rss.xml",
+      "siteUrl": "https://httptoolkit.com/blog/",
+      "articles": []
+    },
+    {
+      "title": "Jake Archibald's blog",
+      "feedUrl": "https://jakearchibald.com/posts.rss",
+      "siteUrl": "https://jakearchibald.com/",
+      "articles": []
+    },
+    {
+      "title": "RSS feed for my blog by Matt Hobbs (Nooshu.com)",
+      "feedUrl": "https://nooshu.com/feed/feed-rss.xml",
+      "siteUrl": "https://nooshu.com/",
+      "articles": [
+        {
+          "id": "https://nooshu.com/blog/2026/12/03/8-bit-nostalgia-meets-modern-css-my-zx-spectrum-blog-theme/",
+          "author": "Matt Hobbs",
+          "description": "A couple of months ago, I decided my blog needed a little more personality than the usual light and dark themes. I started experimenting with themes inspired by early monochrome computer terminals, beginning with the familiar green-on-black display, reminiscent of the command line I spend far too much time staring at as a web developer. That was soon followed by an amber variation, once common in computing, finance, and industrial systems, and perhaps more recognisable today from the Pip-Boy interface in Fallout. They looked good, I love their simplicity, but they're hardly groundbreaking.\nThen, during a conversation with my youngest son about the computer games I played growing up, inspiration struck. Why not create themes inspired by retro computers and gaming? I started with the distinc…",
+          "link": "https://nooshu.com/blog/2026/12/03/8-bit-nostalgia-meets-modern-css-my-zx-spectrum-blog-theme/",
+          "publishedOn": "2026-12-03T00:00:00.000Z",
+          "wordCount": null,
+          "title": "8-Bit Nostalgia Meets Modern CSS: My ZX Spectrum Blog Theme",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Read the Tea Leaves",
+      "feedUrl": "https://nolanlawson.com/feed/",
+      "siteUrl": "https://nolanlawson.com/",
+      "articles": []
+    },
+    {
+      "title": "rviscomi.dev",
+      "feedUrl": "https://rviscomi.dev/feed/",
+      "siteUrl": "https://rviscomi.dev/",
+      "articles": []
+    },
+    {
+      "title": "Scott Jehl's Blog",
+      "feedUrl": "https://scottjehl.com/feed.xml",
+      "siteUrl": "https://scottjehl.com/feed.xml",
+      "articles": []
+    },
+    {
+      "title": "phpied.com",
+      "feedUrl": "https://www.phpied.com/feed/",
+      "siteUrl": "https://www.phpied.com",
+      "articles": []
+    },
+    {
+      "title": "surma.dev",
+      "feedUrl": "https://surma.dev/index.xml",
+      "siteUrl": "https://surma.dev/index.xml",
+      "articles": []
+    },
+    {
+      "title": "Piccalilli - Everything",
+      "feedUrl": "https://piccalil.li/feed.xml",
+      "siteUrl": "https://piccalil.li/",
+      "articles": [
+        {
+          "id": "https://piccalil.li/the-index/209/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "Today is the last chance to get half price courses\nOur sale ends at midnight UTC, so don't miss out!\nEvery course purchase is distributed equally between author and publisher and anything we keep gets invested right back into Piccalilli to provide as much free education to our community as possible. Purchasing a half price course does a lot to help that effort.\nUser preferences, exclusion, and understanding what you’re deciding\nA brilliant, must read article from Eric.\nWebMCP is an exciting feature built for the wrong target\nImagine going to a restaurant website and instead of needing to use whatever garbage reservation widget they use, your browser had a perfectly simple native form ready in its own UI.\nI like the framing from Kilian in this article. Yes WebMCP is a very AI-adjacent thing, but it's also something that could be useful once the hype dies out too.\nA first look at native swipe menus with overscroll area in HTML\nThere's so much cool still in this article, but the thing that caught my eye was the use of invoker commands. There's a bright future ahead!\nCreating beveled corners with “corner-shape”\nAs always, Josh just doesn't miss with a detailed, highly interactive explainer.\nAnnouncing url.space, a bookmarking service for people who love the web\nPaweł is a fantastic builder and this new product he's been working on looks great.\nP.S. Every Layout is also half price still!\nSponsor message\n\nOur sale ends at midnight UTC, so don't miss out!\nEvery course purchase is distributed equally between author and publisher and anything we keep gets invested right back into Piccalilli to provide as much free education to our community as possible. Purchasing a half price course does a lot to help that effort.\nGet half price courses",
+          "link": "https://piccalil.li/the-index/209/?ref=main-rss-feed",
+          "publishedOn": "2026-12-04T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The Index: Issue #209",
+          "imageUrl": null
+        },
+        {
+          "id": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
+          "author": "Steve Frenzel",
+          "description": "While I was studying for my DHS Trusted Tester certification, there was one section of the exam that particularly caught my attention: “Topic 3: Flashing.” This section covers how to evaluate flashing content on a website from an accessibility perspective. Here’s the part that made me raise an eyebrow (excerpt from the “Trusted Tester Training for Web 2025” course):\n[…] The Trusted Tester process does not yet have a tool that can check if flashing content is within safe limits. Therefore, if flashing content is found, the Test ID is marked NOT TESTED. There are no options to mark this test as PASS or FAIL.\nThis led me to ask myself: How can people with seizure and vestibular disorders test this step? What about testers who are prone to headaches, dizziness, and nausea? Can automated tools …",
+          "link": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
+          "publishedOn": "2026-12-02T11:55:00.000Z",
+          "wordCount": null,
+          "title": "Testing flashing content for accessibility issues",
+          "imageUrl": null
+        },
+        {
+          "id": "https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/?ref=main-rss-feed",
+          "author": "Mat Marquis",
+          "description": "FYI\nWhat, above anything else, encouraged you to pick up your text editor and do such a big update?\nWell, hubris was a factor, clearly. Maybe spite, if I'm being totally honest with myself.\nIt wasn't that I was dissatisfied with the original launch version of JavaScript for Everyone, I can say that much without hesitation. Content-wise, I feel like things were in pretty good shape. Granted, there were a few things I'd wanted to cover that I knew I wouldn't have time to get to, and a few things that I only realized I should've covered after it had shipped — pretty standard \"big project launch\" stuff. There were some additions and updates based on feedback from folks who had already taken the course, like the coding exercises. I absolutely think New Game+ is stronger for it all, but I was st…",
+          "link": "https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/?ref=main-rss-feed",
+          "publishedOn": "2026-11-30T14:55:00.000Z",
+          "wordCount": null,
+          "title": "Another Q&A with JavaScript for Everyone author, Mat Marquis",
+          "imageUrl": null
+        },
+        {
+          "id": "https://piccalil.li/the-index/208/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "A round-up of round-ups of Black Friday deals\nIt's that time of year again! Let's have a look at the deals we, and our much loved community are offering this year. It's the most important time of year for independents, so let's give them our support 💛\nButton sounds\nJosh Comeau is here producing the goods, yet again. The CRT effect he's achieved is delightful too.\nIf your strategy is the same as everyone else’s, it’s not a strategy\nPavel here with plenty of sage advice on how to navigate an industry in flux.\nThe beauty of CSS mixins\nAside from $ variables I think mixins are the main thing I miss from Sass. This is going to be a very useful addition to CSS!\nThe Intl API: the best browser API you're not using\nKilian is one of the best in the biz at explaining APIs and this API really does reduce the need for third party dependencies.\nAs the credits roll on the AI industry, now is the time re-evaluate its use in your organisation\nThings are not going well for the AI industry! I think it's time to reverse the mandates now, rather than waiting for the inevitable burst.\nSponsor message\n\nGet all of our courses for half price!\nWe're not just a newsletter, but also a design and tech education publisher and until December 4, you can save a massive 50% off all of our courses. It's the lowest price any of the courses have been since pre-orders.\nEvery course purchase is distributed equally between author and publisher. Anything we keep gets invested right back into Piccalilli to provide as much free education as possible.\nGet half price courses",
+          "link": "https://piccalil.li/the-index/208/?ref=main-rss-feed",
+          "publishedOn": "2026-11-27T01:55:00.000Z",
+          "wordCount": null,
+          "title": "The Index: Issue #208",
+          "imageUrl": null
+        },
+        {
+          "id": "https://piccalil.li/links/black-friday-deals-2026/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "The independent education community are really coming together this year to give each other a foot-up. It's in response to the bad times we've gone through and we've ended up becoming a nice, tight community.\nWe're all determined to push on in 2027 and give you, the readers, the good stuff as we navigate more and more change in our industry. The tighter the industry community is, the better for everyone. Us independent educators and publishers won't stop and will try to be at the centre of that.\nTraditionally, we've done a round up of Black Friday deals on Black Friday itself here, but this year, we're mixing it up a bit. We're rounding up the other round-ups. The hope is to give as many as possible a signal boost at what is the most important time of year.\nIf you can, support independents so we can all move into 2027 with a boost. We all win then 💛\nCSS-Tricks\nOur very good friends over at CSS-Tricks have compiled a big collection of courses and resources, broken down by discipline for you to browse through. They have also released a new book that's on sale too!\nSara Soueidan\nSara's list is focused on front-end, design systems and accessibility, which is very handy for those looking for a more filtered collection.\nBrad Frost\nBrad has an important message about community too in his round-up, followed by a vast array of independent educator's course sales.\nBaldur Bjarnason\nI like the intro to Baldur's list. He's covered a lot of the grim, but there's a lot to be hopeful for too!\nSpecial mentions\nWe just want to link out to a couple of deals that you might have missed too:\nPolyPane (our favourite development browser) has a great, up to 25% discount running\nYou can get Every Layout for half price\nDeclan created a handy thread of deals on Bluesky\nLastly, here's our deals 👇\n\n        \nCheck it out!",
+          "link": "https://piccalil.li/links/black-friday-deals-2026/?ref=main-rss-feed",
+          "publishedOn": "2026-11-27T00:55:00.000Z",
+          "wordCount": null,
+          "title": "A round-up of round-ups of Black Friday deals",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "SpeedCurve Blog",
+      "feedUrl": "https://www.speedcurve.com/blog/rss/",
+      "siteUrl": "https://www.speedcurve.com/blog/",
+      "articles": []
+    },
+    {
+      "title": "Tim Kadlec",
+      "feedUrl": "https://timkadlec.com/atom.xml",
+      "siteUrl": "https://timkadlec.com/",
+      "articles": []
+    },
+    {
+      "title": "Web Performance Calendar",
+      "feedUrl": "https://calendar.perfplanet.com/feed/",
+      "siteUrl": "https://calendar.perfplanet.com",
+      "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3185",
+          "author": "Tammy Everts",
+          "description": "At performance.now() last month, I said: “Every interesting, helpful, and important web performance development of the past sixteen years was driven by curious human beings who asked good questions.” I’m a curious person. I hope I ask good questions. This post contains a few of them. To be clear, I’m not going to answer any […]",
+          "link": "https://calendar.perfplanet.com/2026/the-future-of-web-performance-11-questions-in-search-of-answers/",
+          "publishedOn": "2026-12-03T20:55:58.000Z",
+          "wordCount": null,
+          "title": "The future of web performance: 11 questions in search of answers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3181",
+          "author": "Sergey Chernyshev",
+          "description": "Many of us have spent years trying to convince our organizations to invest in a strange tech field called “web performance”. The three-letter abbreviation soup is hard for the best of us to memorize and understand, and we hope that through numbers we will convince people to make the right decision. Being engineers, we believe […]",
+          "link": "https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/",
+          "publishedOn": "2026-12-02T18:49:59.000Z",
+          "wordCount": null,
+          "title": "Welcome to the UX Speed Museum",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3179",
+          "author": "Mark Kimmerle",
+          "description": "As a developer, I’ve always thought of myself as the “accessibility guy,” not the “performance guy.” Semantic HTML and clean CSS were my bread and butter. Sure, accessibility and performance tend to overlap — you can’t think about alt text without looking at the nuances of <img> elements, you inherently reach for <details> and <summary> […]",
+          "link": "https://calendar.perfplanet.com/2026/not-the-performance-guy-taking-out-the-trash/",
+          "publishedOn": "2026-12-01T08:01:00.000Z",
+          "wordCount": null,
+          "title": "Not the Performance Guy: A Case Study in Taking Out the Trash",
+          "imageUrl": null
         }
       ]
     }
