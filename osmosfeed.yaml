@@ -11,20 +11,20 @@ sources:
   # - href: https://cassie.codes/
   - href: https://ericwbailey.website/feed/feed.xml
   - href: https://nico.dev/blog/
-  - href: https://tess.oconnor.cx/
+  - href: https://tess.oconnor.cx/feed
   - href: http://webdev.rip/
   - href: https://ishadeed.com/feed.xml
   - href: https://amyhupe.co.uk/atom.xml
   - href: https://www.ohhelloana.blog/
-  - href: https://trib.tv/
-  - href: https://www.annalytic.com/
+  - href: https://trib.tv/feed
+  # - href: https://www.annalytic.com/feed.json
   - href: https://grayduck.mn/
   - href: http://www.baldurbjarnason.com/
   - href: https://www.benmyers.dev/
   - href: https://bobmonsour.com/feed.xml
   - href: https://www.bram.us/
   - href: https://bkardell.com/
-  - href: https://screenspan.net
+  - href: https://screenspan.net/rss.xml
   - href: https://brucelawson.co.uk/
   - href: https://dev.to/stuffbreaker
   - href: https://chriscoyier.net/
