@@ -7,129 +7,126 @@ cacheUrl: https://brynious.github.io/osmosfeed/cache.json
 sources:
   - href: https://css-tricks.com/feed/
   - href: https://www.smashingmagazine.com/feed/
-  - href: https://alexanderpodelko.com/blog
-  # - href: https://cassie.codes/
+  - href: https://alexanderpodelko.com/blog/feed/
+  # - href: https://cassie.codes/  # no working RSS/Atom feed
   - href: https://ericwbailey.website/feed/feed.xml
-  - href: https://nico.dev/blog/
+  # - href: https://nico.dev/blog/  # no working RSS/Atom feed
   - href: https://tess.oconnor.cx/feed
-  - href: http://webdev.rip/
+  # - href: http://webdev.rip/  # no working RSS/Atom feed
   - href: https://ishadeed.com/feed.xml
   - href: https://amyhupe.co.uk/atom.xml
-  - href: https://www.ohhelloana.blog/
+  - href: https://ohhelloana.blog/feed.xml
   - href: https://trib.tv/feed
-  # - href: https://www.annalytic.com/feed.json
-  - href: https://grayduck.mn/
-  - href: http://www.baldurbjarnason.com/
-  - href: https://www.benmyers.dev/
+  # - href: https://www.annalytic.com/feed.json  # no working RSS/Atom feed
+  - href: https://grayduck.mn/feeds/all.atom.xml
+  - href: http://www.baldurbjarnason.com/feed.xml
+  - href: https://benmyers.dev/feed.xml
   - href: https://bobmonsour.com/feed.xml
-  - href: https://www.bram.us/
-  - href: https://bkardell.com/
+  - href: https://www.bram.us/feed/
+  - href: https://bkardell.com/blog/feed.rss
   - href: https://screenspan.net/rss.xml
-  - href: https://brucelawson.co.uk/
-  - href: https://dev.to/stuffbreaker
-  - href: https://chriscoyier.net/
-  - href: https://noncombatant.org/
-  - href: https://www.torgo.com/blog
-  - href: https://daverupert.com/
-  - href: http://dbaron.org/log/
-  - href: http://dbushell.com/
-  - href: https://darn.es
-  - href: https://ellyloel.com/
-  - href: https://emeryblogger.wordpress.com/
-  - href: https://meyerweb.com/eric/thoughts
-  - href: https://www.erwinhofman.com/blog/
-  - href: https://neugierig.org/software/blog/
-  - href: https://geoffgraham.me/
-  - href: https://gomakethings.com/
-  - href: https://heather-buchel.com/
-  - href: https://henry.codes/
-  - href: https://ilya.grigorik.com/
-  - href: http://www.jackfranklin.co.uk/
-  - href: https://jakelazaroff.com/
-  - href: https://43081j.com/
-  - href: https://jason-williams.co.uk/feed.xml
-  - href: https://jec.fish/
-  - href: https://joyeecheung.github.io/blog/
-  - href: https://karolinaszczur.com/
-  - href: https://imkev.dev/
-  - href: https://lea.verou.me/
-  - href: https://tink.uk/
-  - href: https://lucaspardue.com/post/
-  - href: https://matuzo.at
-  - href: http://htmhell.dev/
-  - href: https://maruel.ca/
-  - href: https://www.aresluna.org/
-  - href: https://polotek.net/
-  - href: https://www.mnot.net/blog/
-  - href: https://marvinh.dev/
-  - href: https://dracos.co.uk/
-  - href: https://firt.dev/
-  - href: https://www.mayank.co/
-  - href: https://mohkohn.co.uk/
-  - href: https://meowni.ca/
-  - href: https://nicj.net/
-  - href: https://passle.dev/
+  - href: https://brucelawson.co.uk/feed/
+  - href: https://dev.to/feed/stuffbreaker
+  - href: https://chriscoyier.net/feed/
+  - href: https://noncombatant.org/feed
+  - href: https://www.torgo.com/blog/feed
+  - href: https://daverupert.com/atom.xml
+  # - href: http://dbaron.org/log/rss1  # osmosfeed parser can't read this feed
+  - href: https://dbushell.com/rss.xml
+  # - href: https://darn.es  # no working RSS/Atom feed
+  - href: https://ellyloel.com/feed.atom
+  - href: https://emeryblogger.wordpress.com/feed/
+  - href: https://meyerweb.com/eric/thoughts/rss2/full
+  - href: https://www.erwinhofman.com/rss.xml
+  - href: https://neugierig.org/software/blog/atom.xml
+  # - href: https://geoffgraham.me/feed/  # osmosfeed parser can't read this feed
+  - href: https://gomakethings.com/feed/index.xml
+  - href: https://heather-buchel.com/feed/feed.xml
+  # - href: https://henry.codes/  # no working RSS/Atom feed
+  - href: https://ilya.grigorik.com/essays/rss/
+  - href: http://www.jackfranklin.co.uk/feed.xml
+  - href: https://jakelazaroff.com/rss.xml
+  - href: https://43081j.com/feed.xml
+  # - href: https://jason-williams.co.uk/feed.xml  # osmosfeed parser can't read this feed
+  - href: https://jec.fish/index.xml
+  - href: https://joyeecheung.github.io/blog/atom.xml
+  - href: https://karolinaszczur.com/feed/feed.xml
+  - href: https://imkev.dev/feed
+  - href: https://lea.verou.me/feed.xml
+  - href: https://tink.uk/feed.xml
+  - href: https://lucaspardue.com/post/index.xml
+  - href: https://www.matuzo.at/feed.xml
+  - href: http://htmhell.dev/feed.xml
+  - href: https://maruel.ca/index.xml
+  - href: https://www.aresluna.org/main.rss
+  - href: https://polotek.net/index.xml
+  - href: https://mnot.net/blog/index.atom
+  - href: https://marvinh.dev/feed.xml
+  - href: https://dracos.co.uk/feed/
+  - href: https://firt.dev/feed/feed.xml
+  - href: https://www.mayank.co/blog/rss.xml
+  - href: https://mohkohn.co.uk/rss.xml
+  - href: https://meowni.ca/atom.xml
+  - href: https://nicj.net/feed
+  # - href: https://passle.dev/  # no working RSS/Atom feed
   - href: https://aerotwist.com/blog/feed/
-  - href: https://tech.bluesmoon.info/
-  - href: https://puruvj.dev/
-  - href: https://remysharp.com/
-  - href: https://ricmac.org/
-  - href: https://webventures.rejh.nl/
-  - href: https://kizu.ru/en/
-  - href: https://sarahmhigley.com/
-  - href: https://sarajoy.dev/
-  - href: https://sarasoueidan.com/
-  - href: https://www.hanselman.com/blog/
-  - href: https://serena.nz
-  - href: https://sia.codes/
-  - href: https://localghost.dev/
-  - href: https://www.stefanjudis.com/
-  - href: https://thinkdobecreate.com/
-  - href: https://www.kryogenix.org/days/
-  - href: https://blog.tomayac.com/
+  - href: http://tech.bluesmoon.info/feeds/posts/default
+  - href: https://puruvj.dev/rss.xml
+  - href: https://remysharp.com/feed.xml
+  - href: https://ricmac.org/feed/
+  - href: https://webventures.rejh.nl/feed.xml
+  # - href: https://kizu.ru/en/  # no working RSS/Atom feed
+  - href: https://sarahmhigley.com/feed.xml
+  - href: https://sarajoy.dev/rss.xml
+  - href: https://www.sarasoueidan.com/blog/index.xml
+  - href: http://feeds.hanselman.com/ScottHanselman
+  - href: https://serena.nz/feed.xml
+  - href: https://sia.codes/feed/feed.xml
+  - href: https://localghost.dev/feed.xml
+  - href: https://www.stefanjudis.com/rss.xml
+  - href: https://thinkdobecreate.com/feed/
+  - href: https://www.kryogenix.org/days/feed
+  - href: https://blog.tomayac.com/feed/feed.xml
   - href: https://tigeroakes.com/posts/rss.xml
-  - href: https://timotijhof.net/
-  - href: https://tomloosemorework.wordpress.com/
-  - href: https://codersblock.com
-  - href: https://blog.yoav.ws/
-  - href: https://www.zachleat.com/web/
-  - href: https://cassidoo.co/
-  - href: https://www.citationneeded.news/
-  - href: https://colton.dev/
-  - href: https://eieio.games
-  - href: https://infrequently.org/
-  - href: https://hawksley.org/
-  - href: https://jvns.ca
-  - href: https://lucymcphail.com
-  - href: https://samwho.dev/
-  - href: https://xkcd.com/
-  - href: https://blogs.windows.com/msedgedev
-  - href: https://thenewstack.io/author/richard/
-  - href: http://css-tricks.com/
-  - href: https://developer.chrome.com/blog/
-  - href: https://developer.mozilla.org/en-US/blog/
-  - href: https://open-web-advocacy.org/
-  - href: https://patrickbrosset.com/
-  - href: https://www.smashingmagazine.com/
-  - href: https://blog.chromium.org/
-  - href: https://blog.cloudfour.com
-  - href: https://webrtchacks.com/
-  - href: https://www.speedkit.com/blog
-  - href: https://andy-bell.co.uk/
-  - href: https://www.tunetheweb.com/
-  - href: https://csswizardry.com/
-  - href: https://heydonworks.com/
-  - href: https://httptoolkit.com/blog/
-  - href: https://infrequently.org/tags/performance/
-  - href: https://jakearchibald.com/
-  - href: https://www.webperf.tips/
-  - href: https://nooshu.com/
-  - href: https://nolanlawson.com/
-  - href: https://rviscomi.dev/
-  - href: https://scottjehl.com/
-  - href: https://www.phpied.com/
-  - href: https://surma.dev/
-  - href: https://piccalil.li/
-  - href: https://www.speedcurve.com/blog/
-  - href: https://timkadlec.com/remembers/
-  - href: https://calendar.perfplanet.com/
+  - href: https://timotijhof.net/feed/
+  - href: https://loosemore.com/feed/
+  - href: https://codersblock.com/rss.xml
+  - href: https://blog.yoav.ws/feed/feed.xml
+  - href: https://www.zachleat.com/web/feed/
+  - href: https://cassidoo.co/rss.xml
+  - href: https://www.citationneeded.news/rss/
+  - href: https://colton.dev/feed/feed.xml
+  - href: https://eieio.games/feed.xml
+  - href: https://infrequently.org/feed/
+  - href: https://hawksley.org/feed.xml
+  - href: https://jvns.ca/atom.xml
+  - href: https://lucymcphail.com/atom.xml
+  - href: https://samwho.dev/rss.xml
+  - href: https://xkcd.com/atom.xml
+  # - href: https://blogs.windows.com/msedgedev/feed  # osmosfeed parser can't read this feed
+  # - href: https://thenewstack.io/author/richard/  # no working RSS/Atom feed
+  - href: https://developer.chrome.com/blog/feed.xml
+  - href: https://developer.mozilla.org/en-US/blog/rss.xml
+  - href: https://open-web-advocacy.org/feed.xml
+  - href: https://patrickbrosset.com/feed.xml
+  - href: https://blog.chromium.org/rss.xml
+  # - href: https://cloudfour.com/feed/  # osmosfeed parser can't read this feed
+  - href: https://webrtchacks.com/feed/
+  # - href: https://www.speedkit.com/blog  # no working RSS/Atom feed
+  - href: https://andy-bell.co.uk/feed.xml
+  - href: https://www.tunetheweb.com/rss.xml
+  - href: https://csswizardry.com/feed
+  - href: https://heydonworks.com/feed
+  - href: https://httptoolkit.com/rss.xml
+  - href: https://jakearchibald.com/posts.rss
+  - href: https://www.webperf.tips/rss.xml
+  - href: https://nooshu.com/feed/feed-rss.xml
+  - href: https://nolanlawson.com/feed/
+  - href: https://rviscomi.dev/feed/
+  - href: https://scottjehl.com/feed.xml
+  - href: https://www.phpied.com/feed/
+  - href: https://surma.dev/index.xml
+  - href: https://piccalil.li/feed.xml
+  - href: https://www.speedcurve.com/blog/rss/
+  - href: https://timkadlec.com/atom.xml
+  - href: https://calendar.perfplanet.com/feed/
