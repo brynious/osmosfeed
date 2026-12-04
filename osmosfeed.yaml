@@ -5,13 +5,11 @@
 
 cacheUrl: https://brynious.github.io/osmosfeed/cache.json
 sources:
-  # - href: https://github.com/osmoscraft/osmosfeed/releases.atom # Get new feature announcement via this feed
   - href: https://css-tricks.com/feed/
   - href: https://www.smashingmagazine.com/feed/
-  # - href: https://www.freecodecamp.org/news/rss/
   - href: https://alexanderpodelko.com/blog
   - href: https://cassie.codes/
-  - href: https://ericwbailey.website/
+  - href: https://ericwbailey.website/feed/feed.xml
   - href: https://nico.dev/blog/
   - href: https://tess.oconnor.cx/
   - href: http://webdev.rip/
@@ -95,8 +93,6 @@ sources:
   - href: https://codersblock.com
   - href: https://blog.yoav.ws/
   - href: https://www.zachleat.com/web/
-  - href: https://www.episodicmedium.tv/
-  - href: https://www.episodicmedium.tv/
   - href: https://cassidoo.co/
   - href: https://www.citationneeded.news/
   - href: https://colton.dev/
