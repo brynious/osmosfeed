@@ -6,6 +6,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398723",
+          "author": "Daniel Schwarz",
+          "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-text-overflow-strings/",
+          "publishedOn": "2026-12-04T14:58:11.000Z",
+          "wordCount": 2621,
+          "title": "Strings in text-overflow: A Win for Truncated Text!",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=394943",
           "author": "Gabriel Shoyombo",
           "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -261,21 +271,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "author": "hello@smashingmagazine.com (Eric Bailey)",
-          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
-          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6879,
-          "title": "Making Immersive LLM Chat Experiences More Accessible",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
         }
       ]
     },
@@ -322,16 +317,6 @@
           "wordCount": 5405,
           "title": "The web is losing its personality",
           "imageUrl": "https://ishadeed.com/assets/web-personality/thumb.jpg"
-        },
-        {
-          "id": "https://ishadeed.com/article/beyond-the-viewport/",
-          "author": null,
-          "description": "Why testing for the viewport size isn't enough, and a look at a tool I built to help in solving that.",
-          "link": "https://ishadeed.com/article/beyond-the-viewport/",
-          "publishedOn": "2026-11-05T00:00:00.000Z",
-          "wordCount": 2865,
-          "title": "Beyond the viewport: Introducing Site Seeing",
-          "imageUrl": "https://ishadeed.com/assets/beyond-the-viewport/thumb.jpg"
         }
       ]
     },
@@ -415,7 +400,18 @@
       "title": "Bruce Lawson's  personal site",
       "feedUrl": "https://brucelawson.co.uk/feed/",
       "siteUrl": "https://brucelawson.co.uk",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://brucelawson.co.uk/?p=16752",
+          "author": "Bruce",
+          "description": "Again, first reading list for a while because I’ve been on birthday holiday in India. Yay! This reading list is courtesy of Vivaldi browser, who pay me decent money to fight for a better web and don’t moan at me for reading all this stuff. We’ve recently released Vivaldi 8.3 for desktop and for mobile […]",
+          "link": "https://brucelawson.co.uk/2026/reading-list-363/",
+          "publishedOn": "2026-12-04T14:48:49.000Z",
+          "wordCount": 1482,
+          "title": "Reading List 363",
+          "imageUrl": "/wp-content/themes/HTML5/images/coast-icon.png"
+        }
+      ]
     },
     {
       "title": "DEV Community: Burton Smith",
@@ -909,16 +905,6 @@
           "wordCount": 675,
           "title": "HUMAN.md by Briana (Mazzio) May [link]",
           "imageUrl": null
-        },
-        {
-          "id": "yesteryear",
-          "author": null,
-          "description": "Excellent psychological thriller.\nI really enjoyed this book from debut author Caro Claire Burke - reading it on holiday over 5 days, probably not the \"ideal\" holiday read though - it's heavy stuff.\nFollowing the character of Natalie - who from the first few chapters I really quickly disliked their entire ethos. But it's never as simple as a horrible person, and we're able to look under the surface of what made this Tradwife and the impact on her life.\nThe story is split between two times where Natalie is in the modern world and one that's very much not the modern world (where activities include washing clothes takes the entire day and leave her hands completely numb).\nIt's hard to talk about the details of the story without giving too much up about the arc of the story - which I don't want to give away.\nI will say that it's brilliantly written and the characters are wonderfully complicated and flawed, and the Natalie character is written as complex without being compromising.\nThe content is hard work, and if like me you're not a fan of the Tradwife movement and what it really represents in society, the payoff is worthwhile.",
-          "link": "https://remysharp.com/books/2026/yesteryear",
-          "publishedOn": "2026-11-05T00:00:00.000Z",
-          "wordCount": 946,
-          "title": "Yesteryear [book]",
-          "imageUrl": null
         }
       ]
     },
@@ -1212,6 +1198,16 @@
       "siteUrl": "https://cassidoo.co/",
       "articles": [
         {
+          "id": "https://cassidoo.co/post/using-things/",
+          "author": null,
+          "description": "I've been saving too many stickers, courses, notebooks, lotions, and other things instead of just using them. No more!",
+          "link": "https://cassidoo.co/post/using-things/",
+          "publishedOn": "2026-12-04T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Actually using my own things",
+          "imageUrl": null
+        },
+        {
           "id": "https://cassidoo.co/post/social-media-timers/",
           "author": null,
           "description": "I made a resolution this year to actually obey my app limits on my phone... and it went well!",
@@ -1388,6 +1384,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3333/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/canal_construction.png\" title=\"It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.\" alt=\"It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.\" />",
+          "link": "https://xkcd.com/3333/",
+          "publishedOn": "2026-12-04T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Canal Construction",
+          "imageUrl": null
+        },
         {
           "id": "https://store.xkcd.com/",
           "author": null,
@@ -1603,16 +1609,6 @@
           "wordCount": null,
           "title": "Who shipped first?",
           "imageUrl": null
-        },
-        {
-          "id": "https://patrickbrosset.com/slides/oredev-2026/#printout",
-          "author": null,
-          "description": "The early web was a playground. We hacked table layouts, sliced images, and spent hours on rounded corners. The tools were limited, but we made things anyway. Constraints fueled our creativity. That spirit is the web's most important legacy. In this talk, we'll trace an arc from Netscape-era hacks to modern web techniques, showing how creative abuses of technology can become the standards of the era. Along the way, we'll push today's newest features in ways they probably weren't designed for. Because it's fun and fun is how we learn, but more importantly, because that's how we make the web better together.",
-          "link": "https://patrickbrosset.com/slides/oredev-2026/#printout",
-          "publishedOn": "2026-11-05T00:00:00.000Z",
-          "wordCount": 4962,
-          "title": "Fun never gets old: 30 years of creative constraints on the web",
-          "imageUrl": null
         }
       ]
     },
@@ -1825,6 +1821,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3183",
+          "author": "Jacob GroÃ",
+          "description": "As a performance engineer, I’ve seen tens of thousands of traces over the years. And yet I’ve been bitten by some, let’s call them quirks, that misguide you into fixing issues that aren’t performance issues. Not just me. Agents also run into this and claim performance improvements when, in reality, it’s just overhead from profiling. […]",
+          "link": "https://calendar.perfplanet.com/2026/devtools-papercuts/",
+          "publishedOn": "2026-12-04T16:29:53.000Z",
+          "wordCount": 2340,
+          "title": "DevTools trace papercuts you and your agent should know about",
+          "imageUrl": "https://calendar.perfplanet.com/images/2026/jacob/invalidation-tracking.png"
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3185",
           "author": "Tammy Everts",
