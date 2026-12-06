@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T05:31:30.614Z</updated>
+    <updated>2026-12-06T05:10:59.994Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Event Timing saw a 208 ms click. WebMCP left zero entries.]]></title>
+        <id>https://calendar.perfplanet.com/?p=3187</id>
+        <link href="https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp/"/>
+        <updated>2026-12-06T02:54:56.000Z</updated>
+        <summary type="html"><![CDATA[I put 210 ms of work in a button’s click handler and clicked it with Playwright. Chrome, Firefox and WebKit each recorded a 208 ms click. Then I gave a page in Chrome another way to do slow work. With WebMCP enabled, I could call a function registered by the page or ask the browser […]]]></summary>
+        <author>
+            <name>Aditya Reddy</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[DevTools trace papercuts you and your agent should know about]]></title>
         <id>https://calendar.perfplanet.com/?p=3183</id>
@@ -1480,41 +1490,6 @@ The moral outrages of ICE are just the lat…]]></summary>
         <summary type="html"><![CDATA[I had my little Smashburgers in Bend website on Astro on Cloudflare Pages. While I 💜 both of those things, CodePen hosting is more than capable, and that’s obviously extremely fun and satisfying for me. I had the Smashburgers site on Astro way back when because they supported multi-page view transitions in a really nice […]]]></summary>
         <author>
             <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pseudo-pseudo-classes for maximum interactive demos!]]></title>
-        <id>https://daverupert.com/2026/11/pseudo-pseudo-classes/</id>
-        <link href="https://daverupert.com/2026/11/pseudo-pseudo-classes/"/>
-        <updated>2026-11-06T15:50:00.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever wanted to display all variants of a Button next to each other in your Storybook like your designer did in Figma? But then you come to a screeching halt when you realize :hover, :active, :focus don’t work without user-interaction? Blergh. Whatever can we do?
-I got nerd-sniped by this problem in the ShopTalk Discord when Nils said he was trying to build a simple state machine demo for his components. A handful of immediate options came to my head:
-Style states using .is-hover utility classes (à la SMACSS)
-Create a system of [data-state="hover"] attributes and copy over styles
-Build some over-the-top Playwright-based screenshot contraption
-Each of those approaches has trade-offs for me. I don’t want to ship extra component styles or manage duplicate global styles. And if I’m bui…]]></summary>
-        <author>
-            <name>daverupert.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Duet is a polite agent]]></title>
-        <id>http://loosemore.com/?p=589</id>
-        <link href="https://loosemore.com/2026/11/06/duet-is-a-polite-agent/"/>
-        <updated>2026-11-06T09:13:22.000Z</updated>
-        <summary type="html"><![CDATA[I’ve been playing with a preview of Duet, Claude’s forthcoming personal agent. It’s positioned as being focused on work-related stuff, but of course I asked it about bin collections. I then had a chat with it about how it had found the data. Gratifyingly, it used the WhenIsBins connector which I’d add to Claude’s Connector […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
-        <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
-        <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
-        <updated>2026-11-06T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Paul Boag)</name>
         </author>
     </entry>
 </feed>

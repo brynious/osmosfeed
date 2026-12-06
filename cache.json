@@ -256,21 +256,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "author": "hello@smashingmagazine.com (Paul Boag)",
-          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
-          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": 3433,
-          "title": "A New Community For In-House UX People",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
         }
       ]
     },
@@ -520,16 +505,6 @@
           "publishedOn": "2026-11-13T16:55:00.000Z",
           "wordCount": 2076,
           "title": "Conventional Commit rules everything around me",
-          "imageUrl": null
-        },
-        {
-          "id": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
-          "author": null,
-          "description": "Have you ever wanted to display all variants of a Button next to each other in your Storybook like your designer did in Figma? But then you come to a screeching halt when you realize :hover, :active, :focus don’t work without user-interaction? Blergh. Whatever can we do?\nI got nerd-sniped by this problem in the ShopTalk Discord when Nils said he was trying to build a simple state machine demo for his components. A handful of immediate options came to my head:\nStyle states using .is-hover utility classes (à la SMACSS)\nCreate a system of [data-state=\"hover\"] attributes and copy over styles\nBuild some over-the-top Playwright-based screenshot contraption\nEach of those approaches has trade-offs for me. I don’t want to ship extra component styles or manage duplicate global styles. And if I’m bui…",
-          "link": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
-          "publishedOn": "2026-11-06T15:50:00.000Z",
-          "wordCount": 1924,
-          "title": "Pseudo-pseudo-classes for maximum interactive demos!",
           "imageUrl": null
         }
       ]
@@ -1150,16 +1125,6 @@
           "wordCount": 3784,
           "title": "User research with AI Agents to disprove a hypothesis",
           "imageUrl": "https://s0.wp.com/i/blank.jpg?m=1383295312i"
-        },
-        {
-          "id": "http://loosemore.com/?p=589",
-          "author": "Tom Loosemore",
-          "description": "I’ve been playing with a preview of Duet, Claude’s forthcoming personal agent. It’s positioned as being focused on work-related stuff, but of course I asked it about bin collections. I then had a chat with it about how it had found the data. Gratifyingly, it used the WhenIsBins connector which I’d add to Claude’s Connector […]",
-          "link": "https://loosemore.com/2026/11/06/duet-is-a-polite-agent/",
-          "publishedOn": "2026-11-06T09:13:22.000Z",
-          "wordCount": 3260,
-          "title": "Duet is a polite agent",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/29912.png"
         }
       ]
     },
@@ -1821,6 +1786,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3187",
+          "author": "Aditya Reddy",
+          "description": "I put 210 ms of work in a button’s click handler and clicked it with Playwright. Chrome, Firefox and WebKit each recorded a 208 ms click. Then I gave a page in Chrome another way to do slow work. With WebMCP enabled, I could call a function registered by the page or ask the browser […]",
+          "link": "https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp/",
+          "publishedOn": "2026-12-06T02:54:56.000Z",
+          "wordCount": 2645,
+          "title": "Event Timing saw a 208 ms click. WebMCP left zero entries.",
+          "imageUrl": "https://calendar.perfplanet.com/wp-content/uploads/2026/12/aditya-scaled.png"
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3183",
           "author": "Jacob GroÃ",
