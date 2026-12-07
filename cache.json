@@ -431,6 +431,16 @@
       "siteUrl": "https://chriscoyier.net",
       "articles": [
         {
+          "id": "https://chriscoyier.net/?p=29994",
+          "author": "Chris Coyier",
+          "description": "I think Are My Sites Up? was the first “real” entrepreneurial thing I did. It was Richard Felix Jr.‘s idea. He was the real programmer. I had modest web design skills and a gumption to make money off the internet. We paired up and made it happen. I remember loving our little Yeti mascot dude. […]",
+          "link": "https://chriscoyier.net/2026/12/06/are-my-sites-up/",
+          "publishedOn": "2026-12-06T15:34:58.000Z",
+          "wordCount": 1121,
+          "title": "Are My Sites Up?",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvU2NyZWVuc2hvdC0yMDI2LTExLTI4LWF0LTEyLjI4LjExLVBNLTEwMjR4Nzk1LnBuZyIsInR4dCI6IkFyZSBNeSBTaXRlcyBVcD8iLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NzQwNzQyNDh9.XmJDSZEEAHOwOW0Sa6Eit2uKXwe6_Af_eomjmftquXgMQ"
+        },
+        {
           "id": "https://chriscoyier.net/?p=30012",
           "author": "Chris Coyier",
           "description": "I was in charge of the mashed potatoes for Thanksgiving. I watched the swearing guy’s advice. I read the New York Times Cooking stuff. I called my mom. I wrote up my own notes. And then I passed what I had to CodePen AI to make a little recipe website, which it was happy to […]",
@@ -479,16 +489,6 @@
           "wordCount": 1398,
           "title": "Ground Stoppage: $1,825.15",
           "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvcGV4ZWxzLXBob3RvLTMwMjIwNzI4LTEwMjR4NjgzLmpwZWciLCJ0eHQiOiJib29vb29vb29vb28iLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NzQwNzQyNDh9.O_g-o1b42k5bM05wMsEylDqNW8d3OM4B14JphWcvJasMQ"
-        },
-        {
-          "id": "https://chriscoyier.net/?p=29903",
-          "author": "Chris Coyier",
-          "description": "I had my little Smashburgers in Bend website on Astro on Cloudflare Pages. While I 💜 both of those things, CodePen hosting is more than capable, and that’s obviously extremely fun and satisfying for me. I had the Smashburgers site on Astro way back when because they supported multi-page view transitions in a really nice […]",
-          "link": "https://chriscoyier.net/2026/11/06/got-them-little-side-projects-moved-to-codepen-hosting/",
-          "publishedOn": "2026-11-06T23:42:31.000Z",
-          "wordCount": 1220,
-          "title": "Got Them Little Side Projects Moved to CodePen Hosting",
-          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvU2NyZWVuc2hvdC0yMDI2LTExLTA2LWF0LTMuNDIuMDItUE0tMTAyNHg3MzIucG5nIiwidHh0IjoiR290IFRoZW0gTGl0dGxlIFNpZGUgUHJvamVjdHMgTW92ZWQgdG8gQ29kZVBlbiBIb3N0aW5nIiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6ImhrLWdyb3Rlc2siLCJibG9nX2lkIjo3NDA3NDI0OH0.O4R4zR7hwJs_1kHccQV0-y_fF6Mqc26uKS7LqEr4RbgMQ"
         }
       ]
     },
@@ -1163,6 +1163,26 @@
       "siteUrl": "https://cassidoo.co/",
       "articles": [
         {
+          "id": "https://cassidoo.co/post/i-am-35-and-geriatric/",
+          "author": null,
+          "description": "Today, officially, I am now considered advanced maternal age at 35!",
+          "link": "https://cassidoo.co/post/i-am-35-and-geriatric/",
+          "publishedOn": "2026-12-06T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Being advanced maternal age... and baby number 3!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/git-rerere/",
+          "author": null,
+          "description": "I learned about the command git rerere, which is a handy way to remember conflict resolution in Git!",
+          "link": "https://cassidoo.co/post/git-rerere/",
+          "publishedOn": "2026-12-05T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Rerere in Git",
+          "imageUrl": null
+        },
+        {
           "id": "https://cassidoo.co/post/using-things/",
           "author": null,
           "description": "I've been saving too many stickers, courses, notebooks, lotions, and other things instead of just using them. No more!",
@@ -1249,6 +1269,16 @@
       "feedUrl": "https://www.citationneeded.news/rss/",
       "siteUrl": "https://www.citationneeded.news/",
       "articles": [
+        {
+          "id": "6b1473f1bfe0f805d55bca45",
+          "author": "Molly White",
+          "description": "Coinbase and Blockchain.com have given millions to Trump and benefited from his policies. Now his company owes them $450 million, backed by bitcoin that’s been losing value fast.",
+          "link": "https://www.citationneeded.news/trump-media-bitcoin-loans-margin-calls/",
+          "publishedOn": "2026-12-06T16:30:53.000Z",
+          "wordCount": 3622,
+          "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain",
+          "imageUrl": "https://www.citationneeded.news/content/images/size/w1200/2026/12/tmtg-collateral-chart.jpg"
+        },
         {
           "id": "6b0e351dbfe0f805d55b5664",
           "author": "Molly White",
@@ -1786,6 +1816,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3189",
+          "author": "Den Odell",
+          "description": "When I’m staring at a slow page, I usually open the Performance panel in Chrome DevTools and record a profile, click around and use the page and then look over the results in the timeline view, where I study the different tracks for network requests and for the main thread, to see if I can […]",
+          "link": "https://calendar.perfplanet.com/2026/tuppence-devtools-web-components/",
+          "publishedOn": "2026-12-07T03:19:06.000Z",
+          "wordCount": null,
+          "title": "Chrome DevTools Performance Tracks for Web Components",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3187",
           "author": "Aditya Reddy",
