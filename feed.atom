@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-07T05:35:54.835Z</updated>
+    <updated>2026-12-08T09:17:28.560Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Server-aware declarative partial updates]]></title>
+        <id>https://calendar.perfplanet.com/?p=3192</id>
+        <link href="https://calendar.perfplanet.com/2026/server-aware-declarative-partial-updates/"/>
+        <updated>2026-12-08T04:44:21.000Z</updated>
+        <summary type="html"><![CDATA[Declarative partial updates let browsers update specific regions of a page using HTML sent by the server, without a client-side framework. In this article, we’ll combine them with a header the browser already sends, so that the same URL returns either the full page or just the part that changed, depending on how it was […]]]></summary>
+        <author>
+            <name>Jad Joubran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My first agentic purchase. Rubicon crossed.]]></title>
+        <id>http://loosemore.com/?p=652</id>
+        <link href="https://loosemore.com/2026/12/07/my-first-agentic-purchase-rubicon-crossed/"/>
+        <updated>2026-12-07T15:38:16.000Z</updated>
+        <summary type="html"><![CDATA[I few years ago I splashed out on a nice toolkit. I now need a replacement blade for the hand saw, but I couldn’t remember the brand of the toolkit, let alone what type of saw it contained. I knew that an AI Agent could find it all out for me, given access to my […]]]></summary>
+        <author>
+            <name>Tom Loosemore</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Let’s Create random() CSS Shapes]]></title>
+        <id>https://css-tricks.com/?p=398876</id>
+        <link href="https://css-tricks.com/random-css-shapes/"/>
+        <updated>2026-12-07T15:08:32.000Z</updated>
+        <summary type="html"><![CDATA[In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!
+Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Temani Afif</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Chrome DevTools Performance Tracks for Web Components]]></title>
         <id>https://calendar.perfplanet.com/?p=3189</id>
@@ -14,6 +45,41 @@
         <summary type="html"><![CDATA[When I’m staring at a slow page, I usually open the Performance panel in Chrome DevTools and record a profile, click around and use the page and then look over the results in the timeline view, where I study the different tracks for network requests and for the main thread, to see if I can […]]]></summary>
         <author>
             <name>Den Odell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The joy of constantly updating my own website]]></title>
+        <id>https://cassidoo.co/post/constant-website-updates/</id>
+        <link href="https://cassidoo.co/post/constant-website-updates/"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Our websites are our spaces to do whatever you want with them, for better or for worse!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Metacleaner]]></title>
+        <id>https://xkcd.com/3334/</id>
+        <link href="https://xkcd.com/3334/"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/metacleaner.png" title="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." alt="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What if your SVG could take arguments?]]></title>
+        <id>https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/</id>
+        <link href="https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[SVG is really cool and can be styled by using CSS. At least, up to a point. When you want to display your SVG by using it as the source of an <img> tag, or as the URL of a CSS background-image property, your styling options become severely limited. Suddenly, your SVG is a black box, a static image which you can't style anymore.
+But what if that wasn't the case anymore? What if your SVG, no matter how it's being used, could accept arguments from the outside?
+With link parameters, you can!
+What are link parameters?
+Link parameters unlock something we've wanted to do for a long time. Imagine the following situation:
+Your designer gives you a really nice image to display on your site. You have the image as an SVG file and, to display it, you have several options. The most obvious one is to jus…]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
         </author>
     </entry>
     <entry>
@@ -535,6 +601,20 @@ This post appeared first on https://blog.tomayac.com/2026/11/29/on-the-2026-gene
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The Poverty of Software]]></title>
+        <id>https://www.baldurbjarnason.com/2026/poverty-of-software/</id>
+        <link href="https://www.baldurbjarnason.com/2026/poverty-of-software/"/>
+        <updated>2026-11-28T14:12:00.000Z</updated>
+        <summary type="html"><![CDATA[One of my major frustrations with the modern software environment is how little we have of actually useful and productive software, outside a few highly specific niches.
+We have had an overabundance of Software-as-a-Service “offerings” which usually do little more than wrap a shitty, generic UI around a poorly-thought-out data model
+We’ve also seen a steady deterioration in our preexisting “actually productive” software. WordPress is a mess. Word is now a messy, unreliable cloud-local hybrid. Lightroom and Photoshop now directly compromise the integrity of professional work by constantly pushing “AI” when it isn’t needed.
+But what also annoys me, even as we face an explosion of generative pap are the obvious gaps in the market.
+Like content management systems and ecommerce sites, for examp…]]></summary>
+        <author>
+            <name>Baldur Bjarnason's Notes on the Web</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
         <id>https://css-tricks.com/?p=398761</id>
         <link href="https://css-tricks.com/using-light-dark-without-getting-caught-out/"/>
@@ -543,6 +623,22 @@ This post appeared first on https://blog.tomayac.com/2026/11/29/on-the-2026-gene
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Black Friday sale!]]></title>
+        <id>https://www.baldurbjarnason.com/2026/black-friday-2026/</id>
+        <link href="https://www.baldurbjarnason.com/2026/black-friday-2026/"/>
+        <updated>2026-11-27T11:15:00.000Z</updated>
+        <summary type="html"><![CDATA[This sale is now over. Original post is below.
+For this Black Friday I’m offering a 50% discount on my books, the premium newsletter, and the bundle that includes all of both.
+For those of us who are making a living selling books and the like, this sale is the most important one of the year. Today’s sales are what pays for much of our bills. So, I would really appreciate it if you could spread the word where you can, not just about my sale, but the sales of others whose writing you like and want to see more of.
+For many, this is the make-or-break day for the coming months.
+And if you aren’t in the position to buy something outright, I also have a Liberapay profile for donations. For those of you who want to support the newsletter, podcast, or YouTube channel, but can’t spare as much.
+
+Eboo…]]></summary>
+        <author>
+            <name>Baldur Bjarnason's Notes on the Web</name>
         </author>
     </entry>
     <entry>
@@ -669,6 +765,16 @@ The letter has garnered incredible support. We want to say a massive thank you t
     </entry>
     <entry>
         <title type="html"><![CDATA[BeatPad]]></title>
+        <id>https://patrickbrosset.com/lab/beatpad/</id>
+        <link href="https://patrickbrosset.com/lab/beatpad/"/>
+        <updated>2026-11-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A beat maker pad that works with touch, mouse, and keyboard. Sample sounds from the microphone, tweak every pad, and use it as a WebMIDI controller for a DAW like GarageBand.]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BeatPad]]></title>
         <id>https://patrickbrosset.com/lab/beatpad</id>
         <link href="https://patrickbrosset.com/lab/beatpad"/>
         <updated>2026-11-27T00:00:00.000Z</updated>
@@ -729,6 +835,17 @@ Original link: simonwillison.net/[…]/select-styling]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Brief winter snow]]></title>
+        <id>https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/</id>
+        <link href="https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/"/>
+        <updated>2026-11-25T16:05:00.000Z</updated>
+        <summary type="html"><![CDATA[Snow came and went here in Hveragerði, but not without me capturing a few shots of horses in snow.
+I can’t make up my mind which one of the first two I prefer, but then I realised I don’t have to choose. I can just publish both.]]></summary>
+        <author>
+            <name>Baldur Bjarnason's Notes on the Web</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
         <id>https://css-tricks.com/?p=398743</id>
         <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
@@ -738,6 +855,27 @@ We’re going full 2013-meets-2026 with an art-directed piece that …
 RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[There’s hope on the other side (and a crass black friday sale!)]]></title>
+        <id>https://www.baldurbjarnason.com/2026/theres-hope-on-the-other-side/</id>
+        <link href="https://www.baldurbjarnason.com/2026/theres-hope-on-the-other-side/"/>
+        <updated>2026-11-25T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Much of what I’ve been writing about lately looks quite depressing. If you look through my last few posts, each looks more depressing than the other.
+“AI” causing widespread deskilling which is likely to lower our pay.
+Algorithms leading people to censor themselves.
+How our job has been changed so that it no longer depends on our expertise and instead puts us in a position of incompetence.
+How unions don’t fix employers (still useful, though).
+That software developers, largely, aren’t doing so well.
+These are not uplifting essays and, as everything everywhere looks increasingly dire, it’s reasonable to ask why?
+Why put yourself through this?
+Why dive into topics where people are mostly kind of miserable?
+Why look into the void when you don’t have to?
+Well…
+Because there’s hope on the other…]]></summary>
+        <author>
+            <name>Baldur Bjarnason's Notes on the Web</name>
         </author>
     </entry>
     <entry>
@@ -789,6 +927,16 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/cesium_atom.png" title="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." alt="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." />]]></summary>
         <author>
             <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mixin Zen Garden]]></title>
+        <id>https://patrickbrosset.com/lab/mixins-zen-garden/</id>
+        <link href="https://patrickbrosset.com/lab/mixins-zen-garden/"/>
+        <updated>2026-11-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
         </author>
     </entry>
     <entry>
@@ -1181,6 +1329,16 @@ When Everything Has Changed, What Do We Do Next? originally handwritten and publ
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Autumn fields and horses]]></title>
+        <id>https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/</id>
+        <link href="https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/"/>
+        <updated>2026-11-18T14:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Here are a few late autumn photos that I took about a month ago.]]></summary>
+        <author>
+            <name>Baldur Bjarnason's Notes on the Web</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Life after coding]]></title>
         <id>https://gomakethings.com/articles/life-after-coding/</id>
         <link href="https://gomakethings.com/articles/life-after-coding/"/>
@@ -1191,6 +1349,25 @@ I’m not alone, either.
 I posted about this in a handful of online communities I’m in, and so many developers are struggling with these same feelings.]]></summary>
         <author>
             <name>Go Make Things</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘AI’ might be the end of our careers]]></title>
+        <id>https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/</id>
+        <link href="https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/"/>
+        <updated>2026-11-18T12:38:00.000Z</updated>
+        <summary type="html"><![CDATA[I never planned on becoming a software developer, and these days it feels like my exit from the industry might be similarly unplanned.
+The video version is on YouTube.
+‘AI’ might be the end of our careers
+  
+  Download audio
+
+Shifts in power #
+My education and training is entirely in art, literature, and media. Like many of my generation I got into web development because it was, quite simply, one of the more interesting things happening in the late nineties that a young person could get into without a big investment.
+Web and software development turned out to be a decent job with decent pay. Even with my tendency to work for charities, publishers, and cash-strapped media outfits, dev work has always been a steady gig that paid okay.
+But I’m increasingly concerned that the future might be …]]></summary>
+        <author>
+            <name>Baldur Bjarnason's Notes on the Web</name>
         </author>
     </entry>
     <entry>
@@ -1401,6 +1578,16 @@ There’s even a ! flag to signal a breaking change to your cowo…]]></summary>
     </entry>
     <entry>
         <title type="html"><![CDATA[One transparency value to rule them all, with CSS <code>alpha()</code>]]></title>
+        <id>https://patrickbrosset.com/lab/alpha-shared-transparency/</id>
+        <link href="https://patrickbrosset.com/lab/alpha-shared-transparency/"/>
+        <updated>2026-11-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The CSS alpha() function is now Baseline Newly available, so all 3 major browser engines support it, e.g. alpha(from red / 0.5). This fake OS uses it to drive a bunch of borders, backgrounds, and shadows that all react to the same transparency value in different ways.]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One transparency value to rule them all, with CSS <code>alpha()</code>]]></title>
         <id>https://patrickbrosset.com/lab/alpha-shared-transparency</id>
         <link href="https://patrickbrosset.com/lab/alpha-shared-transparency"/>
         <updated>2026-11-13T00:00:00.000Z</updated>
@@ -1482,6 +1669,16 @@ Naturally, this piqued my curiosity because all of that has one thing in common:
     </entry>
     <entry>
         <title type="html"><![CDATA[Who shipped first?]]></title>
+        <id>https://patrickbrosset.com/lab/who-shipped-first/</id>
+        <link href="https://patrickbrosset.com/lab/who-shipped-first/"/>
+        <updated>2026-11-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Which browser engine, Chromium, Gecko or WebKit, shipped web features first? Totals, trend over time, and a feature list, built from the web-features dataset.]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Who shipped first?]]></title>
         <id>https://patrickbrosset.com/lab/who-shipped-first</id>
         <link href="https://patrickbrosset.com/lab/who-shipped-first"/>
         <updated>2026-11-10T00:00:00.000Z</updated>
@@ -1508,16 +1705,6 @@ Naturally, this piqued my curiosity because all of that has one thing in common:
         <summary type="html"><![CDATA[I’ve recently been playing with a bunch of personal AI agents such as Meta’s Muse, Claude’s Duet, Instinct and Openclaw. I’m learning a lot about how they tend to behave, both from the perspective of a user, but also as a service owner via my WhenIsBins.com agentic testbed. For example, I’ve written code so WhenIsBins […]]]></summary>
         <author>
             <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hacking a new home screen for my Samsung TV]]></title>
-        <id>https://cassidoo.co/post/hacking-samsung-tv-screen/</id>
-        <link href="https://cassidoo.co/post/hacking-samsung-tv-screen/"/>
-        <updated>2026-11-08T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I used Nathan Clark's CleanFrame project to make my 2021 Samsung TV work and feel better!]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
