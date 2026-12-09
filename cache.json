@@ -6,6 +6,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398903",
+          "author": "Geoff Graham",
+          "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!\nWhat’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-23/",
+          "publishedOn": "2026-12-08T14:45:43.000Z",
+          "wordCount": 2925,
+          "title": "What’s !important Newsletter #23",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398876",
           "author": "Temani Afif",
           "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -106,6 +116,16 @@
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
         },
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398637",
+          "author": "Geoff Graham",
+          "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-22/",
+          "publishedOn": "2026-11-23T19:33:31.000Z",
+          "wordCount": 2636,
+          "title": "What’s !important Newsletter #22",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=396490",
           "author": "Steve Frenzel",
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -192,6 +212,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "author": "hello@smashingmagazine.com (Luke Murphy)",
+          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedOn": "2026-12-08T10:00:00.000Z",
+          "wordCount": null,
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
           "author": "hello@smashingmagazine.com (Naima Nasrullah)",
@@ -650,16 +685,6 @@
           "wordCount": 2667,
           "title": "RSS Club #010: Chatbots",
           "imageUrl": "https://dbushell.com/assets/images/ogimage.png"
-        },
-        {
-          "id": "https://dbushell.com/2026/11/09/dark-mode/",
-          "author": null,
-          "description": "Apple invented dark mode again! They’re calling the new feature Adaptive Dark Mode™. I’m learning that other browsers already had a similar feature. I assumed people relied on add-ons like Dark Reader (and millions do). Regardless, pushing what is effectively an accessibility option to the forefront […]",
-          "link": "https://dbushell.com/2026/11/09/dark-mode/",
-          "publishedOn": "2026-11-09T15:00:00.000Z",
-          "wordCount": 2671,
-          "title": "I was wrong about dark mode",
-          "imageUrl": "https://dbushell.com/images/articles/2026-11-09-dark-mode.png"
         }
       ]
     },
@@ -928,6 +953,16 @@
       "feedUrl": "https://remysharp.com/feed.xml",
       "siteUrl": "https://remysharp.com",
       "articles": [
+        {
+          "id": "death-of-the-author",
+          "author": null,
+          "description": "Complex characters and surprisingly good book within a book.\nI've always enjoyed Okorafor's books and so when this came out in 2025, the title intrigued me and I immediately bought it. Weirdly this book took me a long time (competitively) to read, but it didn't feel like a slog.\nZelu is a fascinating character, and deeply layered. For a large part of the book I really felt for her and her struggles when her family wouldn't listen or support her. I would find myself getting quite upset, frustrated and annoyed with the family characters for the way they would behave towards Zelu - like Zelu had this constant uphill battle just to exist.\nI don't think it's a spoiler to say, Zelu writes a book, and within Death of the Author, that book's chapters are included. At first I didn't quite know why, but somehow I found myself very much engaged with these extra characters and impressively Okorafor gives us two stories that on the surface are two independent stories, whilst they're very much connected.\nI doubt it, but there's also a potential question as to what I had even read - which is the \"real\" story and which is the story within a story.\nA superb book, with superb characters. I've also never read a book where the protagonist is disabled and it's left me wondering why or even how.",
+          "link": "https://remysharp.com/books/2026/death-of-the-author",
+          "publishedOn": "2026-12-08T00:00:00.000Z",
+          "wordCount": 802,
+          "title": "Death of the Author [book]",
+          "imageUrl": null
+        },
         {
           "id": "on-ffconf-2026",
           "author": null,
@@ -1202,16 +1237,6 @@
           "wordCount": 4149,
           "title": "What the Cabinet Secretary’s new Frontier Teams will need",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-13-at-11.05.01.png"
-        },
-        {
-          "id": "http://loosemore.com/?p=598",
-          "author": "Tom Loosemore",
-          "description": "I’ve recently been playing with a bunch of personal AI agents such as Meta’s Muse, Claude’s Duet, Instinct and Openclaw. I’m learning a lot about how they tend to behave, both from the perspective of a user, but also as a service owner via my WhenIsBins.com agentic testbed. For example, I’ve written code so WhenIsBins […]",
-          "link": "https://loosemore.com/2026/11/09/user-research-with-ai-agents-to-disprove-a-hypothesis/",
-          "publishedOn": "2026-11-09T12:49:14.000Z",
-          "wordCount": 3784,
-          "title": "User research with AI Agents to disprove a hypothesis",
-          "imageUrl": "https://s0.wp.com/i/blank.jpg?m=1383295312i"
         }
       ]
     },
@@ -1249,6 +1274,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/using-monolisa/",
+          "author": null,
+          "description": "I updated my website to use the latest MonoLisa font, and I love it!",
+          "link": "https://cassidoo.co/post/using-monolisa/",
+          "publishedOn": "2026-12-08T00:00:00.000Z",
+          "wordCount": null,
+          "title": "I love fonts (and updated my website)",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/constant-website-updates/",
           "author": null,
@@ -1426,13 +1461,13 @@
       "siteUrl": "https://infrequently.org/feed/feed.xml",
       "articles": [
         {
-          "id": "https://infrequently.org/2026/11/app-stores-pwas-and-corruption/",
+          "id": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
           "author": null,
-          "description": "While I'm not shy about my pro-democracy, anti-authoritarian politics, this blog has kept to a more technical lane, veering into policy only out of necessity. As the scale of the web's setbacks at the hands of proprietary forces became clear, it became urgent to explain them and raise the alarm. But politics are inescapable now; the abuses inherent in centralised control of native app platforms aren't just enabling violent repression on foreign shores, but threaten the democracy I call home.\nNot coincidentally, the same forces have driven up prices for consumers and businesses. The control demanded by app stores has served to excuse insufficient platform security while concentrating wealth to a shocking degree, warping public policy along the way.\nThe moral outrages of ICE are just the lat…",
-          "link": "https://infrequently.org/2026/11/app-stores-pwas-and-corruption/",
-          "publishedOn": "2026-11-08T00:00:00.000Z",
+          "description": "Video and slides of my war stories from performance.now() are up. For reasons covered in the talk, it's challenging to publicly discuss the disasters that have been crossing my desk on a weekly basis for the past decade.\nContents\n\nPerformance is a Function of Mastery\n\"It's dangerous to go alone! Take this.\"\nNotes for Managers\n\nThe unceasing parade of failure has systemic root causes. False stories, propagated through wilful ignorance and the quasi-religion of frameworkism, have encouraged intellectual surrender by engineers and managers, leaving them without a working model of their systems — or even a firm grasp of who they're building for.1 Vanishingly few achieve performance that delivers accelerating returns, instead toiling endlessly to keep endemically disastrous performance from bec…",
+          "link": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
+          "publishedOn": "2026-12-08T00:00:00.000Z",
           "wordCount": null,
-          "title": "Corruption Is A Cost-of-Living Issue: App Store Edition",
+          "title": "Contemporary Web Architecture Guidance",
           "imageUrl": null
         }
       ]
@@ -1653,6 +1688,16 @@
       "siteUrl": "https://patrickbrosset.com/feed.xml",
       "articles": [
         {
+          "id": "https://patrickbrosset.com/lab/falling-scroll-progress/",
+          "author": null,
+          "description": "A tiny stick figure falls down the page as you scroll and gets swallowed by a hole. This is an experimental demo that uses SVG, a bunch of CSS math, scroll-driven animations, and the upcoming CSS link-parameters feature. To learn more, read What if your SVG could take arguments?",
+          "link": "https://patrickbrosset.com/lab/falling-scroll-progress/",
+          "publishedOn": "2026-12-08T00:00:00.000Z",
+          "wordCount": 1140,
+          "title": "Falling down the page - A scrolling indicator",
+          "imageUrl": null
+        },
+        {
           "id": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/",
           "author": null,
           "description": "SVG is really cool and can be styled by using CSS. At least, up to a point. When you want to display your SVG by using it as the source of an <img> tag, or as the URL of a CSS background-image property, your styling options become severely limited. Suddenly, your SVG is a black box, a static image which you can't style anymore.\nBut what if that wasn't the case anymore? What if your SVG, no matter how it's being used, could accept arguments from the outside?\nWith link parameters, you can!\nWhat are link parameters?\nLink parameters unlock something we've wanted to do for a long time. Imagine the following situation:\nYour designer gives you a really nice image to display on your site. You have the image as an SVG file and, to display it, you have several options. The most obvious one is to jus…",
@@ -1765,6 +1810,16 @@
       "feedUrl": "https://webrtchacks.com/feed/",
       "siteUrl": "https://webrtchacks.com/",
       "articles": [
+        {
+          "id": "https://webrtchacks.com/?p=5164",
+          "author": "Philipp Hancke",
+          "description": "Philipp Hancke explains how post-quantum cryptography changes WebRTC’s DTLS handshake, which browsers support hybrid key exchange, and how to check what your call negotiated.\nThe post What moving to Post-Quantum Cryptography means for WebRTC appeared first on webrtcHacks.",
+          "link": "https://webrtchacks.com/post-quantum-cryptography-webrtc/",
+          "publishedOn": "2026-12-08T19:00:00.000Z",
+          "wordCount": null,
+          "title": "What moving to Post-Quantum Cryptography means for WebRTC",
+          "imageUrl": null
+        },
         {
           "id": "https://webrtchacks.com/?p=5142",
           "author": "Sam Bhattacharyya",
@@ -1963,6 +2018,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3194",
+          "author": "Ethan Gardner",
+          "description": "A few years ago I commissioned a custom guitar. The builder (aka luthier) was a complete stranger who lived in a city I’ve never been to, and I paid him thousands of dollars to make a guitar that I couldn’t try beforehand (crazy, right?). All I had to go on were some reviews and his […]",
+          "link": "https://calendar.perfplanet.com/2026/putting-field-data-within-reach/",
+          "publishedOn": "2026-12-09T05:55:41.000Z",
+          "wordCount": null,
+          "title": "Putting Field Data Within Reach",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3192",
           "author": "Jad Joubran",
