@@ -2,10 +2,93 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T08:55:03.314Z</updated>
+    <updated>2026-12-10T12:25:13.013Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[GTA VI]]></title>
+        <id>https://dbushell.com/2026/12/10/gta-vi/</id>
+        <link href="https://dbushell.com/2026/12/10/gta-vi/"/>
+        <updated>2026-12-10T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I just completed Grand Theft Auto VI on the PS5 and I have words to say! I’ll start with spoiler-free opinions. I’ll give progressively larger spoiler warnings as I move into dangerous territory. Everything I discuss is relative to Rockstar’s previous two games: GTA V and Red Dead Redemption 2 […]]]></summary>
+        <author>
+            <name>dbushell.com (blog)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A primer on the @starting-style rule?]]></title>
+        <id>https://piccalil.li/blog/a-primer-on-the-starting-style-rule/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/blog/a-primer-on-the-starting-style-rule/?ref=main-rss-feed"/>
+        <updated>2026-12-10T11:55:00.000Z</updated>
+        <summary type="html"><![CDATA[The @keyframes rule has enabled multi-step animations for years. For simple state changes however, it’s better to use the transition property, because transitions can be interrupted at any time and revert cleanly. The downside though, is that for elements that are newly added to the DOM or become visible via display: none, there’s no initial value, so no transition occurs. This is exactly where @starting-style comes in to help.
+It has been a baseline feature since August 2024 and is now available to about 93% of users. It allows you to design transitions for elements that are initially invisible, because they are added to the DOM via a JavaScript process or had their visibility toggled from display: none, for example.
+This is possible by defining the styles in a @starting-style block, from…]]></summary>
+        <author>
+            <name>Felix Graßl</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Speed in not enough]]></title>
+        <id>https://calendar.perfplanet.com/?p=3196</id>
+        <link href="https://calendar.perfplanet.com/2026/speed-in-not-enough/"/>
+        <updated>2026-12-10T04:49:36.000Z</updated>
+        <summary type="html"><![CDATA[A Fast Page Is Not the Whole Experience A product page appears quickly, its layout stays stable, and the buttons respond without delay. From a technical performance perspective, everything looks good. Yet a shopper navigating with a keyboard cannot complete the checkout, while another visitor struggles to find the information they need. The page may […]]]></summary>
+        <author>
+            <name>Edwin Molina HernÃ¡ndez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Think I Want Closing Any Main Application Window To Be A Meaningless Action]]></title>
+        <id>https://chriscoyier.net/?p=30021</id>
+        <link href="https://chriscoyier.net/2026/12/09/just-reopen-please/"/>
+        <updated>2026-12-09T23:06:13.000Z</updated>
+        <summary type="html"><![CDATA[On macOS, there is no certainty about what any given application will do when you close its main window. Isn’t it weird that you just have to use macOS a lot and develop muscle memory for how different apps behave differently? The application might quit entirely. The Canon EOS Utility I used to use was […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zorin OS 18.2 with browser choice screen]]></title>
+        <id>https://brucelawson.co.uk/?p=16776</id>
+        <link href="https://brucelawson.co.uk/2026/zorin-os-18-2-with-browser-choice-screen/"/>
+        <updated>2026-12-09T17:24:05.000Z</updated>
+        <summary type="html"><![CDATA[Last year, I wrote about how I upcycled an old computer belonging to my octogenerian mum to run Zorin OS instead of a dangerously out-of-date Windows 10, and easily installed Vivaldi browser so she could browse safely, without A.I. or Crytpo nonsense. She’s still happy with it, and the nice folks at Zorin contacted Vivaldi […]]]></summary>
+        <author>
+            <name>Bruce</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[7 CSS Features I Use For Writing Concise Code]]></title>
+        <id>https://css-tricks.com/?p=396696</id>
+        <link href="https://css-tricks.com/7-css-features-for-concise-code/"/>
+        <updated>2026-12-09T15:05:36.000Z</updated>
+        <summary type="html"><![CDATA[A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.
+7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web-Perf Wednesday 021 – CrUX’s LCP Improvement Needs an Explanation]]></title>
+        <id>https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/</id>
+        <link href="https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/"/>
+        <updated>2026-12-09T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CrUX reports a sharp improvement in LCP without a known cause, while Firefox makes navigation performance easier to measure and improve.]]></summary>
+        <author>
+            <name>CSS Wizardry</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet Maturing Design Systems, A Brand-New Smashing Book]]></title>
+        <id>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</id>
+        <link href="https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"/>
+        <updated>2026-12-09T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Putting Field Data Within Reach]]></title>
         <id>https://calendar.perfplanet.com/?p=3194</id>
@@ -14,6 +97,36 @@
         <summary type="html"><![CDATA[A few years ago I commissioned a custom guitar. The builder (aka luthier) was a complete stranger who lived in a city I’ve never been to, and I paid him thousands of dollars to make a guitar that I couldn’t try beforehand (crazy, right?). All I had to go on were some reviews and his […]]]></summary>
         <author>
             <name>Ethan Gardner</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Design, Input and History]]></title>
+        <id>https://bkardell.com/blog/InputAndHistory.html</id>
+        <link href="https://bkardell.com/blog/InputAndHistory.html"/>
+        <updated>2026-12-09T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[One of my favorite things to mention to people is all of the problems with the design of . People seem drawn to propose things like that, with a type attribute (or something similar) as if it is a pattern that we should follow; however, it's largely agreed among browser folk today that it isn't.]]></summary>
+        <author>
+            <name>bkardell.com rss feed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Relative Units in CSS: cqi and rch]]></title>
+        <id>https://cassidoo.co/post/cqi-rch-css/</id>
+        <link href="https://cassidoo.co/post/cqi-rch-css/"/>
+        <updated>2026-12-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I learned about the CSS units cqi and rch while working on some layouts, and they're very handy!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Restrictions]]></title>
+        <id>https://xkcd.com/3335/</id>
+        <link href="https://xkcd.com/3335/"/>
+        <updated>2026-12-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/restrictions.png" title="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember." alt="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1742,54 +1855,6 @@ But as JavaScript frameworks became increasingly ubiquitous, we saw the things I
         <summary type="html"><![CDATA[Prebid 11.48 makes its jsDelivr manifest cacheable, removing 67 KB of repeat downloads for sites that use the web bundler.]]></summary>
         <author>
             <name>CSS Wizardry</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Candidate Statement for the 2026 W3C TAG Election]]></title>
-        <id>https://lea.verou.me/blog/2026/tag/</id>
-        <link href="https://lea.verou.me/blog/2026/tag/"/>
-        <updated>2026-11-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Group photo of the W3C TAG in July 2022 with me to the left of Sir Tim Berners-Lee (inventor of the Web and TAG chair emeritus).
-Photo credit: Dan Appelquist
-I had the great honor of being elected to the TAG by the W3C membership in 2020 and again in 2022, serving two terms from 2021 to 2025.
-After a two-year break, this year I’m running to return, thanks to Google, Microsoft, and OpenJS Foundation pooling resources to make it possible. 💙
-The W3C Technical Architecture Group (TAG) is the Working Group that ensures that Web Platform technologies are usable and follow consistent design principles, whether they are created inside or outside W3C. It advocates for the needs of everyone who uses the Web and everyone who works on the Web.
-If you work for a company that is a W3C Member, please co…]]></summary>
-        <author>
-            <name>Lea Verou’s blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a bike computer from scratch]]></title>
-        <id>https://marvinh.dev/blog/bike-computer/</id>
-        <link href="https://marvinh.dev/blog/bike-computer/"/>
-        <updated>2026-11-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Modern bike computers are exposed to all elements and have to function under extreme conditions. Whether it's heat, cold or heavy rain, they are expected to perform flawlessly. And they are packed with features too: Route navigation via GPS, lights, tracking your current gear (for electronic groupsets) and lots of athlete sensor data like heart rate, power data (sometimes left + right leg individually), cadence and much more.
-Naturally, this piqued my curiosity because all of that has one thing in common: It consumes energy! How efficient can you make that? A bike computer has limited battery and there are cyclists who sometimes ride days through remote areas without power. This must come with crazy optimizations on both the software and hardware level.
-
-  Bike computer connected to a rada…]]></summary>
-        <author>
-            <name>Marvin Hagemeister</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Who shipped first?]]></title>
-        <id>https://patrickbrosset.com/lab/who-shipped-first/</id>
-        <link href="https://patrickbrosset.com/lab/who-shipped-first/"/>
-        <updated>2026-11-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Which browser engine, Chromium, Gecko or WebKit, shipped web features first? Totals, trend over time, and a feature list, built from the web-features dataset.]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Who shipped first?]]></title>
-        <id>https://patrickbrosset.com/lab/who-shipped-first</id>
-        <link href="https://patrickbrosset.com/lab/who-shipped-first"/>
-        <updated>2026-11-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Which browser engine, Chromium, Gecko or WebKit, shipped web features first? Totals, trend over time, and a feature list, built from the web-features dataset.]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
         </author>
     </entry>
 </feed>
