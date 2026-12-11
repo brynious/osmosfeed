@@ -826,16 +826,6 @@
           "wordCount": 5976,
           "title": "Wasting Time",
           "imageUrl": "https://gomakethings.com/img/og.png"
-        },
-        {
-          "id": "https://gomakethings.com/articles/for-and-against/",
-          "author": null,
-          "description": "Yesterday, good internet friend Baldur Bjarnason shared a series of shorts he made on why he doesn’t use generative AI, and it got me thinking about how much of my career has spent being against things.\nEarly in my career, I was for web performance and accessibility and building cool things.\nBut as JavaScript frameworks became increasingly ubiquitous, we saw the things I was for start to degrade rapidly. Sites got slower and harder to use.",
-          "link": "https://gomakethings.com/articles/for-and-against/",
-          "publishedOn": "2026-11-11T14:30:00.000Z",
-          "wordCount": 6238,
-          "title": "For and against",
-          "imageUrl": "https://gomakethings.com/img/og.png"
         }
       ]
     },
@@ -1320,6 +1310,16 @@
       "siteUrl": "https://cassidoo.co/",
       "articles": [
         {
+          "id": "https://cassidoo.co/post/breakout-grid-css/",
+          "author": null,
+          "description": "I added a breakout grid feature to the CSS in my open source blog template!",
+          "link": "https://cassidoo.co/post/breakout-grid-css/",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Adding a breakout grid layout to my blog template",
+          "imageUrl": null
+        },
+        {
           "id": "https://cassidoo.co/post/cqi-rch-css/",
           "author": null,
           "description": "I learned about the CSS units cqi and rch while working on some layouts, and they're very handy!",
@@ -1753,6 +1753,26 @@
       "siteUrl": "https://patrickbrosset.com/feed.xml",
       "articles": [
         {
+          "id": "https://patrickbrosset.com/articles/2026-12-11-wait-is-it-christmas-already/",
+          "author": null,
+          "description": "Christmas is early this year for the web platform, with new and upcoming web platform features, recent Baseline milestones, and Interop on the horizon! ❄️🎄🎁🎅\nWeb Install is here\nMy team at Microsoft has shipped an absolute banger: Web Install is here!\nDrop in a simple <install> element or use the navigator.install() API, and make your app (and other apps) much easier to install.\nCheck out Making the web a better place to discover and install apps.\nMixins and link parameters are coming soon\nMy team has also been hard at work on the next big features for the web platform:\nCSS Mixins are coming very soon!\nDefine useful bits of CSS with @mixin and reuse them all over the place with @apply.\nCheck out The beauty of CSS mixins.\nLink Parameters are next!\nTheme your SVG files, directly from CSS,…",
+          "link": "https://patrickbrosset.com/articles/2026-12-11-wait-is-it-christmas-already/",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Wait! Is it Christmas already?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://patrickbrosset.com/articles/2026-12-10-making-the-web-a-better-place-to-discover-and-install-apps/",
+          "author": null,
+          "description": "Read the full article at https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+          "link": "https://patrickbrosset.com/articles/2026-12-10-making-the-web-a-better-place-to-discover-and-install-apps/",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Making the web a better place to discover and install apps",
+          "imageUrl": null
+        },
+        {
           "id": "https://patrickbrosset.com/lab/falling-scroll-progress/",
           "author": null,
           "description": "A tiny stick figure falls down the page as you scroll and gets swallowed by a hole. This is an experimental demo that uses SVG, a bunch of CSS math, scroll-driven animations, and the upcoming CSS link-parameters feature. To learn more, read What if your SVG could take arguments?",
@@ -1927,16 +1947,6 @@
           "wordCount": null,
           "title": "Web-Perf Wednesday 018 – Soft Navigations Lift the CrUX Pass Rate",
           "imageUrl": null
-        },
-        {
-          "id": "https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/",
-          "author": null,
-          "description": "Prebid 11.48 makes its jsDelivr manifest cacheable, removing 67 KB of repeat downloads for sites that use the web bundler.",
-          "link": "https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/",
-          "publishedOn": "2026-11-11T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Web-Perf Wednesday 017 – Prebid Stops Re-downloading Its Manifest",
-          "imageUrl": null
         }
       ]
     },
@@ -2004,6 +2014,16 @@
       "feedUrl": "https://piccalil.li/feed.xml",
       "siteUrl": "https://piccalil.li/",
       "articles": [
+        {
+          "id": "https://piccalil.li/the-index/210/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "AI makes your job a Gacha Game\nAt some point, businesses are gonna get tired of feeling like they are spinning a roulette wheel or pulling a slot machine arm or buying a loot box in Call of Duty whenever they ask one of their workers to complete a task using ordinary business software.\nLet’s create random() CSS shapes\nSome really cool examples of using random() here.\nThe command element\nHeydon explaining HTML elements like only Heydon can.\nExclude shorts from YouTube RSS feeds\nA very handy trick!\nA primer on the @starting-style rule?\nThe @starting-style rule gives us capabilities with transitions that we could only dream of in the past! Felix Graßl has popped along to give you a primer on how it works, with some examples of when it’s really useful.\nThe artist helping palliative care patients find their voice\nThis is lovely.\nP.S. all of our courses are 35% cheaper over the holiday period.\nSponsor message\n\nAdd powerful image and video editing to any web app in minutes\nPintura is a native-like JavaScript image and video editor that feels intuitive to use across mobile, desktop, and tablet.\nHelp your users edit profile pictures, upload photos for print, personalise a card for a flower bouquet, annotate crime scenes (not kidding), or format letters when you’re in prison (still not kidding). Pintura makes it all easier.\nTry the live demo",
+          "link": "https://piccalil.li/the-index/210/?ref=main-rss-feed",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The Index: Issue #210",
+          "imageUrl": null
+        },
         {
           "id": "https://piccalil.li/blog/a-primer-on-the-starting-style-rule/?ref=main-rss-feed",
           "author": "Felix Graßl",

@@ -2,10 +2,59 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-10T12:25:13.013Z</updated>
+    <updated>2026-12-11T13:05:10.087Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Wait! Is it Christmas already?]]></title>
+        <id>https://patrickbrosset.com/articles/2026-12-11-wait-is-it-christmas-already/</id>
+        <link href="https://patrickbrosset.com/articles/2026-12-11-wait-is-it-christmas-already/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Christmas is early this year for the web platform, with new and upcoming web platform features, recent Baseline milestones, and Interop on the horizon! ❄️🎄🎁🎅
+Web Install is here
+My team at Microsoft has shipped an absolute banger: Web Install is here!
+Drop in a simple <install> element or use the navigator.install() API, and make your app (and other apps) much easier to install.
+Check out Making the web a better place to discover and install apps.
+Mixins and link parameters are coming soon
+My team has also been hard at work on the next big features for the web platform:
+CSS Mixins are coming very soon!
+Define useful bits of CSS with @mixin and reuse them all over the place with @apply.
+Check out The beauty of CSS mixins.
+Link Parameters are next!
+Theme your SVG files, directly from CSS,…]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Index: Issue #210]]></title>
+        <id>https://piccalil.li/the-index/210/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/the-index/210/?ref=main-rss-feed"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI makes your job a Gacha Game
+At some point, businesses are gonna get tired of feeling like they are spinning a roulette wheel or pulling a slot machine arm or buying a loot box in Call of Duty whenever they ask one of their workers to complete a task using ordinary business software.
+Let’s create random() CSS shapes
+Some really cool examples of using random() here.
+The command element
+Heydon explaining HTML elements like only Heydon can.
+Exclude shorts from YouTube RSS feeds
+A very handy trick!
+A primer on the @starting-style rule?
+The @starting-style rule gives us capabilities with transitions that we could only dream of in the past! Felix Graßl has popped along to give you a primer on how it works, with some examples of when it’s really useful.
+The artist helping palliative care patients find their voice
+This is lovely.
+P.S. all of our courses are 35% cheaper over the holiday period.
+Sponsor message
+
+Add powerful image and video editing to any web app in minutes
+Pintura is a native-like JavaScript image and video editor that feels intuitive to use across mobile, desktop, and tablet.
+Help your users edit profile pictures, upload photos for print, personalise a card for a flower bouquet, annotate crime scenes (not kidding), or format letters when you’re in prison (still not kidding). Pintura makes it all easier.
+Try the live demo]]></summary>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[GTA VI]]></title>
         <id>https://dbushell.com/2026/12/10/gta-vi/</id>
@@ -36,6 +85,26 @@ This is possible by defining the styles in a @starting-style block, from…]]></
         <summary type="html"><![CDATA[A Fast Page Is Not the Whole Experience A product page appears quickly, its layout stays stable, and the buttons respond without delay. From a technical performance perspective, everything looks good. Yet a shopper navigating with a keyboard cannot complete the checkout, while another visitor struggles to find the information they need. The page may […]]]></summary>
         <author>
             <name>Edwin Molina HernÃ¡ndez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adding a breakout grid layout to my blog template]]></title>
+        <id>https://cassidoo.co/post/breakout-grid-css/</id>
+        <link href="https://cassidoo.co/post/breakout-grid-css/"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I added a breakout grid feature to the CSS in my open source blog template!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Making the web a better place to discover and install apps]]></title>
+        <id>https://patrickbrosset.com/articles/2026-12-10-making-the-web-a-better-place-to-discover-and-install-apps/</id>
+        <link href="https://patrickbrosset.com/articles/2026-12-10-making-the-web-a-better-place-to-discover-and-install-apps/"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Read the full article at https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
         </author>
     </entry>
     <entry>
@@ -1833,28 +1902,6 @@ Beyond 12 Columns: Designing Layouts With Personality originally handwritten and
         <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Victor Yocco)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[For and against]]></title>
-        <id>https://gomakethings.com/articles/for-and-against/</id>
-        <link href="https://gomakethings.com/articles/for-and-against/"/>
-        <updated>2026-11-11T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Yesterday, good internet friend Baldur Bjarnason shared a series of shorts he made on why he doesn’t use generative AI, and it got me thinking about how much of my career has spent being against things.
-Early in my career, I was for web performance and accessibility and building cool things.
-But as JavaScript frameworks became increasingly ubiquitous, we saw the things I was for start to degrade rapidly. Sites got slower and harder to use.]]></summary>
-        <author>
-            <name>Go Make Things</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Web-Perf Wednesday 017 – Prebid Stops Re-downloading Its Manifest]]></title>
-        <id>https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/</id>
-        <link href="https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/"/>
-        <updated>2026-11-11T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Prebid 11.48 makes its jsDelivr manifest cacheable, removing 67 KB of repeat downloads for sites that use the web bundler.]]></summary>
-        <author>
-            <name>CSS Wizardry</name>
         </author>
     </entry>
 </feed>
