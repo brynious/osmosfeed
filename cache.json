@@ -6,6 +6,26 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398648",
+          "author": "Declan Chidlow",
+          "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/styling-audio-video-css/",
+          "publishedOn": "2026-12-11T14:41:32.000Z",
+          "wordCount": 3289,
+          "title": "Styling <audio> and <video> with CSS",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png"
+        },
+        {
+          "id": "https://css-tricks.com/?page_id=394722",
+          "author": "Sunkanmi Fafowora",
+          "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+          "publishedOn": "2026-12-10T15:11:28.000Z",
+          "wordCount": 3467,
+          "title": "::highlight()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=396696",
           "author": "Preethi",
           "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.\n7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -204,16 +224,6 @@
           "wordCount": 2976,
           "title": "10 Big Ol’ 2027 Black Friday Deals",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397598",
-          "author": "Andy Clarke",
-          "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/beyond-12-columns/",
-          "publishedOn": "2026-11-12T16:06:55.000Z",
-          "wordCount": 3751,
-          "title": "Beyond 12 Columns: Designing Layouts With Personality",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
         }
       ]
     },
@@ -222,6 +232,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+          "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+          "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": null,
+          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
           "author": "hello@smashingmagazine.com (Cosima Mielke)",
@@ -311,21 +336,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "author": "hello@smashingmagazine.com (Victor Yocco)",
-          "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
-          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-          "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6062,
-          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
         }
       ]
     },
@@ -661,6 +671,12 @@
       ]
     },
     {
+      "title": "Noncombatant",
+      "feedUrl": "https://noncombatant.org/feed",
+      "siteUrl": "https://noncombatant.org/feed/",
+      "articles": []
+    },
+    {
       "title": "daverupert.com",
       "feedUrl": "https://daverupert.com/atom.xml",
       "siteUrl": "https://daverupert.com",
@@ -755,9 +771,122 @@
       ]
     },
     {
+      "title": "Elly Loel",
+      "feedUrl": "https://ellyloel.com/feed.atom",
+      "siteUrl": "https://ellyloel.com/feed.atom",
+      "articles": [
+        {
+          "id": "https://ellyloel.com/the-command-element/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/the-command-element/",
+          "publishedOn": "2026-12-07T23:50:48.000Z",
+          "wordCount": 387,
+          "title": "The command element",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/the-command-element/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/malicious-internet-design/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/malicious-internet-design/",
+          "publishedOn": "2026-12-04T13:25:31.000Z",
+          "wordCount": 401,
+          "title": "Malicious Internet Design",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/malicious-internet-design/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/writing-accessible-training-instructions-for-screen-reader-users/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/writing-accessible-training-instructions-for-screen-reader-users/",
+          "publishedOn": "2026-12-04T03:04:41.000Z",
+          "wordCount": 446,
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/writing-accessible-training-instructions-for-screen-reader-users/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/",
+          "publishedOn": "2026-12-01T22:05:33.000Z",
+          "wordCount": 422,
+          "title": "The Goblin Market of Access: Why Survival Isn't an Excuse to Impede Others., Sightless Scribbles",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/is-css-the-future-of-design-data/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/is-css-the-future-of-design-data/",
+          "publishedOn": "2026-11-19T21:10:53.000Z",
+          "wordCount": 466,
+          "title": "Is CSS the future of design data?",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/is-css-the-future-of-design-data/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/band-aid-accessibility-eric-eggert/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/band-aid-accessibility-eric-eggert/",
+          "publishedOn": "2026-11-19T06:08:25.000Z",
+          "wordCount": 423,
+          "title": "Band-aid accessibility · Eric Eggert",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/band-aid-accessibility-eric-eggert/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/my-html-wishlist-partial-html-includes/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/my-html-wishlist-partial-html-includes/",
+          "publishedOn": "2026-11-18T09:12:45.000Z",
+          "wordCount": 421,
+          "title": "My HTML Wishlist: Partial HTML Includes",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/my-html-wishlist-partial-html-includes/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/the-css-caret-properties-and-custom-caret-accessibility/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/the-css-caret-properties-and-custom-caret-accessibility/",
+          "publishedOn": "2026-11-16T21:48:10.000Z",
+          "wordCount": 414,
+          "title": "The CSS caret-* properties and custom caret accessibility",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/the-css-caret-properties-and-custom-caret-accessibility/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/",
+          "publishedOn": "2026-11-16T00:36:22.000Z",
+          "wordCount": 454,
+          "title": "Who are we willing to exclude? | Scottish Enterprise Design blog",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/&screenshot=true&meta=false&embed=screenshot.url"
+        },
+        {
+          "id": "https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/",
+          "publishedOn": "2026-11-15T22:31:05.000Z",
+          "wordCount": 465,
+          "title": "Tech Companies Are Trying to Shift the Entire Concept of Privacy",
+          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/&screenshot=true&meta=false&embed=screenshot.url"
+        }
+      ]
+    },
+    {
       "title": "Emery Blogger",
       "feedUrl": "https://emeryblogger.wordpress.com/feed/",
       "siteUrl": "https://emeryblogger.wordpress.com",
+      "articles": []
+    },
+    {
+      "title": "Thoughts From Eric",
+      "feedUrl": "https://meyerweb.com/eric/thoughts/rss2/full",
+      "siteUrl": "https://meyerweb.com/eric/thoughts",
       "articles": []
     },
     {
@@ -842,6 +971,12 @@
       "articles": []
     },
     {
+      "title": "Jack Franklin",
+      "feedUrl": "http://www.jackfranklin.co.uk/feed.xml",
+      "siteUrl": "https://www.jackfranklin.co.uk/feed.xml",
+      "articles": []
+    },
+    {
       "title": "jakelazaroff.com",
       "feedUrl": "https://jakelazaroff.com/rss.xml",
       "siteUrl": "https://jakelazaroff.com/",
@@ -919,6 +1054,23 @@
       "articles": []
     },
     {
+      "title": "Aresluna",
+      "feedUrl": "https://www.aresluna.org/main.rss",
+      "siteUrl": "https://www.aresluna.org/",
+      "articles": [
+        {
+          "id": "https://aresluna.org/ui-style-guides",
+          "author": null,
+          "description": "A library of every single UI style guide and guideline document",
+          "link": "https://aresluna.org/ui-style-guides",
+          "publishedOn": "2026-11-27T22:07:21.000Z",
+          "wordCount": 2072,
+          "title": "UI style guides",
+          "imageUrl": "https://aresluna.org/images/ui-style-guides/ogimage.png"
+        }
+      ]
+    },
+    {
       "title": "These Yaks Ain't Gonna Shave Themselves",
       "feedUrl": "https://polotek.net/index.xml",
       "siteUrl": "https://polotek.net/",
@@ -972,9 +1124,21 @@
       "articles": []
     },
     {
+      "title": "NicJ.net",
+      "feedUrl": "https://nicj.net/feed",
+      "siteUrl": "https://nicj.net",
+      "articles": []
+    },
+    {
       "title": "Aerotwist Blog",
       "feedUrl": "https://aerotwist.com/blog/feed/",
       "siteUrl": "https://aerotwist.com/",
+      "articles": []
+    },
+    {
+      "title": "The other side of the moon",
+      "feedUrl": "http://tech.bluesmoon.info/feeds/posts/default",
+      "siteUrl": "http://tech.bluesmoon.info/",
       "articles": []
     },
     {
@@ -1194,6 +1358,16 @@
       "siteUrl": "https://loosemore.com",
       "articles": [
         {
+          "id": "http://loosemore.com/?p=656",
+          "author": "Tom Loosemore",
+          "description": "Citizens using AI to access public services is first and foremost a good thing. AI can find people the public services they need, and AI agents like Muse can then be tirelessly fluent in getting them the help they deserve. Good. Citizens using AI can also be a problem, in two distinct ways. 1. The […]",
+          "link": "https://loosemore.com/2026/12/11/citizens-using-ai-to-access-public-services-its-complicated/",
+          "publishedOn": "2026-12-11T16:47:05.000Z",
+          "wordCount": 3329,
+          "title": "Citizens using AI to access public services: It’s complicated…",
+          "imageUrl": null
+        },
+        {
           "id": "http://loosemore.com/?p=652",
           "author": "Tom Loosemore",
           "description": "I few years ago I splashed out on a nice toolkit. I now need a replacement blade for the hand saw, but I couldn’t remember the brand of the toolkit, let alone what type of saw it contained. I knew that an AI Agent could find it all out for me, given access to my […]",
@@ -1309,6 +1483,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/gift-guide-digital-2026/",
+          "author": null,
+          "description": "For the thoughtful, last-minute shopper who wants to get something virtual for the nerds in your life.",
+          "link": "https://cassidoo.co/post/gift-guide-digital-2026/",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": 1020,
+          "title": "Cassidy's digital gift guide 2026",
+          "imageUrl": "https://cassidoo.co/og-image/gift-guide-digital-2026.png"
+        },
         {
           "id": "https://cassidoo.co/post/breakout-grid-css/",
           "author": null,
@@ -1531,7 +1715,18 @@
       "title": "Joel Hawksley",
       "feedUrl": "https://hawksley.org/feed.xml",
       "siteUrl": "https://hawksley.org/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://hawksley.org/2026/12/11/addiction-by-design.html",
+          "author": null,
+          "description": "Reflections on the book that convinced me to stop using my smartphone.",
+          "link": "https://hawksley.org/2026/12/11/addiction-by-design.html",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": 1158,
+          "title": "Reflections on Addiction by Design",
+          "imageUrl": "https://hawksley.org/img/about/joel.jpg"
+        }
+      ]
     },
     {
       "title": "Julia Evans",
@@ -1556,6 +1751,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3336/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/bank_exchange.png\" title=\"Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.\" alt=\"Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.\" />",
+          "link": "https://xkcd.com/3336/",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": 180,
+          "title": "Bank Exchange",
+          "imageUrl": "https://imgs.xkcd.com/comics/bank_exchange_2x.png"
+        },
         {
           "id": "https://xkcd.com/3335/",
           "author": null,
@@ -1841,26 +2046,6 @@
           "wordCount": null,
           "title": "Mixin Zen Garden",
           "imageUrl": null
-        },
-        {
-          "id": "https://patrickbrosset.com/lab/alpha-shared-transparency/",
-          "author": null,
-          "description": "The CSS alpha() function is now Baseline Newly available, so all 3 major browser engines support it, e.g. alpha(from red / 0.5). This fake OS uses it to drive a bunch of borders, backgrounds, and shadows that all react to the same transparency value in different ways.",
-          "link": "https://patrickbrosset.com/lab/alpha-shared-transparency/",
-          "publishedOn": "2026-11-13T00:00:00.000Z",
-          "wordCount": 657,
-          "title": "One transparency value to rule them all, with CSS <code>alpha()</code>",
-          "imageUrl": null
-        },
-        {
-          "id": "https://patrickbrosset.com/lab/alpha-shared-transparency",
-          "author": null,
-          "description": "The CSS alpha() function is now Baseline Newly available, so all 3 major browser engines support it, e.g. alpha(from red / 0.5). This fake OS uses it to drive a bunch of borders, backgrounds, and shadows that all react to the same transparency value in different ways.",
-          "link": "https://patrickbrosset.com/lab/alpha-shared-transparency",
-          "publishedOn": "2026-11-13T00:00:00.000Z",
-          "wordCount": null,
-          "title": "One transparency value to rule them all, with CSS <code>alpha()</code>",
-          "imageUrl": null
         }
       ]
     },
@@ -1896,6 +2081,12 @@
           "imageUrl": null
         }
       ]
+    },
+    {
+      "title": "Andy Bell",
+      "feedUrl": "https://andy-bell.co.uk/feed.xml",
+      "siteUrl": "https://bell.bz/",
+      "articles": []
     },
     {
       "title": "TuneTheWeb Blog",
@@ -2103,6 +2294,36 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3199",
+          "author": "Kanmi á»basa",
+          "description": "Five years later In 2021, I wrote about web performance, Core Web Vitals and vanity metrics. One of the things I found while looking at the most popular websites in Nigeria was that 33% had a Largest Contentful Paint (LCP) of over five seconds for their origins. I also mentioned a rendering test I did […]",
+          "link": "https://calendar.perfplanet.com/2026/the-web-got-faster-geography-still-matters/",
+          "publishedOn": "2026-12-12T03:52:40.000Z",
+          "wordCount": 3071,
+          "title": "The Web Got Faster. Geography Still Matters.",
+          "imageUrl": "https://calendar.perfplanet.com/wp-content/uploads/2026/12/kanmi-scaled.png"
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3197",
+          "author": "Michal MatuÅ¡ka",
+          "description": "Developers argue:“GTM is to blame for everything. If we turn it off, we’ll have a score of 95 in Lighthouse.” Analysts object:“Don’t exaggerate. GTM is asynchronous and doesn’t block the user in any way.” You hear this passionate exchange over and over again in teams and agencies. Developers blame the slow website on analysts, analysts […]",
+          "link": "https://calendar.perfplanet.com/2026/is-google-tag-manager-slowing-down-your-website/",
+          "publishedOn": "2026-12-11T02:32:17.000Z",
+          "wordCount": 2219,
+          "title": "Is Google Tag Manager slowing down your website?",
+          "imageUrl": "https://calendar.perfplanet.com/images/2026/michal/gtm-inp-speedcurve.png"
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3196",
+          "author": "Edwin Molina HernÃ¡ndez",
+          "description": "A Fast Page Is Not the Whole Experience A product page appears quickly, its layout stays stable, and the buttons respond without delay. From a technical performance perspective, everything looks good. Yet a shopper navigating with a keyboard cannot complete the checkout, while another visitor struggles to find the information they need. The page may […]",
+          "link": "https://calendar.perfplanet.com/2026/speed-is-not-enough/",
+          "publishedOn": "2026-12-10T04:49:36.000Z",
+          "wordCount": 2009,
+          "title": "Speed is not enough",
+          "imageUrl": "https://calendar.perfplanet.com/images/2026/edwin/speed-is-not-enough-ferrari.jpg"
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3196",
           "author": "Edwin Molina HernÃ¡ndez",

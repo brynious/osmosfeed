@@ -2,10 +2,91 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-11T13:05:10.087Z</updated>
+    <updated>2026-12-12T13:13:45.565Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The Web Got Faster. Geography Still Matters.]]></title>
+        <id>https://calendar.perfplanet.com/?p=3199</id>
+        <link href="https://calendar.perfplanet.com/2026/the-web-got-faster-geography-still-matters/"/>
+        <updated>2026-12-12T03:52:40.000Z</updated>
+        <summary type="html"><![CDATA[Five years later In 2021, I wrote about web performance, Core Web Vitals and vanity metrics. One of the things I found while looking at the most popular websites in Nigeria was that 33% had a Largest Contentful Paint (LCP) of over five seconds for their origins. I also mentioned a rendering test I did […]]]></summary>
+        <author>
+            <name>Kanmi á»basa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Citizens using AI to access public services: It’s complicated…]]></title>
+        <id>http://loosemore.com/?p=656</id>
+        <link href="https://loosemore.com/2026/12/11/citizens-using-ai-to-access-public-services-its-complicated/"/>
+        <updated>2026-12-11T16:47:05.000Z</updated>
+        <summary type="html"><![CDATA[Citizens using AI to access public services is first and foremost a good thing. AI can find people the public services they need, and AI agents like Muse can then be tirelessly fluent in getting them the help they deserve. Good. Citizens using AI can also be a problem, in two distinct ways. 1. The […]]]></summary>
+        <author>
+            <name>Tom Loosemore</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Styling <audio> and <video> with CSS]]></title>
+        <id>https://css-tricks.com/?p=398648</id>
+        <link href="https://css-tricks.com/styling-audio-video-css/"/>
+        <updated>2026-12-11T14:41:32.000Z</updated>
+        <summary type="html"><![CDATA[We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.
+Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Declan Chidlow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences]]></title>
+        <id>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</id>
+        <link href="https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Soumyo Chaki)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is Google Tag Manager slowing down your website?]]></title>
+        <id>https://calendar.perfplanet.com/?p=3197</id>
+        <link href="https://calendar.perfplanet.com/2026/is-google-tag-manager-slowing-down-your-website/"/>
+        <updated>2026-12-11T02:32:17.000Z</updated>
+        <summary type="html"><![CDATA[Developers argue:“GTM is to blame for everything. If we turn it off, we’ll have a score of 95 in Lighthouse.” Analysts object:“Don’t exaggerate. GTM is asynchronous and doesn’t block the user in any way.” You hear this passionate exchange over and over again in teams and agencies. Developers blame the slow website on analysts, analysts […]]]></summary>
+        <author>
+            <name>Michal MatuÅ¡ka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cassidy's digital gift guide 2026]]></title>
+        <id>https://cassidoo.co/post/gift-guide-digital-2026/</id>
+        <link href="https://cassidoo.co/post/gift-guide-digital-2026/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[For the thoughtful, last-minute shopper who wants to get something virtual for the nerds in your life.]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reflections on Addiction by Design]]></title>
+        <id>https://hawksley.org/2026/12/11/addiction-by-design.html</id>
+        <link href="https://hawksley.org/2026/12/11/addiction-by-design.html"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Reflections on the book that convinced me to stop using my smartphone.]]></summary>
+        <author>
+            <name>Joel Hawksley</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank Exchange]]></title>
+        <id>https://xkcd.com/3336/</id>
+        <link href="https://xkcd.com/3336/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/bank_exchange.png" title="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." alt="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Wait! Is it Christmas already?]]></title>
         <id>https://patrickbrosset.com/articles/2026-12-11-wait-is-it-christmas-already/</id>
@@ -56,6 +137,17 @@ Try the live demo]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[::highlight()]]></title>
+        <id>https://css-tricks.com/?page_id=394722</id>
+        <link href="https://css-tricks.com/almanac/pseudo-selectors/h/highlight/"/>
+        <updated>2026-12-10T15:11:28.000Z</updated>
+        <summary type="html"><![CDATA[The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.
+::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Sunkanmi Fafowora</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[GTA VI]]></title>
         <id>https://dbushell.com/2026/12/10/gta-vi/</id>
         <link href="https://dbushell.com/2026/12/10/gta-vi/"/>
@@ -75,6 +167,16 @@ It has been a baseline feature since August 2024 and is now available to about 9
 This is possible by defining the styles in a @starting-style block, from…]]></summary>
         <author>
             <name>Felix Graßl</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Speed is not enough]]></title>
+        <id>https://calendar.perfplanet.com/?p=3196</id>
+        <link href="https://calendar.perfplanet.com/2026/speed-is-not-enough/"/>
+        <updated>2026-12-10T04:49:36.000Z</updated>
+        <summary type="html"><![CDATA[A Fast Page Is Not the Whole Experience A product page appears quickly, its layout stays stable, and the buttons respond without delay. From a technical performance perspective, everything looks good. Yet a shopper navigating with a keyboard cannot complete the checkout, while another visitor struggles to find the information they need. The page may […]]]></summary>
+        <author>
+            <name>Edwin Molina HernÃ¡ndez</name>
         </author>
     </entry>
     <entry>
@@ -293,6 +395,16 @@ The unceasing parade of failure has systemic root causes. False stories, propaga
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The command element]]></title>
+        <id>https://ellyloel.com/the-command-element/</id>
+        <link href="https://ellyloel.com/the-command-element/"/>
+        <updated>2026-12-07T23:50:48.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[My first agentic purchase. Rubicon crossed.]]></title>
         <id>http://loosemore.com/?p=652</id>
         <link href="https://loosemore.com/2026/12/07/my-first-agentic-purchase-rubicon-crossed/"/>
@@ -437,6 +549,26 @@ Strings in text-overflow: A Win for Truncated Text! originally handwritten and p
         <summary type="html"><![CDATA[Again, first reading list for a while because I’ve been on birthday holiday in India. Yay! This reading list is courtesy of Vivaldi browser, who pay me decent money to fight for a better web and don’t moan at me for reading all this stuff. We’ve recently released Vivaldi 8.3 for desktop and for mobile […]]]></summary>
         <author>
             <name>Bruce</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Malicious Internet Design]]></title>
+        <id>https://ellyloel.com/malicious-internet-design/</id>
+        <link href="https://ellyloel.com/malicious-internet-design/"/>
+        <updated>2026-12-04T13:25:31.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Writing Accessible Training Instructions for Screen Reader Users]]></title>
+        <id>https://ellyloel.com/writing-accessible-training-instructions-for-screen-reader-users/</id>
+        <link href="https://ellyloel.com/writing-accessible-training-instructions-for-screen-reader-users/"/>
+        <updated>2026-12-04T03:04:41.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
         </author>
     </entry>
     <entry>
@@ -689,6 +821,16 @@ This is a critical opportunity to secure a future in which browsers, browser eng
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The Goblin Market of Access: Why Survival Isn't an Excuse to Impede Others., Sightless Scribbles]]></title>
+        <id>https://ellyloel.com/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/</id>
+        <link href="https://ellyloel.com/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/"/>
+        <updated>2026-12-01T22:05:33.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[alpha()]]></title>
         <id>https://css-tricks.com/?page_id=398844</id>
         <link href="https://css-tricks.com/almanac/functions/a/alpha/"/>
@@ -888,6 +1030,16 @@ But what also annoys me, even as we face an explosion of generative pap are the 
 Like content management systems and ecommerce sites, for examp…]]></summary>
         <author>
             <name>Baldur Bjarnason's Notes on the Web</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UI style guides]]></title>
+        <id>https://aresluna.org/ui-style-guides</id>
+        <link href="https://aresluna.org/ui-style-guides"/>
+        <updated>2026-11-27T22:07:21.000Z</updated>
+        <summary type="html"><![CDATA[A library of every single UI style guide and guideline document]]></summary>
+        <author>
+            <name>Aresluna</name>
         </author>
     </entry>
     <entry>
@@ -1518,6 +1670,16 @@ And that's it. Short and sweet. As mentioned above, Robert’s responsible for K
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Is CSS the future of design data?]]></title>
+        <id>https://ellyloel.com/is-css-the-future-of-design-data/</id>
+        <link href="https://ellyloel.com/is-css-the-future-of-design-data/"/>
+        <updated>2026-11-19T21:10:53.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Where we’re going, we don’t need chatbots]]></title>
         <id>https://dbushell.com/2026/11/19/we-dont-need-chatbots/</id>
         <link href="https://dbushell.com/2026/11/19/we-dont-need-chatbots/"/>
@@ -1575,6 +1737,16 @@ Original link: www.human-md.ai]]></summary>
         <summary type="html"><![CDATA[From 1 May 2026* you can appeal if your landlord tries to increase your rent. A tribunal then determines the fair rent. I think the intent behind this policy is pretty admirable. I also think it’s doomed in its current form. AI Agents like Meta’s Muse will make it unsustainable for taxpayers and landlords alike. […]]]></summary>
         <author>
             <name>Tom Loosemore</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Band-aid accessibility · Eric Eggert]]></title>
+        <id>https://ellyloel.com/band-aid-accessibility-eric-eggert/</id>
+        <link href="https://ellyloel.com/band-aid-accessibility-eric-eggert/"/>
+        <updated>2026-11-19T06:08:25.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
         </author>
     </entry>
     <entry>
@@ -1668,6 +1840,16 @@ But I’m increasingly concerned that the future might be …]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[My HTML Wishlist: Partial HTML Includes]]></title>
+        <id>https://ellyloel.com/my-html-wishlist-partial-html-includes/</id>
+        <link href="https://ellyloel.com/my-html-wishlist-partial-html-includes/"/>
+        <updated>2026-11-18T09:12:45.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Wasting Time]]></title>
         <id>https://gomakethings.com/articles/wasting-time/</id>
         <link href="https://gomakethings.com/articles/wasting-time/"/>
@@ -1734,6 +1916,16 @@ It also created a fragile update path that produced rea…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The CSS caret-* properties and custom caret accessibility]]></title>
+        <id>https://ellyloel.com/the-css-caret-properties-and-custom-caret-accessibility/</id>
+        <link href="https://ellyloel.com/the-css-caret-properties-and-custom-caret-accessibility/"/>
+        <updated>2026-11-16T21:48:10.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Staggering Scroll-Driven Animations with animation-range-start]]></title>
         <id>https://css-tricks.com/?p=395816</id>
         <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
@@ -1765,6 +1957,16 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Who are we willing to exclude? | Scottish Enterprise Design blog]]></title>
+        <id>https://ellyloel.com/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/</id>
+        <link href="https://ellyloel.com/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/"/>
+        <updated>2026-11-16T00:36:22.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The CSS caret-* properties and custom caret accessibility]]></title>
         <id>https://www.sarasoueidan.com/blog/caret-styling-accessibility/</id>
         <link href="https://www.sarasoueidan.com/blog/caret-styling-accessibility/"/>
@@ -1775,6 +1977,16 @@ But there’s another, more context-specific focus indicator that is not as wide
 When you tab your way through a page to a text input field, the browser, by default, usually shows two focus indica…]]></summary>
         <author>
             <name>Sara Soueidan — UI developer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tech Companies Are Trying to Shift the Entire Concept of Privacy]]></title>
+        <id>https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/</id>
+        <link href="https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/"/>
+        <updated>2026-11-15T22:31:05.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
         </author>
     </entry>
     <entry>
@@ -1861,47 +2073,6 @@ There’s even a ! flag to signal a breaking change to your cowo…]]></summary>
         <summary type="html"><![CDATA[I'm getting a whole lot of generated messages lately, and I think we have to do better!]]></summary>
         <author>
             <name>Cassidy Williams</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One transparency value to rule them all, with CSS <code>alpha()</code>]]></title>
-        <id>https://patrickbrosset.com/lab/alpha-shared-transparency/</id>
-        <link href="https://patrickbrosset.com/lab/alpha-shared-transparency/"/>
-        <updated>2026-11-13T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The CSS alpha() function is now Baseline Newly available, so all 3 major browser engines support it, e.g. alpha(from red / 0.5). This fake OS uses it to drive a bunch of borders, backgrounds, and shadows that all react to the same transparency value in different ways.]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One transparency value to rule them all, with CSS <code>alpha()</code>]]></title>
-        <id>https://patrickbrosset.com/lab/alpha-shared-transparency</id>
-        <link href="https://patrickbrosset.com/lab/alpha-shared-transparency"/>
-        <updated>2026-11-13T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The CSS alpha() function is now Baseline Newly available, so all 3 major browser engines support it, e.g. alpha(from red / 0.5). This fake OS uses it to drive a bunch of borders, backgrounds, and shadows that all react to the same transparency value in different ways.]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond 12 Columns: Designing Layouts With Personality]]></title>
-        <id>https://css-tricks.com/?p=397598</id>
-        <link href="https://css-tricks.com/beyond-12-columns/"/>
-        <updated>2026-11-12T16:06:55.000Z</updated>
-        <summary type="html"><![CDATA[Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.
-Beyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Clarke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Should You Actually Add AI To That? A Four-Question Audit For Product Teams]]></title>
-        <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</id>
-        <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
-        <updated>2026-11-12T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Victor Yocco)</name>
         </author>
     </entry>
 </feed>
