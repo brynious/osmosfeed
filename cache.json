@@ -214,16 +214,6 @@
           "wordCount": 3722,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397800",
-          "author": "Geoff Graham",
-          "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-          "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2976,
-          "title": "10 Big Ol’ 2027 Black Friday Deals",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
         }
       ]
     },
@@ -496,7 +486,7 @@
     {
       "title": "Bob Monsour's personal website",
       "feedUrl": "https://bobmonsour.com/feed.xml",
-      "siteUrl": "https://www.bobmonsour.com/feed.xml",
+      "siteUrl": "https://bobmonsour.com/feed.xml",
       "articles": []
     },
     {
@@ -599,6 +589,16 @@
       "siteUrl": "https://chriscoyier.net",
       "articles": [
         {
+          "id": "https://chriscoyier.net/?p=30066",
+          "author": "Chris Coyier",
+          "description": "It’s weird, but that’s how I felt. I didn’t run into a single person I knew from tech there. Nobody knew who I was or what CodePen was (except one dude who used us during his tech bootcamp years ago, he said). I went because BuySellAds generously took me along as as guest. They were […]",
+          "link": "https://chriscoyier.net/2026/12/12/an-outsider-at-reinvent/",
+          "publishedOn": "2026-12-12T17:58:52.000Z",
+          "wordCount": 1973,
+          "title": "An Outsider at re:Invent",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvY2U4MTg0MTg2NDAwMDg1LjY1NzRiZDlkOGUwMjMtMTAyNHg2ODMuanBnIiwidHh0IjoiQW4gT3V0c2lkZXIgYXQgcmU6SW52ZW50IiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6IiIsImJsb2dfaWQiOjc0MDc0MjQ4fQ.YLYFZC0SLoO4g-4xSr0DUr_zbtBJYp7ejfTBAIsKNTYMQ"
+        },
+        {
           "id": "https://chriscoyier.net/?p=30021",
           "author": "Chris Coyier",
           "description": "On macOS, there is no certainty about what any given application will do when you close its main window. Isn’t it weird that you just have to use macOS a lot and develop muscle memory for how different apps behave differently? The application might quit entirely. The Canon EOS Utility I used to use was […]",
@@ -680,24 +680,23 @@
       "title": "daverupert.com",
       "feedUrl": "https://daverupert.com/atom.xml",
       "siteUrl": "https://daverupert.com",
-      "articles": [
-        {
-          "id": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
-          "author": null,
-          "description": "There’s a community standard out there called Conventional Commit for structured git-commit messages. If you don’t know about it already, it recommends a strict type(scope?): description format for describing a code change in a repo.\nA normal git commit history might look like this:\n> git log --oneline\n\n9d30ff6 fix typo\n3062496 oops\nd0b38ad shit\nb5f8df7 redesign site\n\nThat’s all well and good, but lacks a bit of structure and detail for a big project with lots of contributors. That’s where Conventional Commit comes in. Instead of a git-commit message like add login page, it might look like this:\nfeat: add user login endpoint\n\nOr you can “scope” it to a particular section of your application:\nfeat(auth): add user login endpoint\n\nThere’s even a ! flag to signal a breaking change to your cowo…",
-          "link": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
-          "publishedOn": "2026-11-13T16:55:00.000Z",
-          "wordCount": 2076,
-          "title": "Conventional Commit rules everything around me",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "dbushell.com (blog)",
       "feedUrl": "https://dbushell.com/rss.xml",
       "siteUrl": "https://dbushell.com/blog/",
       "articles": [
+        {
+          "id": "https://dbushell.com/2026/12/12/advent-of-code-2026/",
+          "author": null,
+          "description": "Advent of Code has ended with another cracking set of puzzles! It was a struggle but I earned all 24 stars. The difficulty was well balanced for me and I learned a new trick or two. Daily notes I’ve been keeping daily notes for each puzzle. Day one Day two Day three Day four Day five Day six Day […]",
+          "link": "https://dbushell.com/2026/12/12/advent-of-code-2026/",
+          "publishedOn": "2026-12-12T15:00:00.000Z",
+          "wordCount": 2325,
+          "title": "Advent of Code 2026",
+          "imageUrl": "https://dbushell.com/images/articles/2026-12-12-advent-of-code-2026.png"
+        },
         {
           "id": "https://dbushell.com/2026/12/10/gta-vi/",
           "author": null,
@@ -1436,16 +1435,6 @@
           "wordCount": 3241,
           "title": "AI Agents Hit The Phones",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/muse-screengrab-cream.png"
-        },
-        {
-          "id": "http://loosemore.com/?p=609",
-          "author": "Tom Loosemore",
-          "description": "Dame Antonia Romeo’s lecture at the LSE last Tuesday made the case for rewiring the state. Her big idea is small Frontier Teams inside departments, with an explicit licence to reimagine how public services are designed and operated, including the internal processes behind them, rather than just automating the tasks they already do. I know […]",
-          "link": "https://loosemore.com/2026/11/13/what-the-cabinet-secretarys-new-frontier-teams-will-need/",
-          "publishedOn": "2026-11-13T11:03:32.000Z",
-          "wordCount": 4149,
-          "title": "What the Cabinet Secretary’s new Frontier Teams will need",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-13-at-11.05.01.png"
         }
       ]
     },
@@ -1483,6 +1472,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/obsidian-cardstock/",
+          "author": null,
+          "description": "My journaling-friendly Obsidian theme Cardstock is 5 years old!",
+          "link": "https://cassidoo.co/post/obsidian-cardstock/",
+          "publishedOn": "2026-12-12T00:00:00.000Z",
+          "wordCount": null,
+          "title": "My Obsidian theme Cardstock",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/gift-guide-digital-2026/",
           "author": null,
@@ -1612,16 +1611,6 @@
           "wordCount": null,
           "title": "Building Kakuro Zone",
           "imageUrl": null
-        },
-        {
-          "id": "https://cassidoo.co/post/writing-to-me-with-ai/",
-          "author": null,
-          "description": "I'm getting a whole lot of generated messages lately, and I think we have to do better!",
-          "link": "https://cassidoo.co/post/writing-to-me-with-ai/",
-          "publishedOn": "2026-11-13T05:16:45.000Z",
-          "wordCount": null,
-          "title": "Writing to me with AI",
-          "imageUrl": null
         }
       ]
     },
@@ -1668,16 +1657,6 @@
           "publishedOn": "2026-11-24T17:05:51.000Z",
           "wordCount": null,
           "title": "Issue 112 – We have a lot of advisers",
-          "imageUrl": null
-        },
-        {
-          "id": "6af3948adddabae29b4f6f47",
-          "author": "Molly White",
-          "description": "Crypto and AI super PACs went undefeated in races they were always going to win. In competitive ones, most of their money backed losers.",
-          "link": "https://www.citationneeded.news/crypto-ai-lost-the-midterms/",
-          "publishedOn": "2026-11-13T14:51:39.000Z",
-          "wordCount": null,
-          "title": "How crypto and AI lost the midterms, and why they say they didn’t",
           "imageUrl": null
         }
       ]
@@ -2294,6 +2273,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3203",
+          "author": "Tammy Everts",
+          "description": "I’ve been thinking a lot about mobile performance these days. Roughly two-thirds of retail web traffic happens on mobile devices, yet our ability to monitor the mobile user experience has some major barriers… not least of which is the fact that our metrics may be telling us an inaccurate story. I was recently looking at […]",
+          "link": "https://calendar.perfplanet.com/2026/why-is-mobile-lcp-so-hard-to-measure/",
+          "publishedOn": "2026-12-13T02:28:21.000Z",
+          "wordCount": null,
+          "title": "Why is mobile LCP so hard to measure? And what can you do about it?",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3199",
           "author": "Kanmi á»basa",

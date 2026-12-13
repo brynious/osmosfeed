@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-12T13:13:45.565Z</updated>
+    <updated>2026-12-13T11:05:05.427Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Why is mobile LCP so hard to measure? And what can you do about it?]]></title>
+        <id>https://calendar.perfplanet.com/?p=3203</id>
+        <link href="https://calendar.perfplanet.com/2026/why-is-mobile-lcp-so-hard-to-measure/"/>
+        <updated>2026-12-13T02:28:21.000Z</updated>
+        <summary type="html"><![CDATA[I’ve been thinking a lot about mobile performance these days. Roughly two-thirds of retail web traffic happens on mobile devices, yet our ability to monitor the mobile user experience has some major barriers… not least of which is the fact that our metrics may be telling us an inaccurate story. I was recently looking at […]]]></summary>
+        <author>
+            <name>Tammy Everts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An Outsider at re:Invent]]></title>
+        <id>https://chriscoyier.net/?p=30066</id>
+        <link href="https://chriscoyier.net/2026/12/12/an-outsider-at-reinvent/"/>
+        <updated>2026-12-12T17:58:52.000Z</updated>
+        <summary type="html"><![CDATA[It’s weird, but that’s how I felt. I didn’t run into a single person I knew from tech there. Nobody knew who I was or what CodePen was (except one dude who used us during his tech bootcamp years ago, he said). I went because BuySellAds generously took me along as as guest. They were […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advent of Code 2026]]></title>
+        <id>https://dbushell.com/2026/12/12/advent-of-code-2026/</id>
+        <link href="https://dbushell.com/2026/12/12/advent-of-code-2026/"/>
+        <updated>2026-12-12T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Advent of Code has ended with another cracking set of puzzles! It was a struggle but I earned all 24 stars. The difficulty was well balanced for me and I learned a new trick or two. Daily notes I’ve been keeping daily notes for each puzzle. Day one Day two Day three Day four Day five Day six Day […]]]></summary>
+        <author>
+            <name>dbushell.com (blog)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Web Got Faster. Geography Still Matters.]]></title>
         <id>https://calendar.perfplanet.com/?p=3199</id>
@@ -14,6 +44,16 @@
         <summary type="html"><![CDATA[Five years later In 2021, I wrote about web performance, Core Web Vitals and vanity metrics. One of the things I found while looking at the most popular websites in Nigeria was that 33% had a Largest Contentful Paint (LCP) of over five seconds for their origins. I also mentioned a rendering test I did […]]]></summary>
         <author>
             <name>Kanmi á»basa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My Obsidian theme Cardstock]]></title>
+        <id>https://cassidoo.co/post/obsidian-cardstock/</id>
+        <link href="https://cassidoo.co/post/obsidian-cardstock/"/>
+        <updated>2026-12-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[My journaling-friendly Obsidian theme Cardstock is 5 years old!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -2005,72 +2045,6 @@ When you tab your way through a page to a text input field, the browser, by defa
         <link href="https://cassidoo.co/post/kakuro-zone-game/"/>
         <updated>2026-11-14T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[I built a printable, mobile-friendly kakuro number logic game!]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Conventional Commit rules everything around me]]></title>
-        <id>https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/</id>
-        <link href="https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/"/>
-        <updated>2026-11-13T16:55:00.000Z</updated>
-        <summary type="html"><![CDATA[There’s a community standard out there called Conventional Commit for structured git-commit messages. If you don’t know about it already, it recommends a strict type(scope?): description format for describing a code change in a repo.
-A normal git commit history might look like this:
-> git log --oneline
-
-9d30ff6 fix typo
-3062496 oops
-d0b38ad shit
-b5f8df7 redesign site
-
-That’s all well and good, but lacks a bit of structure and detail for a big project with lots of contributors. That’s where Conventional Commit comes in. Instead of a git-commit message like add login page, it might look like this:
-feat: add user login endpoint
-
-Or you can “scope” it to a particular section of your application:
-feat(auth): add user login endpoint
-
-There’s even a ! flag to signal a breaking change to your cowo…]]></summary>
-        <author>
-            <name>daverupert.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How crypto and AI lost the midterms, and why they say they didn’t]]></title>
-        <id>6af3948adddabae29b4f6f47</id>
-        <link href="https://www.citationneeded.news/crypto-ai-lost-the-midterms/"/>
-        <updated>2026-11-13T14:51:39.000Z</updated>
-        <summary type="html"><![CDATA[Crypto and AI super PACs went undefeated in races they were always going to win. In competitive ones, most of their money backed losers.]]></summary>
-        <author>
-            <name>Molly White</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 Big Ol’ 2027 Black Friday Deals]]></title>
-        <id>https://css-tricks.com/?p=397800</id>
-        <link href="https://css-tricks.com/2027-front-end-black-friday-deals/"/>
-        <updated>2026-11-13T14:05:24.000Z</updated>
-        <summary type="html"><![CDATA[A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.
-10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What the Cabinet Secretary’s new Frontier Teams will need]]></title>
-        <id>http://loosemore.com/?p=609</id>
-        <link href="https://loosemore.com/2026/11/13/what-the-cabinet-secretarys-new-frontier-teams-will-need/"/>
-        <updated>2026-11-13T11:03:32.000Z</updated>
-        <summary type="html"><![CDATA[Dame Antonia Romeo’s lecture at the LSE last Tuesday made the case for rewiring the state. Her big idea is small Frontier Teams inside departments, with an explicit licence to reimagine how public services are designed and operated, including the internal processes behind them, rather than just automating the tasks they already do. I know […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Writing to me with AI]]></title>
-        <id>https://cassidoo.co/post/writing-to-me-with-ai/</id>
-        <link href="https://cassidoo.co/post/writing-to-me-with-ai/"/>
-        <updated>2026-11-13T05:16:45.000Z</updated>
-        <summary type="html"><![CDATA[I'm getting a whole lot of generated messages lately, and I think we have to do better!]]></summary>
         <author>
             <name>Cassidy Williams</name>
         </author>
