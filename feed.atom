@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-13T11:05:05.427Z</updated>
+    <updated>2026-12-14T11:52:48.575Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[It’s time to ban old people from social media]]></title>
+        <id>https://brucelawson.co.uk/?p=16818</id>
+        <link href="https://brucelawson.co.uk/2026/its-time-to-ban-old-people-from-social-media/"/>
+        <updated>2026-12-14T07:56:52.000Z</updated>
+        <summary type="html"><![CDATA[I’ve been thinking about the increasingly hysterical debate over protecting children from social media, and it strikes me that we’ve got this entirely backwards. Kids haven’t yet managed to vote for Brexit, elect Donald Trump or spend several years forwarding fabricated stories about paedophile rings, secret globalist conspiracies and immigrants receiving free houses. Older people, […]]]></summary>
+        <author>
+            <name>Bruce</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What startTransition can and can’t do for INP]]></title>
+        <id>https://calendar.perfplanet.com/?p=3204</id>
+        <link href="https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp/"/>
+        <updated>2026-12-14T01:58:40.000Z</updated>
+        <summary type="html"><![CDATA[In a React 19 list where rendering burns CPU, wrapping the list update in startTransition took Interaction to Next Paint (INP) from 784 ms to 24 ms. In the same page with a list made heavy on the Document Object Model (DOM) instead, the same one line change only took it from 520 ms to […]]]></summary>
+        <author>
+            <name>Tejas Kumar</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Why is mobile LCP so hard to measure? And what can you do about it?]]></title>
         <id>https://calendar.perfplanet.com/?p=3203</id>
@@ -14,6 +34,16 @@
         <summary type="html"><![CDATA[I’ve been thinking a lot about mobile performance these days. Roughly two-thirds of retail web traffic happens on mobile devices, yet our ability to monitor the mobile user experience has some major barriers… not least of which is the fact that our metrics may be telling us an inaccurate story. I was recently looking at […]]]></summary>
         <author>
             <name>Tammy Everts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Writing advice I've collected over time]]></title>
+        <id>https://cassidoo.co/post/writing-advice/</id>
+        <link href="https://cassidoo.co/post/writing-advice/"/>
+        <updated>2026-12-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I love learning about writing from others who know more than I do!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -2037,16 +2067,6 @@ When you tab your way through a page to a text input field, the browser, by defa
         <summary type="html"><![CDATA[This is an RSS-only post, thank you for subscribing :) My RSS-only posts have a permalink for those who prefer reading from my website. That link is hidden and unindexed. URLs can be linked to but in the spirit of “RSS Club” I’d prefer if my RSS-only posts were only linked to from other RSS-only […]]]></summary>
         <author>
             <name>dbushell.com (blog)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Kakuro Zone]]></title>
-        <id>https://cassidoo.co/post/kakuro-zone-game/</id>
-        <link href="https://cassidoo.co/post/kakuro-zone-game/"/>
-        <updated>2026-11-14T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I built a printable, mobile-friendly kakuro number logic game!]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
         </author>
     </entry>
 </feed>

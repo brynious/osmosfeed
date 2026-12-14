@@ -535,6 +535,16 @@
       "siteUrl": "https://brucelawson.co.uk",
       "articles": [
         {
+          "id": "https://brucelawson.co.uk/?p=16818",
+          "author": "Bruce",
+          "description": "I’ve been thinking about the increasingly hysterical debate over protecting children from social media, and it strikes me that we’ve got this entirely backwards. Kids haven’t yet managed to vote for Brexit, elect Donald Trump or spend several years forwarding fabricated stories about paedophile rings, secret globalist conspiracies and immigrants receiving free houses. Older people, […]",
+          "link": "https://brucelawson.co.uk/2026/its-time-to-ban-old-people-from-social-media/",
+          "publishedOn": "2026-12-14T07:56:52.000Z",
+          "wordCount": 2677,
+          "title": "It’s time to ban old people from social media",
+          "imageUrl": "/wp-content/themes/HTML5/images/coast-icon.png"
+        },
+        {
           "id": "https://brucelawson.co.uk/?p=16776",
           "author": "Bruce",
           "description": "Last year, I wrote about how I upcycled an old computer belonging to my octogenerian mum to run Zorin OS instead of a dangerously out-of-date Windows 10, and easily installed Vivaldi browser so she could browse safely, without A.I. or Crytpo nonsense. She’s still happy with it, and the nice folks at Zorin contacted Vivaldi […]",
@@ -1473,6 +1483,16 @@
       "siteUrl": "https://cassidoo.co/",
       "articles": [
         {
+          "id": "https://cassidoo.co/post/writing-advice/",
+          "author": null,
+          "description": "I love learning about writing from others who know more than I do!",
+          "link": "https://cassidoo.co/post/writing-advice/",
+          "publishedOn": "2026-12-13T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Writing advice I've collected over time",
+          "imageUrl": null
+        },
+        {
           "id": "https://cassidoo.co/post/obsidian-cardstock/",
           "author": null,
           "description": "My journaling-friendly Obsidian theme Cardstock is 5 years old!",
@@ -1600,16 +1620,6 @@
           "publishedOn": "2026-11-17T00:00:00.000Z",
           "wordCount": null,
           "title": "Why are all the indie-friendly products dying at the same time?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://cassidoo.co/post/kakuro-zone-game/",
-          "author": null,
-          "description": "I built a printable, mobile-friendly kakuro number logic game!",
-          "link": "https://cassidoo.co/post/kakuro-zone-game/",
-          "publishedOn": "2026-11-14T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Building Kakuro Zone",
           "imageUrl": null
         }
       ]
@@ -2273,6 +2283,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3204",
+          "author": "Tejas Kumar",
+          "description": "In a React 19 list where rendering burns CPU, wrapping the list update in startTransition took Interaction to Next Paint (INP) from 784 ms to 24 ms. In the same page with a list made heavy on the Document Object Model (DOM) instead, the same one line change only took it from 520 ms to […]",
+          "link": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp/",
+          "publishedOn": "2026-12-14T01:58:40.000Z",
+          "wordCount": null,
+          "title": "What startTransition can and can’t do for INP",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3203",
           "author": "Tammy Everts",
