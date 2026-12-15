@@ -6,6 +6,26 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?page_id=399644",
+          "author": "Daniel Schwarz",
+          "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+          "publishedOn": "2026-12-15T14:50:05.000Z",
+          "wordCount": 2967,
+          "title": "frame-sizing",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398198",
+          "author": "Geoff Graham",
+          "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\nClarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-random-cache/",
+          "publishedOn": "2026-12-14T14:48:55.000Z",
+          "wordCount": 4077,
+          "title": "Clarifying random() Cache",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=398648",
           "author": "Declan Chidlow",
           "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -223,6 +243,21 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
+          "description": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+          "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedOn": "2026-12-15T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Debugging Mobile Applications On Real Devices",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "author": "hello@smashingmagazine.com (Soumyo Chaki)",
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
@@ -340,6 +375,16 @@
       "feedUrl": "https://ericwbailey.website/feed/feed.xml",
       "siteUrl": "https://ericwbailey.website/feed/feed.xml",
       "articles": [
+        {
+          "id": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "author": null,
+          "description": "This post was inspired by a conversation I recently had at work. We were discussing whether or not it was okay to contradict each other as a team when giving feedback during accessibility office hours.\nI was a consultant for a decent chunk of my career. Consequently, I was taught to never to disagree in front of the client—this way of thinking extended to being in-house and I realized I never externalized it.\nSo, here’s my blog once again serving as externalized thinking.\nAccessibility designers are such a rare and specialized role in our field. As such, there’s value in knowing about the different lenses they use to provide feedback on digital experiences.\nThree ways of looking at things\nI like to think of there being three main ways I evaluate and provide feedback about things as an acce…",
+          "link": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "publishedOn": "2026-12-15T00:00:00.000Z",
+          "wordCount": 1871,
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "imageUrl": "https://ericwbailey.website/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/share-image-facebook.png"
+        },
         {
           "id": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
           "author": null,
@@ -766,16 +811,6 @@
           "wordCount": 2377,
           "title": "Visited links are purple",
           "imageUrl": "https://dbushell.com/images/articles/2026-11-16-visited-links.png"
-        },
-        {
-          "id": "https://dbushell.com/2026/11/15/RSS010/",
-          "author": null,
-          "description": "This is an RSS-only post, thank you for subscribing :) My RSS-only posts have a permalink for those who prefer reading from my website. That link is hidden and unindexed. URLs can be linked to but in the spirit of “RSS Club” I’d prefer if my RSS-only posts were only linked to from other RSS-only […]",
-          "link": "https://dbushell.com/2026/11/15/RSS010/",
-          "publishedOn": "2026-11-15T15:00:00.000Z",
-          "wordCount": 2667,
-          "title": "RSS Club #010: Chatbots",
-          "imageUrl": "https://dbushell.com/assets/images/ogimage.png"
         }
       ]
     },
@@ -915,6 +950,16 @@
       "feedUrl": "https://gomakethings.com/feed/index.xml",
       "siteUrl": "https://gomakethings.com/articles",
       "articles": [
+        {
+          "id": "https://gomakethings.com/articles/surrounded-by-resources/",
+          "author": null,
+          "description": "I saw this quote today, and holy shit it hits hard:\n In capitalism, you won’t die from lack of resources.\nYou’ll die surrounded by them.\nStarving outside of full supermarkets.\nFreezing beside empty houses.\nDying of curable diseases outside of stocked pharmacies.\nEverything is there. Just not for you.\n Bleak, but true.",
+          "link": "https://gomakethings.com/articles/surrounded-by-resources/",
+          "publishedOn": "2026-12-14T14:30:00.000Z",
+          "wordCount": 5913,
+          "title": "Surrounded by Resources",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
         {
           "id": "https://gomakethings.com/articles/show-them-the-lie/",
           "author": null,
@@ -1242,18 +1287,7 @@
       "title": "Sara Soueidan — UI developer",
       "feedUrl": "https://www.sarasoueidan.com/blog/index.xml",
       "siteUrl": "https://www.sarasoueidan.com/blog/index.xml",
-      "articles": [
-        {
-          "id": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
-          "author": null,
-          "description": "What do you usually think about when you think about focus indicators? Probably outlines? Maybe borders and background color changes, too? That’s what I would normally think about.\nWhen we talk about focus indicators, the discussion usually revolves around outlines, borders, and maybe background color changes, because these styles for focus indicators are universal—you can modify these properties on all focusable elements in a similar manner. You may even design one universal outline that would apply to all the focusable elements on a page and call it a day.\nBut there’s another, more context-specific focus indicator that is not as widely included in the discussion: the caret.\nWhen you tab your way through a page to a text input field, the browser, by default, usually shows two focus indica…",
-          "link": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
-          "publishedOn": "2026-11-16T00:00:00.000Z",
-          "wordCount": 6075,
-          "title": "The CSS caret-* properties and custom caret accessibility",
-          "imageUrl": "https://sarasoueidan.com/og.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Scott Hanselman's Blog",
@@ -1338,6 +1372,16 @@
       "siteUrl": "https://blog.tomayac.com/feed/feed.xml",
       "articles": [
         {
+          "id": "https://blog.tomayac.com/2026/12/14/i-added-the-crossoriginstorage-attribute-to-my-script-tags-and-you-wont-believe-what-happened-next/",
+          "author": null,
+          "description": "Note: This is a cross-post of my article\nI added the crossoriginstorage attribute to my script tags, and you won't believe what happened next,\nwhich first appeared on the\nHTMHell Advent Calendar 2026.\nRemember the \"good old days\" when we were all told to\nuse a CDN\nand to\nagree on the same CDN URLs\nfor maximum performance due to HTTP cache hits?\nThe \"good old days\" 🔗\nLet's teleport us all back to the times when saying \"HTML5\" was considered\ncutting-edge. HTML5 Rocks. HTML5 Doctor. HTML5 Boilerplate. Rings a bell?\nAlright, let's dive in then! Up until\nh5bp/html5-boilerplate#2225,\nthe, at the time, highly popular\nHTML5 Boilerplate template included the\nfollowing HTML snippet with two <script> tags:\n<script\n  src=\"https://code.jquery.com/jquery-3.5.0.min.js\"\n  integrity=\"sha256-xNzN2a4ltkB44M…",
+          "link": "https://blog.tomayac.com/2026/12/14/i-added-the-crossoriginstorage-attribute-to-my-script-tags-and-you-wont-believe-what-happened-next/",
+          "publishedOn": "2026-12-14T12:00:00.000Z",
+          "wordCount": null,
+          "title": "I added the crossoriginstorage attribute to my script tags, and you won't believe what happened next",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/",
           "author": null,
           "description": "I'm but a mere immigrant in Spain 🇪🇸—albeit, I guess, a mostly welcome one, as they throw the Beckham law at me and call me an expat—but as such, I can't vote in the #29N elections. If you can, please do your best in the #Elecciones29N and keep us on track toward a world with climate action, renter protection, immigration friendliness, calling out injustice, and, with greetings from the German #FCKAfD movement: #FCKVox. ¡Gracias!\nThis post appeared first on https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/.",
@@ -1366,6 +1410,16 @@
       "feedUrl": "https://loosemore.com/feed/",
       "siteUrl": "https://loosemore.com",
       "articles": [
+        {
+          "id": "http://loosemore.com/?p=658",
+          "author": "Tom Loosemore",
+          "description": "I’ve written a new briefing note which looks at both the evidence for agentic flooding of UK public services, and what those running services should do in response. The TL;DR is AI-catalysed demand is increasing. That’s a good thing, at least in part. But you ain’t seen nothing yet, given proper AI agents only just […]",
+          "link": "https://loosemore.com/2026/12/15/agentic-flooding-what-we-know-and-what-to-do-in-response/",
+          "publishedOn": "2026-12-15T13:48:40.000Z",
+          "wordCount": null,
+          "title": "Agentic flooding: what we know, and what to do in response",
+          "imageUrl": null
+        },
         {
           "id": "http://loosemore.com/?p=656",
           "author": "Tom Loosemore",
@@ -1482,6 +1536,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/fathom-vs-neatstats/",
+          "author": null,
+          "description": "I'm using both Fathom Analytics and NeatStats on my blog right now, and it's been interesting to note the differences between them!",
+          "link": "https://cassidoo.co/post/fathom-vs-neatstats/",
+          "publishedOn": "2026-12-14T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Comparing analytics services: Fathom vs. NeatStats",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/writing-advice/",
           "author": null,
@@ -1706,6 +1770,16 @@
       "siteUrl": "https://hawksley.org/",
       "articles": [
         {
+          "id": "https://hawksley.org/2026/12/14/refactoring-english.html",
+          "author": null,
+          "description": "I want to enthusiastically recommend reading Refactoring English by Michael Lynch. It's full of short, to-the-point lessons on improving your technical writing.",
+          "link": "https://hawksley.org/2026/12/14/refactoring-english.html",
+          "publishedOn": "2026-12-14T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Refactoring English by Michael Lynch",
+          "imageUrl": null
+        },
+        {
           "id": "https://hawksley.org/2026/12/11/addiction-by-design.html",
           "author": null,
           "description": "Reflections on the book that convinced me to stop using my smartphone.",
@@ -1740,6 +1814,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3337/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/helicopter_tree_trimming.png\" title=\"While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.\" alt=\"While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.\" />",
+          "link": "https://xkcd.com/3337/",
+          "publishedOn": "2026-12-14T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Helicopter Tree Trimming",
+          "imageUrl": null
+        },
         {
           "id": "https://xkcd.com/3336/",
           "author": null,
@@ -1836,7 +1920,68 @@
       "title": "developer.chrome.com: Blog",
       "feedUrl": "https://developer.chrome.com/blog/feed.xml",
       "siteUrl": "https://developer.chrome.com/blog/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+          "author": null,
+          "description": "Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs.",
+          "link": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Direct3D 12 video encoding ships in Chrome on Windows",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+          "author": null,
+          "description": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.",
+          "link": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+          "publishedOn": "2026-12-11T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+          "author": null,
+          "description": "Comment on elements and network requests in Chrome DevTools, send your feedback to your coding agent, and track when the task is resolved without leaving the browser.",
+          "link": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+          "publishedOn": "2026-12-08T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+          "author": null,
+          "description": "CSS Wrapped 2026 is here! From CSS components and animations, to new ways of streaming and rendering HTML, the web keeps leveling up. Building richer, faster, and more accessible experiences with modern web platform features is at your fingertips.",
+          "link": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+          "publishedOn": "2026-12-08T08:00:00.000Z",
+          "wordCount": null,
+          "title": "CSS Wrapped 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
+          "author": null,
+          "description": "Shopify shipped WebMCP tools to every storefront and to Checkout. Here's what they learned, and why it validates the approach behind WebMCP.",
+          "link": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
+          "publishedOn": "2026-12-02T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Shopify shares lessons from shipping WebMCP at scale",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
+          "author": null,
+          "description": "Learn how to build and import agent skills in Gemini in Chrome.",
+          "link": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
+          "publishedOn": "2026-11-17T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Build and import agent skills in Gemini in Chrome",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "MDN Blog",
@@ -1946,6 +2091,16 @@
       "feedUrl": "https://patrickbrosset.com/feed.xml",
       "siteUrl": "https://patrickbrosset.com/feed.xml",
       "articles": [
+        {
+          "id": "https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/",
+          "author": null,
+          "description": "We just shipped the Web Install API (the <install> HTML element and the navigator.install() method) in Chromium, and our blog post received a lot of attention.\nPart of the discussion happened in a long thread on Hacker News and, in that thread, I noticed a few points from people who were concerned or confused about the announcement, and I thought it would be useful to address them.\n1. Fear of annoying install prompts\nOn the thread, several people worried that websites will start abusing installation prompts the same way that they've been abusing other types of notifications and permission requests.\nInstalling an app is always a user-initiated interaction, not an automatic prompt and the Web Install API includes safeguards against unwanted installations:\nA website can't trigger installation…",
+          "link": "https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/",
+          "publishedOn": "2026-12-14T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Clearing up confusion about the Web Install API",
+          "imageUrl": null
+        },
         {
           "id": "https://patrickbrosset.com/articles/2026-12-11-wait-is-it-christmas-already/",
           "author": null,
@@ -2195,6 +2350,16 @@
       "siteUrl": "https://piccalil.li/",
       "articles": [
         {
+          "id": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "As we wrap up what has been a very long, difficult 2026, I thought I'd finish on a high and announce a new short skills course, Pragmatic Modern CSS Volume #1, by me! It's going to be launching early 2027, so sign up for updates.\n\nAt the end of Complete CSS I said this:\nI also want to thank my family for again, putting up with me while I slowly lose my mind making a course. I promise, this is the last big one.\nI can certainly keep that promise because Pragmatic Modern CSS Volume #1 is not a big one. In fact, it's very deliberately a small one for a couple of reasons. Firstly, our data confirms that there is an appetite for smaller, more affordable and shorter-to-complete courses. I get it! Shelling out £249 is a massive decision in itself — especially when bosses are investing in tokens, n…",
+          "link": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed",
+          "publishedOn": "2026-12-15T11:55:00.000Z",
+          "wordCount": null,
+          "title": "Announcing Pragmatic Modern CSS Volume #1",
+          "imageUrl": null
+        },
+        {
           "id": "https://piccalil.li/the-index/210/?ref=main-rss-feed",
           "author": "Andy Bell",
           "description": "AI makes your job a Gacha Game\nAt some point, businesses are gonna get tired of feeling like they are spinning a roulette wheel or pulling a slot machine arm or buying a loot box in Call of Duty whenever they ask one of their workers to complete a task using ordinary business software.\nLet’s create random() CSS shapes\nSome really cool examples of using random() here.\nThe command element\nHeydon explaining HTML elements like only Heydon can.\nExclude shorts from YouTube RSS feeds\nA very handy trick!\nA primer on the @starting-style rule?\nThe @starting-style rule gives us capabilities with transitions that we could only dream of in the past! Felix Graßl has popped along to give you a primer on how it works, with some examples of when it’s really useful.\nThe artist helping palliative care patients find their voice\nThis is lovely.\nP.S. all of our courses are 35% cheaper over the holiday period.\nSponsor message\n\nAdd powerful image and video editing to any web app in minutes\nPintura is a native-like JavaScript image and video editor that feels intuitive to use across mobile, desktop, and tablet.\nHelp your users edit profile pictures, upload photos for print, personalise a card for a flower bouquet, annotate crime scenes (not kidding), or format letters when you’re in prison (still not kidding). Pintura makes it all easier.\nTry the live demo",
@@ -2283,6 +2448,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3205",
+          "author": "Joan Leon",
+          "description": "In an audit for a digital publisher that lives on advertising revenue, the monthly report the tech team reviews said the same thing every month: Core Web Vitals green at P75. Meanwhile, for eight days, a pop-up from a third-party tool pushed the page content down when it appeared, a CLS problem, in one out […]",
+          "link": "https://calendar.perfplanet.com/2026/p75-is-for-google-p90-is-for-the-product/",
+          "publishedOn": "2026-12-15T01:30:25.000Z",
+          "wordCount": null,
+          "title": "P75 is for Google, P90 is for the product",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3204",
           "author": "Tejas Kumar",

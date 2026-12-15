@@ -2,10 +2,137 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T11:52:48.575Z</updated>
+    <updated>2026-12-15T17:53:14.388Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[frame-sizing]]></title>
+        <id>https://css-tricks.com/?page_id=399644</id>
+        <link href="https://css-tricks.com/almanac/properties/f/frame-sizing/"/>
+        <updated>2026-12-15T14:50:05.000Z</updated>
+        <summary type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.
+frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agentic flooding: what we know, and what to do in response]]></title>
+        <id>http://loosemore.com/?p=658</id>
+        <link href="https://loosemore.com/2026/12/15/agentic-flooding-what-we-know-and-what-to-do-in-response/"/>
+        <updated>2026-12-15T13:48:40.000Z</updated>
+        <summary type="html"><![CDATA[I’ve written a new briefing note which looks at both the evidence for agentic flooding of UK public services, and what those running services should do in response. The TL;DR is AI-catalysed demand is increasing. That’s a good thing, at least in part. But you ain’t seen nothing yet, given proper AI agents only just […]]]></summary>
+        <author>
+            <name>Tom Loosemore</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Announcing Pragmatic Modern CSS Volume #1]]></title>
+        <id>https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed"/>
+        <updated>2026-12-15T11:55:00.000Z</updated>
+        <summary type="html"><![CDATA[As we wrap up what has been a very long, difficult 2026, I thought I'd finish on a high and announce a new short skills course, Pragmatic Modern CSS Volume #1, by me! It's going to be launching early 2027, so sign up for updates.
+
+At the end of Complete CSS I said this:
+I also want to thank my family for again, putting up with me while I slowly lose my mind making a course. I promise, this is the last big one.
+I can certainly keep that promise because Pragmatic Modern CSS Volume #1 is not a big one. In fact, it's very deliberately a small one for a couple of reasons. Firstly, our data confirms that there is an appetite for smaller, more affordable and shorter-to-complete courses. I get it! Shelling out £249 is a massive decision in itself — especially when bosses are investing in tokens, n…]]></summary>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging Mobile Applications On Real Devices]]></title>
+        <id>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</id>
+        <link href="https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"/>
+        <updated>2026-12-15T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[P75 is for Google, P90 is for the product]]></title>
+        <id>https://calendar.perfplanet.com/?p=3205</id>
+        <link href="https://calendar.perfplanet.com/2026/p75-is-for-google-p90-is-for-the-product/"/>
+        <updated>2026-12-15T01:30:25.000Z</updated>
+        <summary type="html"><![CDATA[In an audit for a digital publisher that lives on advertising revenue, the monthly report the tech team reviews said the same thing every month: Core Web Vitals green at P75. Meanwhile, for eight days, a pop-up from a third-party tool pushed the page content down when it appeared, a CLS problem, in one out […]]]></summary>
+        <author>
+            <name>Joan Leon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I think about providing advice and guidance as an accessibility designer]]></title>
+        <id>https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/</id>
+        <link href="https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This post was inspired by a conversation I recently had at work. We were discussing whether or not it was okay to contradict each other as a team when giving feedback during accessibility office hours.
+I was a consultant for a decent chunk of my career. Consequently, I was taught to never to disagree in front of the client—this way of thinking extended to being in-house and I realized I never externalized it.
+So, here’s my blog once again serving as externalized thinking.
+Accessibility designers are such a rare and specialized role in our field. As such, there’s value in knowing about the different lenses they use to provide feedback on digital experiences.
+Three ways of looking at things
+I like to think of there being three main ways I evaluate and provide feedback about things as an acce…]]></summary>
+        <author>
+            <name>Eric Bailey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clarifying random() Cache]]></title>
+        <id>https://css-tricks.com/?p=398198</id>
+        <link href="https://css-tricks.com/css-random-cache/"/>
+        <updated>2026-12-14T14:48:55.000Z</updated>
+        <summary type="html"><![CDATA["Cache" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.
+Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Surrounded by Resources]]></title>
+        <id>https://gomakethings.com/articles/surrounded-by-resources/</id>
+        <link href="https://gomakethings.com/articles/surrounded-by-resources/"/>
+        <updated>2026-12-14T14:30:00.000Z</updated>
+        <summary type="html"><![CDATA[I saw this quote today, and holy shit it hits hard:
+ In capitalism, you won’t die from lack of resources.
+You’ll die surrounded by them.
+Starving outside of full supermarkets.
+Freezing beside empty houses.
+Dying of curable diseases outside of stocked pharmacies.
+Everything is there. Just not for you.
+ Bleak, but true.]]></summary>
+        <author>
+            <name>Go Make Things</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I added the crossoriginstorage attribute to my script tags, and you won't believe what happened next]]></title>
+        <id>https://blog.tomayac.com/2026/12/14/i-added-the-crossoriginstorage-attribute-to-my-script-tags-and-you-wont-believe-what-happened-next/</id>
+        <link href="https://blog.tomayac.com/2026/12/14/i-added-the-crossoriginstorage-attribute-to-my-script-tags-and-you-wont-believe-what-happened-next/"/>
+        <updated>2026-12-14T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Note: This is a cross-post of my article
+I added the crossoriginstorage attribute to my script tags, and you won't believe what happened next,
+which first appeared on the
+HTMHell Advent Calendar 2026.
+Remember the "good old days" when we were all told to
+use a CDN
+and to
+agree on the same CDN URLs
+for maximum performance due to HTTP cache hits?
+The "good old days" 🔗
+Let's teleport us all back to the times when saying "HTML5" was considered
+cutting-edge. HTML5 Rocks. HTML5 Doctor. HTML5 Boilerplate. Rings a bell?
+Alright, let's dive in then! Up until
+h5bp/html5-boilerplate#2225,
+the, at the time, highly popular
+HTML5 Boilerplate template included the
+following HTML snippet with two <script> tags:
+<script
+  src="https://code.jquery.com/jquery-3.5.0.min.js"
+  integrity="sha256-xNzN2a4ltkB44M…]]></summary>
+        <author>
+            <name>Blogccasion</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[It’s time to ban old people from social media]]></title>
         <id>https://brucelawson.co.uk/?p=16818</id>
@@ -24,6 +151,51 @@
         <summary type="html"><![CDATA[In a React 19 list where rendering burns CPU, wrapping the list update in startTransition took Interaction to Next Paint (INP) from 784 ms to 24 ms. In the same page with a list made heavy on the Document Object Model (DOM) instead, the same one line change only took it from 520 ms to […]]]></summary>
         <author>
             <name>Tejas Kumar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Comparing analytics services: Fathom vs. NeatStats]]></title>
+        <id>https://cassidoo.co/post/fathom-vs-neatstats/</id>
+        <link href="https://cassidoo.co/post/fathom-vs-neatstats/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I'm using both Fathom Analytics and NeatStats on my blog right now, and it's been interesting to note the differences between them!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Refactoring English by Michael Lynch]]></title>
+        <id>https://hawksley.org/2026/12/14/refactoring-english.html</id>
+        <link href="https://hawksley.org/2026/12/14/refactoring-english.html"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I want to enthusiastically recommend reading Refactoring English by Michael Lynch. It's full of short, to-the-point lessons on improving your technical writing.]]></summary>
+        <author>
+            <name>Joel Hawksley</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Helicopter Tree Trimming]]></title>
+        <id>https://xkcd.com/3337/</id>
+        <link href="https://xkcd.com/3337/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/helicopter_tree_trimming.png" title="While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that." alt="While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clearing up confusion about the Web Install API]]></title>
+        <id>https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/</id>
+        <link href="https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We just shipped the Web Install API (the <install> HTML element and the navigator.install() method) in Chromium, and our blog post received a lot of attention.
+Part of the discussion happened in a long thread on Hacker News and, in that thread, I noticed a few points from people who were concerned or confused about the announcement, and I thought it would be useful to address them.
+1. Fear of annoying install prompts
+On the thread, several people worried that websites will start abusing installation prompts the same way that they've been abusing other types of notifications and permission requests.
+Installing an app is always a user-initiated interaction, not an automatic prompt and the Web Install API includes safeguards against unwanted installations:
+A website can't trigger installation…]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
         </author>
     </entry>
     <entry>
@@ -115,6 +287,26 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         <summary type="html"><![CDATA[UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Soumyo Chaki)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Direct3D 12 video encoding ships in Chrome on Windows]]></title>
+        <id>https://developer.chrome.com/blog/d3d12-video-encoding?hl=en</id>
+        <link href="https://developer.chrome.com/blog/d3d12-video-encoding?hl=en"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chrome DevTools' first year in the agentic era: How it all fits together]]></title>
+        <id>https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en</id>
+        <link href="https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
         </author>
     </entry>
     <entry>
@@ -400,6 +592,26 @@ What’s !important Newsletter #23 originally handwritten and published with lov
         <summary type="html"><![CDATA[What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Luke Murphy)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Steer your coding agent from Chrome DevTools with agent context comments]]></title>
+        <id>https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en</id>
+        <link href="https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en"/>
+        <updated>2026-12-08T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Comment on elements and network requests in Chrome DevTools, send your feedback to your coding agent, and track when the task is resolved without leaving the browser.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS Wrapped 2026]]></title>
+        <id>https://developer.chrome.com/blog/css-wrapped-2026?hl=en</id>
+        <link href="https://developer.chrome.com/blog/css-wrapped-2026?hl=en"/>
+        <updated>2026-12-08T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CSS Wrapped 2026 is here! From CSS components and animations, to new ways of streaming and rendering HTML, the web keeps leveling up. Building richer, faster, and more accessible experiences with modern web platform features is at your fingertips.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
         </author>
     </entry>
     <entry>
@@ -800,6 +1012,16 @@ Expanded Font Fallbacks originally handwritten and published with love on CSS-Tr
 This led me to ask myself: How can people with seizure and vestibular disorders test this step? What about testers who are prone to headaches, dizziness, and nausea? Can automated tools …]]></summary>
         <author>
             <name>Steve Frenzel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shopify shares lessons from shipping WebMCP at scale]]></title>
+        <id>https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en</id>
+        <link href="https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en"/>
+        <updated>2026-12-02T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Shopify shipped WebMCP tools to every storefront and to Checkout. Here's what they learned, and why it validates the approach behind WebMCP.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
         </author>
     </entry>
     <entry>
@@ -1976,6 +2198,16 @@ It also created a fragile update path that produced rea…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Build and import agent skills in Gemini in Chrome]]></title>
+        <id>https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en</id>
+        <link href="https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en"/>
+        <updated>2026-11-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to build and import agent skills in Gemini in Chrome.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Why are all the indie-friendly products dying at the same time?]]></title>
         <id>https://cassidoo.co/post/dying-indies/</id>
         <link href="https://cassidoo.co/post/dying-indies/"/>
@@ -2037,19 +2269,6 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The CSS caret-* properties and custom caret accessibility]]></title>
-        <id>https://www.sarasoueidan.com/blog/caret-styling-accessibility/</id>
-        <link href="https://www.sarasoueidan.com/blog/caret-styling-accessibility/"/>
-        <updated>2026-11-16T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[What do you usually think about when you think about focus indicators? Probably outlines? Maybe borders and background color changes, too? That’s what I would normally think about.
-When we talk about focus indicators, the discussion usually revolves around outlines, borders, and maybe background color changes, because these styles for focus indicators are universal—you can modify these properties on all focusable elements in a similar manner. You may even design one universal outline that would apply to all the focusable elements on a page and call it a day.
-But there’s another, more context-specific focus indicator that is not as widely included in the discussion: the caret.
-When you tab your way through a page to a text input field, the browser, by default, usually shows two focus indica…]]></summary>
-        <author>
-            <name>Sara Soueidan — UI developer</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Tech Companies Are Trying to Shift the Entire Concept of Privacy]]></title>
         <id>https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/</id>
         <link href="https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/"/>
@@ -2057,16 +2276,6 @@ When you tab your way through a page to a text input field, the browser, by defa
         <summary type="html"><![CDATA[View link]]></summary>
         <author>
             <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club #010: Chatbots]]></title>
-        <id>https://dbushell.com/2026/11/15/RSS010/</id>
-        <link href="https://dbushell.com/2026/11/15/RSS010/"/>
-        <updated>2026-11-15T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[This is an RSS-only post, thank you for subscribing :) My RSS-only posts have a permalink for those who prefer reading from my website. That link is hidden and unindexed. URLs can be linked to but in the spirit of “RSS Club” I’d prefer if my RSS-only posts were only linked to from other RSS-only […]]]></summary>
-        <author>
-            <name>dbushell.com (blog)</name>
         </author>
     </entry>
 </feed>
