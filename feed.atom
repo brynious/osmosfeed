@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T17:53:14.388Z</updated>
+    <updated>2026-12-16T10:45:12.724Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Never give up, never surrender!]]></title>
+        <id>https://dbushell.com/2026/12/16/year-in-review/</id>
+        <link href="https://dbushell.com/2026/12/16/year-in-review/"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Holy smokes that year went by fast! I still have a to-do list drafted for January. I thought last year’s recap was eventful but 2026 has been another level. So much so that I wrote on the state of the web industry in advance to keep this wrap-up shorter. This is my 2026 in review. […]]]></summary>
+        <author>
+            <name>dbushell.com (blog)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web-Perf Wednesday 022 – Safari Moves More Animations off the Main Thread]]></title>
+        <id>https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/</id>
+        <link href="https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/"/>
+        <updated>2026-12-16T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Safari 27.3 moves more animations off the main thread, while Prebid reduces auction cloning and Chromium expands prerendering.]]></summary>
+        <author>
+            <name>CSS Wizardry</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web Performance on Trial]]></title>
+        <id>https://calendar.perfplanet.com/?p=3207</id>
+        <link href="https://calendar.perfplanet.com/2026/web-performance-on-trial/"/>
+        <updated>2026-12-16T07:28:56.000Z</updated>
+        <summary type="html"><![CDATA[Applying legal concepts of fault, control, and reasonableness to separate real bottlenecks from noise. This article is a good old hand-written attempt to dust off those old bookish tendencies and writing hands and provide a frame for what makes a web performance problem versus something else. My hope is that this legalistic framing provides inspiration […]]]></summary>
+        <author>
+            <name>Morgan Murrah</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[frame-sizing]]></title>
         <id>https://css-tricks.com/?page_id=399644</id>
@@ -74,6 +104,16 @@ Three ways of looking at things
 I like to think of there being three main ways I evaluate and provide feedback about things as an acce…]]></summary>
         <author>
             <name>Eric Bailey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[50 things you should do on your website]]></title>
+        <id>https://cassidoo.co/post/things-to-do-on-your-website/</id>
+        <link href="https://cassidoo.co/post/things-to-do-on-your-website/"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[If you have a website and you're not sure what to do with it... you've come to the right place!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -2225,37 +2265,6 @@ It also created a fragile update path that produced rea…]]></summary>
         <summary type="html"><![CDATA[View link]]></summary>
         <author>
             <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Staggering Scroll-Driven Animations with animation-range-start]]></title>
-        <id>https://css-tricks.com/?p=395816</id>
-        <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
-        <updated>2026-11-16T16:47:05.000Z</updated>
-        <summary type="html"><![CDATA[Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.
-Staggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Lee Meyer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Visited links are purple]]></title>
-        <id>https://dbushell.com/2026/11/16/visited-links/</id>
-        <link href="https://dbushell.com/2026/11/16/visited-links/"/>
-        <updated>2026-11-16T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A few weeks ago Kev Quirk asked: Do you use :visited on links? — and I said to myself: No! I don’t use visited links… but why don’t I use visited links? TL;DR: I’ve gone and styled visited links, and they’re purple. Blue and purple I did a cursory five minutes of research and found Wikipedia still […]]]></summary>
-        <author>
-            <name>dbushell.com (blog)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents Hit The Phones]]></title>
-        <id>http://loosemore.com/?p=617</id>
-        <link href="https://loosemore.com/2026/11/16/ai-agents-hit-the-phones/"/>
-        <updated>2026-11-16T12:57:07.000Z</updated>
-        <summary type="html"><![CDATA[Meta’s Muse announced yesterday that it would now be able to phone US businesses on behalf of its paid subscribers. AI Agents like Muse will limit their impact to your online services. They have the potential to vastly increase demand across telephony too. And who’s to say that it’s not a reasonable adjustment for a […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
         </author>
     </entry>
     <entry>

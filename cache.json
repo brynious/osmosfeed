@@ -224,16 +224,6 @@
           "wordCount": 4959,
           "title": "When Everything Has Changed, What Do We Do Next?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=395816",
-          "author": "Lee Meyer",
-          "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-          "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3722,
-          "title": "Staggering Scroll-Driven Animations with animation-range-start",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         }
       ]
     },
@@ -743,6 +733,16 @@
       "siteUrl": "https://dbushell.com/blog/",
       "articles": [
         {
+          "id": "https://dbushell.com/2026/12/16/year-in-review/",
+          "author": null,
+          "description": "Holy smokes that year went by fast! I still have a to-do list drafted for January. I thought last year’s recap was eventful but 2026 has been another level. So much so that I wrote on the state of the web industry in advance to keep this wrap-up shorter. This is my 2026 in review. […]",
+          "link": "https://dbushell.com/2026/12/16/year-in-review/",
+          "publishedOn": "2026-12-16T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Never give up, never surrender!",
+          "imageUrl": null
+        },
+        {
           "id": "https://dbushell.com/2026/12/12/advent-of-code-2026/",
           "author": null,
           "description": "Advent of Code has ended with another cracking set of puzzles! It was a struggle but I earned all 24 stars. The difficulty was well balanced for me and I learned a new trick or two. Daily notes I’ve been keeping daily notes for each puzzle. Day one Day two Day three Day four Day five Day six Day […]",
@@ -801,16 +801,6 @@
           "wordCount": 2899,
           "title": "Where we’re going, we don’t need chatbots",
           "imageUrl": "https://dbushell.com/images/articles/2026-11-19-we-dont-need-chatbots.png"
-        },
-        {
-          "id": "https://dbushell.com/2026/11/16/visited-links/",
-          "author": null,
-          "description": "A few weeks ago Kev Quirk asked: Do you use :visited on links? — and I said to myself: No! I don’t use visited links… but why don’t I use visited links? TL;DR: I’ve gone and styled visited links, and they’re purple. Blue and purple I did a cursory five minutes of research and found Wikipedia still […]",
-          "link": "https://dbushell.com/2026/11/16/visited-links/",
-          "publishedOn": "2026-11-16T15:00:00.000Z",
-          "wordCount": 2377,
-          "title": "Visited links are purple",
-          "imageUrl": "https://dbushell.com/images/articles/2026-11-16-visited-links.png"
         }
       ]
     },
@@ -1489,16 +1479,6 @@
           "wordCount": 3410,
           "title": "Latest Agentic Score: Regulators 2 – 0 Government",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-17-at-10.22.03.png"
-        },
-        {
-          "id": "http://loosemore.com/?p=617",
-          "author": "Tom Loosemore",
-          "description": "Meta’s Muse announced yesterday that it would now be able to phone US businesses on behalf of its paid subscribers. AI Agents like Muse will limit their impact to your online services. They have the potential to vastly increase demand across telephony too. And who’s to say that it’s not a reasonable adjustment for a […]",
-          "link": "https://loosemore.com/2026/11/16/ai-agents-hit-the-phones/",
-          "publishedOn": "2026-11-16T12:57:07.000Z",
-          "wordCount": 3241,
-          "title": "AI Agents Hit The Phones",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/muse-screengrab-cream.png"
         }
       ]
     },
@@ -1536,6 +1516,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/things-to-do-on-your-website/",
+          "author": null,
+          "description": "If you have a website and you're not sure what to do with it... you've come to the right place!",
+          "link": "https://cassidoo.co/post/things-to-do-on-your-website/",
+          "publishedOn": "2026-12-15T00:00:00.000Z",
+          "wordCount": null,
+          "title": "50 things you should do on your website",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/fathom-vs-neatstats/",
           "author": null,
@@ -2244,6 +2234,16 @@
       "siteUrl": "https://csswizardry.com/",
       "articles": [
         {
+          "id": "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/",
+          "author": null,
+          "description": "Safari 27.3 moves more animations off the main thread, while Prebid reduces auction cloning and Chromium expands prerendering.",
+          "link": "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/",
+          "publishedOn": "2026-12-16T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Web-Perf Wednesday 022 – Safari Moves More Animations off the Main Thread",
+          "imageUrl": null
+        },
+        {
           "id": "https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/",
           "author": null,
           "description": "CrUX reports a sharp improvement in LCP without a known cause, while Firefox makes navigation performance easier to measure and improve.",
@@ -2448,6 +2448,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3207",
+          "author": "Morgan Murrah",
+          "description": "Applying legal concepts of fault, control, and reasonableness to separate real bottlenecks from noise. This article is a good old hand-written attempt to dust off those old bookish tendencies and writing hands and provide a frame for what makes a web performance problem versus something else. My hope is that this legalistic framing provides inspiration […]",
+          "link": "https://calendar.perfplanet.com/2026/web-performance-on-trial/",
+          "publishedOn": "2026-12-16T07:28:56.000Z",
+          "wordCount": null,
+          "title": "Web Performance on Trial",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3205",
           "author": "Joan Leon",
