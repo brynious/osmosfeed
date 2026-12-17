@@ -6,6 +6,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398716",
+          "author": "Lee Meyer",
+          "description": "A choose-your-own story that's as personal — or technical — as you want.\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+          "publishedOn": "2026-12-16T15:12:41.000Z",
+          "wordCount": 6131,
+          "title": "Remixable Scrollytelling With Animation Timelines",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=399644",
           "author": "Daniel Schwarz",
           "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -321,36 +331,6 @@
             "type": "image/png"
           },
           "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
-          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
-          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "publishedOn": "2026-11-17T12:00:00.000Z",
-          "wordCount": 4651,
-          "title": "Meet AI 2027 Conference (Dec 1)",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "author": "hello@smashingmagazine.com (Andrew Chung)",
-          "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
-          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": 4437,
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
         }
       ]
     },
@@ -607,6 +587,16 @@
       "siteUrl": "https://dev.to/stuffbreaker",
       "articles": [
         {
+          "id": "https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if",
+          "author": "Burton Smith",
+          "description": "TL;DR\n\n\n\nPut a component's initial data in an inline JSON block and bind it to a property. The element renders on upgrade with no request, no loading state, and no timing code.\nYou stop maintaining attribute parsing and JS glue. The data contract lives with the component.\nIn our throttled-phone tests, this made data appear 16–45% sooner and removed layout shifts.\nIt removes the API waterfalls without a framework-specific rendering server.\nWhen building build data-heavy custom elements, we've settled on one of a few patterns to get data to the screen quickly. Each one trades speed for extra code:\nServer-side rendering (SSR) paints content sooner, but it needs a server that runs your component's rendering code, and it often still needs to fetch data in the browser after the page loads.\nJS gl…",
+          "link": "https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if",
+          "publishedOn": "2026-12-16T13:20:58.000Z",
+          "wordCount": null,
+          "title": "Making Your Data-Intensive Custom Elements Faster",
+          "imageUrl": null
+        },
+        {
           "id": "https://dev.to/stuffbreaker/give-more-dimes-3bmp",
           "author": "Burton Smith",
           "description": "When I used to teach martial arts, one of the things we would discuss is the \"warm glow\" effect (or contagious positivity). One of the ways we would reinforce the point was with the 1972 psychology experiment by Alice Isen and Paul Levin involving some loose change and a payphone.\nI know I'm dating myself a little here, but back in the day when we used payphones, after hanging up the phone we always did one thing - check the coin return to see if the phone accidentally returned our money or someone forgot to collect their change.\nThis experiment tapped into that behavior to see what happens when people do find something in there. The test was simple:\nResearchers watched people using public phone booths in shopping malls. For some of the unsuspecting callers, the researchers secretly planted a dime (10¢) in the coin return slot to give them a small, pleasant surprise.\nRight as each person stepped out of the phone booth, an actor working with the researchers walked past and \"accidentally\" dropped a folder full of papers onto the ground.\nRoughly 88% (14 out of 16) of the people who found the coin stopped to help pick up the papers, compared to only 4% (1 out of 25) of the people who did not find a coin.\nMost of us are in an industry where it is our job to look for mistakes or find the shortcomings in others' work, which can make hard to recognize the positives and forget what affect small acts of kindness can have one someone.\nIt's amazing what a minor, trivial boost in happiness can dramatically increase empathy, generosity, and positive social behavior toward strangers. Give more dimes.",
@@ -615,16 +605,6 @@
           "wordCount": 1607,
           "title": "Give More Dimes",
           "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyn1cy07e8aqp0r6bgixm.jpg"
-        },
-        {
-          "id": "https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja",
-          "author": "Burton Smith",
-          "description": "Design system icons often appear dozens of times on one screen, and inline SVG can create a separate subtree per instance. For our monochrome icons, CSS masks removed that markup, simplified updates, and made theming across Shadow DOM easier.\nHere's how the approach works, where it scales, and when SVG may still be a better choice.\nOriginally, every one of our icon components resolved to an SVG string. The component parsed the string, cloned an <svg> element, inserted it into its shadow root, and synchronized the node on updates.\nThat meant every icon on the page carried its own SVG subtree. On icon-heavy screens with lots of menus, tables, toolbars, trees, etc., the same small glyph was parsed, cloned, and stored over and over again.\nIt also created a fragile update path that produced rea…",
-          "link": "https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja",
-          "publishedOn": "2026-11-17T12:37:33.000Z",
-          "wordCount": 5546,
-          "title": "Using CSS Masks to Improve Icons in Design Systems",
-          "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq91n3dw3crygzvtdgg9d.png"
         }
       ]
     },
@@ -988,16 +968,6 @@
           "publishedOn": "2026-11-18T14:30:00.000Z",
           "wordCount": 6180,
           "title": "Life after coding",
-          "imageUrl": "https://gomakethings.com/img/og.png"
-        },
-        {
-          "id": "https://gomakethings.com/articles/wasting-time/",
-          "author": null,
-          "description": "I saw this on one of the social sites the other day, but I can’t remember which (or who shared it)…\n “Wasting time” might be one of the strangest accusations we’ve ever invented. Apparently you can waste 2:00 p.m. by sitting under a tree doing nothing.\nThe afternoon was going to pass either way. The Earth was going to rotate either way. But because you didn’t convert those hours into money, errands or improvement, we decided the time itself was wasted.",
-          "link": "https://gomakethings.com/articles/wasting-time/",
-          "publishedOn": "2026-11-17T14:30:00.000Z",
-          "wordCount": 5976,
-          "title": "Wasting Time",
           "imageUrl": "https://gomakethings.com/img/og.png"
         }
       ]
@@ -1469,16 +1439,6 @@
           "wordCount": 3842,
           "title": "Why the Government’s flagship rent policy won’t survive contact with AI",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-19-at-11.17.19.png"
-        },
-        {
-          "id": "http://loosemore.com/?p=621",
-          "author": "Tom Loosemore",
-          "description": "The four main UK digital regulators* jointly published an fascinating open letter yesterday about personal AI agents such as Meta’s Muse. It warns those who have launched or are about to launch AI agents in the UK (aka all the big tech players) that they should first talk to regulators “early and openly”. “Some firms […]",
-          "link": "https://loosemore.com/2026/11/17/latest-agentic-score-regulators-2-0-government/",
-          "publishedOn": "2026-11-17T09:58:19.000Z",
-          "wordCount": 3410,
-          "title": "Latest Agentic Score: Regulators 2 – 0 Government",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-17-at-10.22.03.png"
         }
       ]
     },
@@ -1665,16 +1625,6 @@
           "wordCount": null,
           "title": "Regular watches vs. Apple Watch vs. Pebble Watch",
           "imageUrl": null
-        },
-        {
-          "id": "https://cassidoo.co/post/dying-indies/",
-          "author": null,
-          "description": "So many startups and products are shutting down, seemingly all at once. There's a few reasons why that could be.",
-          "link": "https://cassidoo.co/post/dying-indies/",
-          "publishedOn": "2026-11-17T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Why are all the indie-friendly products dying at the same time?",
-          "imageUrl": null
         }
       ]
     },
@@ -1804,6 +1754,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3338/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/internet_friends.png\" title=\"Hello, internet friends.\" alt=\"Hello, internet friends.\" />",
+          "link": "https://xkcd.com/3338/",
+          "publishedOn": "2026-12-16T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Internet Friends",
+          "imageUrl": null
+        },
         {
           "id": "https://xkcd.com/3337/",
           "author": null,
@@ -1959,16 +1919,6 @@
           "publishedOn": "2026-12-02T08:00:00.000Z",
           "wordCount": null,
           "title": "Shopify shares lessons from shipping WebMCP at scale",
-          "imageUrl": null
-        },
-        {
-          "id": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
-          "author": null,
-          "description": "Learn how to build and import agent skills in Gemini in Chrome.",
-          "link": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
-          "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": null,
-          "title": "Build and import agent skills in Gemini in Chrome",
           "imageUrl": null
         }
       ]
@@ -2448,6 +2398,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3209",
+          "author": "Paul Calvano",
+          "description": "We’ve all experienced this by now – enter a prompt in your favorite AI service, watch it fire off requests to one or more websites, wait until the content is fetched and the results are analyzed. But how did it make the requests? Is it following the same best practices that have been established over […]",
+          "link": "https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/",
+          "publishedOn": "2026-12-16T21:42:49.000Z",
+          "wordCount": null,
+          "title": "What can AI Link Fetchers Learn from Web Performance?",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3207",
           "author": "Morgan Murrah",

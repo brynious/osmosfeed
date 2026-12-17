@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T10:45:12.724Z</updated>
+    <updated>2026-12-17T04:09:11.753Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[What can AI Link Fetchers Learn from Web Performance?]]></title>
+        <id>https://calendar.perfplanet.com/?p=3209</id>
+        <link href="https://calendar.perfplanet.com/2026/what-can-ai-link-fetchers-learn-from-web-performance/"/>
+        <updated>2026-12-16T21:42:49.000Z</updated>
+        <summary type="html"><![CDATA[We’ve all experienced this by now – enter a prompt in your favorite AI service, watch it fire off requests to one or more websites, wait until the content is fetched and the results are analyzed. But how did it make the requests? Is it following the same best practices that have been established over […]]]></summary>
+        <author>
+            <name>Paul Calvano</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Remixable Scrollytelling With Animation Timelines]]></title>
+        <id>https://css-tricks.com/?p=398716</id>
+        <link href="https://css-tricks.com/scrollytelling-css-animation-timelines/"/>
+        <updated>2026-12-16T15:12:41.000Z</updated>
+        <summary type="html"><![CDATA[A choose-your-own story that's as personal — or technical — as you want.
+Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Lee Meyer</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Never give up, never surrender!]]></title>
         <id>https://dbushell.com/2026/12/16/year-in-review/</id>
@@ -14,6 +35,26 @@
         <summary type="html"><![CDATA[Holy smokes that year went by fast! I still have a to-do list drafted for January. I thought last year’s recap was eventful but 2026 has been another level. So much so that I wrote on the state of the web industry in advance to keep this wrap-up shorter. This is my 2026 in review. […]]]></summary>
         <author>
             <name>dbushell.com (blog)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Making Your Data-Intensive Custom Elements Faster]]></title>
+        <id>https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if</id>
+        <link href="https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if"/>
+        <updated>2026-12-16T13:20:58.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR
+
+
+
+Put a component's initial data in an inline JSON block and bind it to a property. The element renders on upgrade with no request, no loading state, and no timing code.
+You stop maintaining attribute parsing and JS glue. The data contract lives with the component.
+In our throttled-phone tests, this made data appear 16–45% sooner and removed layout shifts.
+It removes the API waterfalls without a framework-specific rendering server.
+When building build data-heavy custom elements, we've settled on one of a few patterns to get data to the screen quickly. Each one trades speed for extra code:
+Server-side rendering (SSR) paints content sooner, but it needs a server that runs your component's rendering code, and it often still needs to fetch data in the browser after the page loads.
+JS gl…]]></summary>
+        <author>
+            <name>Burton Smith</name>
         </author>
     </entry>
     <entry>
@@ -34,6 +75,16 @@
         <summary type="html"><![CDATA[Applying legal concepts of fault, control, and reasonableness to separate real bottlenecks from noise. This article is a good old hand-written attempt to dust off those old bookish tendencies and writing hands and provide a frame for what makes a web performance problem versus something else. My hope is that this legalistic framing provides inspiration […]]]></summary>
         <author>
             <name>Morgan Murrah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Internet Friends]]></title>
+        <id>https://xkcd.com/3338/</id>
+        <link href="https://xkcd.com/3338/"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/internet_friends.png" title="Hello, internet friends." alt="Hello, internet friends." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -2179,82 +2230,6 @@ But I’m increasingly concerned that the future might be …]]></summary>
         <summary type="html"><![CDATA[View link]]></summary>
         <author>
             <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wasting Time]]></title>
-        <id>https://gomakethings.com/articles/wasting-time/</id>
-        <link href="https://gomakethings.com/articles/wasting-time/"/>
-        <updated>2026-11-17T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[I saw this on one of the social sites the other day, but I can’t remember which (or who shared it)…
- “Wasting time” might be one of the strangest accusations we’ve ever invented. Apparently you can waste 2:00 p.m. by sitting under a tree doing nothing.
-The afternoon was going to pass either way. The Earth was going to rotate either way. But because you didn’t convert those hours into money, errands or improvement, we decided the time itself was wasted.]]></summary>
-        <author>
-            <name>Go Make Things</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using CSS Masks to Improve Icons in Design Systems]]></title>
-        <id>https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja</id>
-        <link href="https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja"/>
-        <updated>2026-11-17T12:37:33.000Z</updated>
-        <summary type="html"><![CDATA[Design system icons often appear dozens of times on one screen, and inline SVG can create a separate subtree per instance. For our monochrome icons, CSS masks removed that markup, simplified updates, and made theming across Shadow DOM easier.
-Here's how the approach works, where it scales, and when SVG may still be a better choice.
-Originally, every one of our icon components resolved to an SVG string. The component parsed the string, cloned an <svg> element, inserted it into its shadow root, and synchronized the node on updates.
-That meant every icon on the page carried its own SVG subtree. On icon-heavy screens with lots of menus, tables, toolbars, trees, etc., the same small glyph was parsed, cloned, and stored over and over again.
-It also created a fragile update path that produced rea…]]></summary>
-        <author>
-            <name>Burton Smith</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meet AI 2027 Conference (Dec 1)]]></title>
-        <id>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</id>
-        <link href="https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"/>
-        <updated>2026-11-17T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Iris Lješnjanin)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Latest Agentic Score: Regulators 2 – 0 Government]]></title>
-        <id>http://loosemore.com/?p=621</id>
-        <link href="https://loosemore.com/2026/11/17/latest-agentic-score-regulators-2-0-government/"/>
-        <updated>2026-11-17T09:58:19.000Z</updated>
-        <summary type="html"><![CDATA[The four main UK digital regulators* jointly published an fascinating open letter yesterday about personal AI agents such as Meta’s Muse. It warns those who have launched or are about to launch AI agents in the UK (aka all the big tech players) that they should first talk to regulators “early and openly”. “Some firms […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Sped Up The Build: How Can Accessibility Testing Keep Up?]]></title>
-        <id>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</id>
-        <link href="https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"/>
-        <updated>2026-11-17T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Andrew Chung)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build and import agent skills in Gemini in Chrome]]></title>
-        <id>https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en</id>
-        <link href="https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en"/>
-        <updated>2026-11-17T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Learn how to build and import agent skills in Gemini in Chrome.]]></summary>
-        <author>
-            <name>developer.chrome.com: Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why are all the indie-friendly products dying at the same time?]]></title>
-        <id>https://cassidoo.co/post/dying-indies/</id>
-        <link href="https://cassidoo.co/post/dying-indies/"/>
-        <updated>2026-11-17T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[So many startups and products are shutting down, seemingly all at once. There's a few reasons why that could be.]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
