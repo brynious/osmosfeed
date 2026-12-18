@@ -224,16 +224,6 @@
           "wordCount": 3927,
           "title": "scroll-state()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398054",
-          "author": "Andy Bell",
-          "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/when-everything-has-changed/",
-          "publishedOn": "2026-11-18T14:55:21.000Z",
-          "wordCount": 4959,
-          "title": "When Everything Has Changed, What Do We Do Next?",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
         }
       ]
     },
@@ -242,6 +232,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "author": "hello@smashingmagazine.com (Eleanor Hecks)",
+          "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedOn": "2026-12-17T08:00:00.000Z",
+          "wordCount": null,
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
           "author": "hello@smashingmagazine.com (Vaishali Vatsayan)",
@@ -959,16 +964,6 @@
           "wordCount": 6428,
           "title": "Yes, I want to pay for that",
           "imageUrl": "https://gomakethings.com/img/og.png"
-        },
-        {
-          "id": "https://gomakethings.com/articles/life-after-coding/",
-          "author": null,
-          "description": "Lately, I’ve been giving a lot of thought to what I would do if I wasn’t a web developer.\nIt’s not the first time I’ve thought about this, but the way AI is negatively affecting every aspect of our industry has pushed it top-of-mind again for me.\nI’m not alone, either.\nI posted about this in a handful of online communities I’m in, and so many developers are struggling with these same feelings.",
-          "link": "https://gomakethings.com/articles/life-after-coding/",
-          "publishedOn": "2026-11-18T14:30:00.000Z",
-          "wordCount": 6180,
-          "title": "Life after coding",
-          "imageUrl": "https://gomakethings.com/img/og.png"
         }
       ]
     },
@@ -1271,7 +1266,18 @@
       "title": "localghost",
       "feedUrl": "https://localghost.dev/feed.xml",
       "siteUrl": "https://localghost.dev/feed.xml",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://localghost.dev/blog/xkcd-internet-friends/",
+          "author": null,
+          "description": "I'm sure I'm one of over 9000 people sharing this xkcd today, but it really made me feel all the feelings. A love letter to humans on the internet (and hope that there's still an internet left for humans).\nxkcd - Internet Friends",
+          "link": "https://localghost.dev/blog/xkcd-internet-friends/",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": null,
+          "title": "xkcd - Internet Friends",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Stefan Judis Web Development",
@@ -1476,6 +1482,26 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/mashups/",
+          "author": null,
+          "description": "Listening to musical mashups takes me back to some good ol' times on the internet!",
+          "link": "https://cassidoo.co/post/mashups/",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Mashups and nostalgia",
+          "imageUrl": null
+        },
+        {
+          "id": "https://cassidoo.co/post/internet-friends/",
+          "author": null,
+          "description": "The internet is different now, but we're still the people who power where it will go.",
+          "link": "https://cassidoo.co/post/internet-friends/",
+          "publishedOn": "2026-12-16T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Internet friends in an internet place",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/things-to-do-on-your-website/",
           "author": null,
@@ -1872,6 +1898,36 @@
       "siteUrl": "https://developer.chrome.com/blog/",
       "articles": [
         {
+          "id": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+          "author": null,
+          "description": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
+          "link": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+          "publishedOn": "2026-12-16T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+          "author": null,
+          "description": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
+          "link": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+          "publishedOn": "2026-12-15T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+          "imageUrl": null
+        },
+        {
+          "id": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+          "author": null,
+          "description": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
+          "link": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+          "publishedOn": "2026-12-15T08:00:00.000Z",
+          "wordCount": null,
+          "title": "What's new in WebGPU (Chrome 157-160)",
+          "imageUrl": null
+        },
+        {
           "id": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
           "author": null,
           "description": "Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs.",
@@ -2222,16 +2278,6 @@
           "wordCount": null,
           "title": "Web-Perf Wednesday 019 – Firefox Ships Dictionary Compression",
           "imageUrl": null
-        },
-        {
-          "id": "https://csswizardry.com/2026/11/web-perf-wednesday-018-soft-navigations-lift-the-crux-pass-rate/",
-          "author": null,
-          "description": "CrUX’s latest data shows how including SPA soft navigations will raise Core Web Vitals pass rates without sites suddenly becoming faster.",
-          "link": "https://csswizardry.com/2026/11/web-perf-wednesday-018-soft-navigations-lift-the-crux-pass-rate/",
-          "publishedOn": "2026-11-18T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Web-Perf Wednesday 018 – Soft Navigations Lift the CrUX Pass Rate",
-          "imageUrl": null
         }
       ]
     },
@@ -2299,6 +2345,16 @@
       "feedUrl": "https://piccalil.li/feed.xml",
       "siteUrl": "https://piccalil.li/",
       "articles": [
+        {
+          "id": "https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "It's been a heck of a year, huh? It's likely one of the most transformative years in our industry's history and I think the vast majority of us can agree, that transformation has not been for the better overall. There's been an explosion of AI mandates on workers, \"tokenmaxxing\", a huge increase in lay-offs and a huge dip in standards. Choices have been made to either run towards AI or away from it and each of us has a responsibility to own that choice. I'm sure glad we stood by our principles, especially as the credits roll on the AI industry at large.\nPublishers like ours have been hammered by Google's \"AI summaries\" too this year. Because of that huge reduction in traffic, 2026 has been a defensive year for Piccalilli. We've not released any new courses and our published articles have b…",
+          "link": "https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed",
+          "publishedOn": "2026-12-17T11:00:00.000Z",
+          "wordCount": null,
+          "title": "Wrapping up 2026",
+          "imageUrl": null
+        },
         {
           "id": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed",
           "author": "Andy Bell",
@@ -2398,6 +2454,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3210",
+          "author": "Karlijn LÃ¶wik",
+          "description": "I always love this time of year, not because I’m so crazy about Christmas (although I do like the lights and coziness), but because the Web Performance Calendar is back! And this year, one post in particular really tickled my brain. Tammy Everts asked us 11 questions about the future of web performance. And then […]",
+          "link": "https://calendar.perfplanet.com/2026/future-web-performance-11-questions-where-we-stand/",
+          "publishedOn": "2026-12-17T20:05:38.000Z",
+          "wordCount": null,
+          "title": "The future of web performance: 11 questions, and where we actually stand",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3209",
           "author": "Paul Calvano",

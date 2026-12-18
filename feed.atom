@@ -2,10 +2,62 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T04:09:11.753Z</updated>
+    <updated>2026-12-18T03:30:35.102Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The future of web performance: 11 questions, and where we actually stand]]></title>
+        <id>https://calendar.perfplanet.com/?p=3210</id>
+        <link href="https://calendar.perfplanet.com/2026/future-web-performance-11-questions-where-we-stand/"/>
+        <updated>2026-12-17T20:05:38.000Z</updated>
+        <summary type="html"><![CDATA[I always love this time of year, not because I’m so crazy about Christmas (although I do like the lights and coziness), but because the Web Performance Calendar is back! And this year, one post in particular really tickled my brain. Tammy Everts asked us 11 questions about the future of web performance. And then […]]]></summary>
+        <author>
+            <name>Karlijn LÃ¶wik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wrapping up 2026]]></title>
+        <id>https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed"/>
+        <updated>2026-12-17T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[It's been a heck of a year, huh? It's likely one of the most transformative years in our industry's history and I think the vast majority of us can agree, that transformation has not been for the better overall. There's been an explosion of AI mandates on workers, "tokenmaxxing", a huge increase in lay-offs and a huge dip in standards. Choices have been made to either run towards AI or away from it and each of us has a responsibility to own that choice. I'm sure glad we stood by our principles, especially as the credits roll on the AI industry at large.
+Publishers like ours have been hammered by Google's "AI summaries" too this year. Because of that huge reduction in traffic, 2026 has been a defensive year for Piccalilli. We've not released any new courses and our published articles have b…]]></summary>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
+        <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
+        <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[xkcd - Internet Friends]]></title>
+        <id>https://localghost.dev/blog/xkcd-internet-friends/</id>
+        <link href="https://localghost.dev/blog/xkcd-internet-friends/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I'm sure I'm one of over 9000 people sharing this xkcd today, but it really made me feel all the feelings. A love letter to humans on the internet (and hope that there's still an internet left for humans).
+xkcd - Internet Friends]]></summary>
+        <author>
+            <name>localghost</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mashups and nostalgia]]></title>
+        <id>https://cassidoo.co/post/mashups/</id>
+        <link href="https://cassidoo.co/post/mashups/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Listening to musical mashups takes me back to some good ol' times on the internet!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[What can AI Link Fetchers Learn from Web Performance?]]></title>
         <id>https://calendar.perfplanet.com/?p=3209</id>
@@ -68,6 +120,16 @@ JS gl…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more]]></title>
+        <id>https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en</id>
+        <link href="https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en"/>
+        <updated>2026-12-16T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Web Performance on Trial]]></title>
         <id>https://calendar.perfplanet.com/?p=3207</id>
         <link href="https://calendar.perfplanet.com/2026/web-performance-on-trial/"/>
@@ -75,6 +137,16 @@ JS gl…]]></summary>
         <summary type="html"><![CDATA[Applying legal concepts of fault, control, and reasonableness to separate real bottlenecks from noise. This article is a good old hand-written attempt to dust off those old bookish tendencies and writing hands and provide a frame for what makes a web performance problem versus something else. My hope is that this legalistic framing provides inspiration […]]]></summary>
         <author>
             <name>Morgan Murrah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Internet friends in an internet place]]></title>
+        <id>https://cassidoo.co/post/internet-friends/</id>
+        <link href="https://cassidoo.co/post/internet-friends/"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The internet is different now, but we're still the people who power where it will go.]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -130,6 +202,26 @@ I can certainly keep that promise because Pragmatic Modern CSS Volume #1 is not 
         <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents]]></title>
+        <id>https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en</id>
+        <link href="https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en"/>
+        <updated>2026-12-15T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What's new in WebGPU (Chrome 157-160)]]></title>
+        <id>https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en</id>
+        <link href="https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en"/>
+        <updated>2026-12-15T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
         </author>
     </entry>
     <entry>
@@ -2160,17 +2252,6 @@ Earlier this year, I published Web dependencies are broken: Can we fix them? tha
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[When Everything Has Changed, What Do We Do Next?]]></title>
-        <id>https://css-tricks.com/?p=398054</id>
-        <link href="https://css-tricks.com/when-everything-has-changed/"/>
-        <updated>2026-11-18T14:55:21.000Z</updated>
-        <summary type="html"><![CDATA[It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …
-When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Bell</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Autumn fields and horses]]></title>
         <id>https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/</id>
         <link href="https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/"/>
@@ -2178,19 +2259,6 @@ When Everything Has Changed, What Do We Do Next? originally handwritten and publ
         <summary type="html"><![CDATA[Here are a few late autumn photos that I took about a month ago.]]></summary>
         <author>
             <name>Baldur Bjarnason's Notes on the Web</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Life after coding]]></title>
-        <id>https://gomakethings.com/articles/life-after-coding/</id>
-        <link href="https://gomakethings.com/articles/life-after-coding/"/>
-        <updated>2026-11-18T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Lately, I’ve been giving a lot of thought to what I would do if I wasn’t a web developer.
-It’s not the first time I’ve thought about this, but the way AI is negatively affecting every aspect of our industry has pushed it top-of-mind again for me.
-I’m not alone, either.
-I posted about this in a handful of online communities I’m in, and so many developers are struggling with these same feelings.]]></summary>
-        <author>
-            <name>Go Make Things</name>
         </author>
     </entry>
     <entry>
@@ -2210,16 +2278,6 @@ Web and software development turned out to be a decent job with decent pay. Even
 But I’m increasingly concerned that the future might be …]]></summary>
         <author>
             <name>Baldur Bjarnason's Notes on the Web</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Web-Perf Wednesday 018 – Soft Navigations Lift the CrUX Pass Rate]]></title>
-        <id>https://csswizardry.com/2026/11/web-perf-wednesday-018-soft-navigations-lift-the-crux-pass-rate/</id>
-        <link href="https://csswizardry.com/2026/11/web-perf-wednesday-018-soft-navigations-lift-the-crux-pass-rate/"/>
-        <updated>2026-11-18T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[CrUX’s latest data shows how including SPA soft navigations will raise Core Web Vitals pass rates without sites suddenly becoming faster.]]></summary>
-        <author>
-            <name>CSS Wizardry</name>
         </author>
     </entry>
     <entry>
