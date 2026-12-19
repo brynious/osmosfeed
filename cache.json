@@ -214,16 +214,6 @@
           "wordCount": 2539,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=397984",
-          "author": "John Rhea",
-          "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-          "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3927,
-          "title": "scroll-state()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -474,26 +464,6 @@
           "wordCount": null,
           "title": "There’s hope on the other side (and a crass black friday sale!)",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/",
-          "author": null,
-          "description": "Here are a few late autumn photos that I took about a month ago.",
-          "link": "https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/",
-          "publishedOn": "2026-11-18T14:30:00.000Z",
-          "wordCount": null,
-          "title": "Autumn fields and horses",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/",
-          "author": null,
-          "description": "I never planned on becoming a software developer, and these days it feels like my exit from the industry might be similarly unplanned.\nThe video version is on YouTube.\n‘AI’ might be the end of our careers\n  \n  Download audio\n\nShifts in power #\nMy education and training is entirely in art, literature, and media. Like many of my generation I got into web development because it was, quite simply, one of the more interesting things happening in the late nineties that a young person could get into without a big investment.\nWeb and software development turned out to be a decent job with decent pay. Even with my tendency to work for charities, publishers, and cash-strapped media outfits, dev work has always been a steady gig that paid okay.\nBut I’m increasingly concerned that the future might be …",
-          "link": "https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/",
-          "publishedOn": "2026-11-18T12:38:00.000Z",
-          "wordCount": null,
-          "title": "‘AI’ might be the end of our careers",
-          "imageUrl": null
         }
       ]
     },
@@ -619,6 +589,16 @@
       "siteUrl": "https://chriscoyier.net",
       "articles": [
         {
+          "id": "https://chriscoyier.net/?p=30098",
+          "author": "Chris Coyier",
+          "description": "Just kidding. They are just so stupid and make me laugh forever. Two others that I need to save for all time.",
+          "link": "https://chriscoyier.net/2026/12/18/the-important-culture-artifacts-of-dissin-it-videos/",
+          "publishedOn": "2026-12-18T15:29:34.000Z",
+          "wordCount": 1322,
+          "title": "The Important Culture Artifacts of “dissin It” Videos",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJ0eHQiOiJUaGUgSW1wb3J0YW50IEN1bHR1cmUgQXJ0aWZhY3RzIG9mICYjODIyMDtkaXNzaW4gSXQmIzgyMjE7IFZpZGVvcyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo3NDA3NDI0OH0.7B8Pe-DY_g4SeSW0ylpeqn_sCFkjPGYttP5_S2B4V_cMQ"
+        },
+        {
           "id": "https://chriscoyier.net/?p=30066",
           "author": "Chris Coyier",
           "description": "It’s weird, but that’s how I felt. I didn’t run into a single person I knew from tech there. Nobody knew who I was or what CodePen was (except one dude who used us during his tech bootcamp years ago, he said). I went because BuySellAds generously took me along as as guest. They were […]",
@@ -687,16 +667,6 @@
           "wordCount": 1476,
           "title": "YoloCam S7",
           "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvU2NyZWVuc2hvdC0yMDI2LTExLTIxLWF0LTkuMDQuNDctQU0tMTAyNHg2MDEucG5nIiwidHh0IjoiWW9sb0NhbSBTNyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo3NDA3NDI0OH0.MYTbHMuxkpgsUci2ahSqKwiFwVZmOAWn71JIjz_SAOkMQ"
-        },
-        {
-          "id": "https://chriscoyier.net/?p=29948",
-          "author": "Chris Coyier",
-          "description": "I’m one of those lucky few that was trying to get on an airplane on Friday evening, November 13th. Just for my own memories and whatnot, I thought I’d write up my journey. I was visiting friends in Wichita, Kansas. My flight back home to the Redmond, Oregon, airport was that Friday at 3:37pm. Naturally, […]",
-          "link": "https://chriscoyier.net/2026/11/18/ground-stoppage-1825-15/",
-          "publishedOn": "2026-11-19T01:43:04.000Z",
-          "wordCount": 1398,
-          "title": "Ground Stoppage: $1,825.15",
-          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvcGV4ZWxzLXBob3RvLTMwMjIwNzI4LTEwMjR4NjgzLmpwZWciLCJ0eHQiOiJib29vb29vb29vb28iLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NzQwNzQyNDh9.O_g-o1b42k5bM05wMsEylDqNW8d3OM4B14JphWcvJasMQ"
         }
       ]
     },
@@ -776,16 +746,6 @@
           "wordCount": 2097,
           "title": "Ladybird is freakin’ awesome!",
           "imageUrl": "https://dbushell.com/images/articles/2026-11-24-ladybird-is-freakin-awesome.png"
-        },
-        {
-          "id": "https://dbushell.com/2026/11/19/we-dont-need-chatbots/",
-          "author": null,
-          "description": "“You’ve been working hard, why not take a weekend vacation!” Your chatbot says, after a 72 hour unattended session. It says that New York is nice this time of year. You ask it to book the cheapest flights. Half the airlines respond with a 429 code because your residential IP is part of five botnets. […]",
-          "link": "https://dbushell.com/2026/11/19/we-dont-need-chatbots/",
-          "publishedOn": "2026-11-19T15:00:00.000Z",
-          "wordCount": 2899,
-          "title": "Where we’re going, we don’t need chatbots",
-          "imageUrl": "https://dbushell.com/images/articles/2026-11-19-we-dont-need-chatbots.png"
         }
       ]
     },
@@ -926,6 +886,16 @@
       "siteUrl": "https://gomakethings.com/articles",
       "articles": [
         {
+          "id": "https://gomakethings.com/articles/the-joy-of-mending/",
+          "author": null,
+          "description": "Recently, I’ve become obsessed with visible mending and repair.\nIt’s allowed me to extend the life of well-loved (and often irreplaceable) items, saves money, adds artistic whimsy to garments, and breaks the cycle of buy=>trash=>repeat that modern capitalism thrives on.\nWhat is visible mending? Visible mending is an approach to repairing clothes and other garments where you make the repair stand out instead of trying to hide it.\nIt typically involves using vibrant or high-contrast thread, stitching fun patterns, or using unique patches.",
+          "link": "https://gomakethings.com/articles/the-joy-of-mending/",
+          "publishedOn": "2026-12-18T14:30:00.000Z",
+          "wordCount": 6311,
+          "title": "The Joy of Mending",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
           "id": "https://gomakethings.com/articles/surrounded-by-resources/",
           "author": null,
           "description": "I saw this quote today, and holy shit it hits hard:\n In capitalism, you won’t die from lack of resources.\nYou’ll die surrounded by them.\nStarving outside of full supermarkets.\nFreezing beside empty houses.\nDying of curable diseases outside of stocked pharmacies.\nEverything is there. Just not for you.\n Bleak, but true.",
@@ -953,16 +923,6 @@
           "publishedOn": "2026-11-20T14:30:00.000Z",
           "wordCount": 5911,
           "title": "Gardening updates for November 2026",
-          "imageUrl": "https://gomakethings.com/img/og.png"
-        },
-        {
-          "id": "https://gomakethings.com/articles/yes-i-want-to-pay-for-that/",
-          "author": null,
-          "description": "My last psychiatrist was terrible.\nBefore every session, you fill out a form talking about how you’re feeling and so on as a way to evaluate whether or not your ADHD meds are working properly. For months, I’d invariably mention something about feeling pretty shitty about the political climate: ICE kidnapping people, trans folks having their very right to exist attacked, and so on.\nIn our session, she’d always ask me, without fail:",
-          "link": "https://gomakethings.com/articles/yes-i-want-to-pay-for-that/",
-          "publishedOn": "2026-11-19T14:30:00.000Z",
-          "wordCount": 6428,
-          "title": "Yes, I want to pay for that",
           "imageUrl": "https://gomakethings.com/img/og.png"
         }
       ]
@@ -1025,18 +985,7 @@
       "title": "Lea Verou’s blog",
       "feedUrl": "https://lea.verou.me/feed.xml",
       "siteUrl": "https://lea.verou.me/feed.xml",
-      "articles": [
-        {
-          "id": "https://lea.verou.me/blog/2026/nudeps/",
-          "author": null,
-          "description": "The goal is light-build, not no-build\nYou npm install a package (e.g. vue), you write import { createApp } from \"vue\", and it works — as long as there is a bundler in between.\nWithout one, the browser has no idea what \"vue\" is: it only understands URLs, and node_modules/ was never meant to be deployed.\nSo even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.\nBut bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:\nthings that work fine in the browser can break in the build.\nEarlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.\n…",
-          "link": "https://lea.verou.me/blog/2026/nudeps/",
-          "publishedOn": "2026-11-19T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Nudeps: bundler-like imports, none of the baggage",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "tink",
@@ -1189,16 +1138,6 @@
           "publishedOn": "2026-11-26T10:08:25.000Z",
           "wordCount": 620,
           "title": "Select Styling Specimens [link]",
-          "imageUrl": null
-        },
-        {
-          "id": "2026-11-19-493a0242",
-          "author": null,
-          "description": "This is a really good bit of writing (and reading). I'm not a huge fan of the animations, partly because they are constantly jittery, but also because there was some jankiness when being forced to scroll to the next part - BUT it did slow down how I read it and let me sit with the thoughts longer.\nI particularly liked:\n\nOur job is to know the rule cold, and then break it on purpose, in public, with a reason.\n\nHard agree on this particular point.\nI also enjoyed how it didn't try to argue for or against AI but to talk think about our (human) role today and acknowledge that this is a working draft that can, should and will change even after 6 months.\nOriginal link: www.human-md.ai",
-          "link": "https://remysharp.com/links/2026-11-19-493a0242",
-          "publishedOn": "2026-11-19T13:08:45.000Z",
-          "wordCount": 675,
-          "title": "HUMAN.md by Briana (Mazzio) May [link]",
           "imageUrl": null
         }
       ]
@@ -1435,16 +1374,6 @@
           "wordCount": 3269,
           "title": "On Democracy Club having to block bots",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-20-at-11.55.56.png"
-        },
-        {
-          "id": "http://loosemore.com/?p=626",
-          "author": "Tom Loosemore",
-          "description": "From 1 May 2026* you can appeal if your landlord tries to increase your rent. A tribunal then determines the fair rent. I think the intent behind this policy is pretty admirable. I also think it’s doomed in its current form. AI Agents like Meta’s Muse will make it unsustainable for taxpayers and landlords alike. […]",
-          "link": "https://loosemore.com/2026/11/19/why-the-governments-flagship-rent-policy-wont-survive-contact-with-ai/",
-          "publishedOn": "2026-11-19T11:31:14.000Z",
-          "wordCount": 3842,
-          "title": "Why the Government’s flagship rent policy won’t survive contact with AI",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-19-at-11.17.19.png"
         }
       ]
     },
@@ -1482,6 +1411,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/good-ol-days/",
+          "author": null,
+          "description": "I'm in a fun, exhausting period of my life that I know I'll never have again.",
+          "link": "https://cassidoo.co/post/good-ol-days/",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": null,
+          "title": "These are the good ol' days",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/mashups/",
           "author": null,
@@ -1719,6 +1658,16 @@
       "siteUrl": "https://infrequently.org/feed/feed.xml",
       "articles": [
         {
+          "id": "https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/",
+          "author": null,
+          "description": "Christian Buehner          \n      \n    \nIn Part 1 we examined the attitudes, guardrails, and processes that set teams up for success in the late 2020s. But what about existing web apps?\nContents\n\nMo Code, Mo Problems\nNotes for Managers\nMetrics As Narratives\nWe Don't Have to Live Like This\n\nI won't sugarcoat it: if popular legacy, desktop-centric frameworks like React, Angular, Next, Apollo, or TanStack are in a product, the team is already in The Bad Place. But they're not alone; most of the folks I work with are. And we are often introduced after someone outside the team notices.1\nFixing systems in this state is hard, but not because of the technologies involved. The primary impediment to progress is frameworkism — a set of mistaken priors as stubborn as they are destructive. Repairing sy…",
+          "link": "https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": 6206,
+          "title": "Contemporary Web Architecture",
+          "imageUrl": "https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/christian-buehner-Fd6osyVbtG4-unsplash-small.jpg"
+        },
+        {
           "id": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
           "author": null,
           "description": "Video and slides of my war stories from performance.now() are up. For reasons covered in the talk, it's challenging to publicly discuss the disasters that have been crossing my desk on a weekly basis for the past decade.\nContents\n\nPerformance is a Function of Mastery\n\"It's dangerous to go alone! Take this.\"\nNotes for Managers\n\nThe unceasing parade of failure has systemic root causes. False stories, propagated through wilful ignorance and the quasi-religion of frameworkism, have encouraged intellectual surrender by engineers and managers, leaving them without a working model of their systems — or even a firm grasp of who they're building for.1 Vanishingly few achieve performance that delivers accelerating returns, instead toiling endlessly to keep endemically disastrous performance from bec…",
@@ -1780,6 +1729,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3339/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/monthly.png\" title=\"I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!\" alt=\"I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!\" />",
+          "link": "https://xkcd.com/3339/",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": 185,
+          "title": "Monthly",
+          "imageUrl": "https://imgs.xkcd.com/comics/monthly_2x.png"
+        },
         {
           "id": "https://xkcd.com/3338/",
           "author": null,
@@ -2345,6 +2304,16 @@
       "feedUrl": "https://piccalil.li/feed.xml",
       "siteUrl": "https://piccalil.li/",
       "articles": [
+        {
+          "id": "https://piccalil.li/the-index/211/?ref=main-rss-feed",
+          "author": "Andy Bell",
+          "description": "Howdy! Before we get into the links, I just wanted to take the opportunity to thank everyone to reading The Index this year. Your support and feedback are really appreciated.\nIt's been a really difficult year for a lot of people and it's hard to feel positive as the year closes. The momentum has definitely shifted back in the right direction though and we at Piccalilli certainly feel like better things are coming, along with a lot of change.\nSo, rest up, and get ready to make 2027 a much better year. We'll see you again in January. Let's get into the links!\nIn 2027, leave futurelessness behind\nPavel here, giving us all a much needed shot in the arm!\nRemixable scrollytelling with animation timelines\nArt direction is officially back on CSS-Tricks and this is really nicely done.\nA better Bluesky search\nI've been using this recently and it's really good. It feels close to Twitter's advanced search, pre Musk destruction job.\nNotes art\nI've been following this project for years and the best part for me is watching Chris' skills get better and better each time. All of this art is done in Apple Notes too, which makes it even more impressive.\nRefocusing\nA thorough run-through of focus styles by Donnie here. Very good stuff.\nWrapping up 2026\nI'll close out this issue with a wrap up of 2026. There's lots of good to come in 2027, so we'll see you there.\nP.S. this made a lot of people cry this week. Use it as fuel to demand a better internet for everyone!\nSponsor message\n\nIt's been two years since we released Complete CSS and I'm back on the course making saddle. This time, I'm doing a much shorter skills course which will be the first of many in 2027.\nThere's so much good new stuff in CSS and I'm gonna show you how to use it really well, with loads of confidence.\nThe course launches early 2027 so sign up for updates!\nSign up for updates",
+          "link": "https://piccalil.li/the-index/211/?ref=main-rss-feed",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": 697,
+          "title": "The Index: Issue #211",
+          "imageUrl": "https://piccalil.li/images/the-index-og-image.png"
+        },
         {
           "id": "https://piccalil.li/blog/wrapping-up-2026/?ref=main-rss-feed",
           "author": "Andy Bell",

@@ -2,10 +2,106 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T03:30:35.102Z</updated>
+    <updated>2026-12-19T03:25:59.178Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The Important Culture Artifacts of “dissin It” Videos]]></title>
+        <id>https://chriscoyier.net/?p=30098</id>
+        <link href="https://chriscoyier.net/2026/12/18/the-important-culture-artifacts-of-dissin-it-videos/"/>
+        <updated>2026-12-18T15:29:34.000Z</updated>
+        <summary type="html"><![CDATA[Just kidding. They are just so stupid and make me laugh forever. Two others that I need to save for all time.]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Joy of Mending]]></title>
+        <id>https://gomakethings.com/articles/the-joy-of-mending/</id>
+        <link href="https://gomakethings.com/articles/the-joy-of-mending/"/>
+        <updated>2026-12-18T14:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Recently, I’ve become obsessed with visible mending and repair.
+It’s allowed me to extend the life of well-loved (and often irreplaceable) items, saves money, adds artistic whimsy to garments, and breaks the cycle of buy=>trash=>repeat that modern capitalism thrives on.
+What is visible mending? Visible mending is an approach to repairing clothes and other garments where you make the repair stand out instead of trying to hide it.
+It typically involves using vibrant or high-contrast thread, stitching fun patterns, or using unique patches.]]></summary>
+        <author>
+            <name>Go Make Things</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[These are the good ol' days]]></title>
+        <id>https://cassidoo.co/post/good-ol-days/</id>
+        <link href="https://cassidoo.co/post/good-ol-days/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I'm in a fun, exhausting period of my life that I know I'll never have again.]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Contemporary Web Architecture]]></title>
+        <id>https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/</id>
+        <link href="https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Christian Buehner          
+      
+    
+In Part 1 we examined the attitudes, guardrails, and processes that set teams up for success in the late 2020s. But what about existing web apps?
+Contents
+
+Mo Code, Mo Problems
+Notes for Managers
+Metrics As Narratives
+We Don't Have to Live Like This
+
+I won't sugarcoat it: if popular legacy, desktop-centric frameworks like React, Angular, Next, Apollo, or TanStack are in a product, the team is already in The Bad Place. But they're not alone; most of the folks I work with are. And we are often introduced after someone outside the team notices.1
+Fixing systems in this state is hard, but not because of the technologies involved. The primary impediment to progress is frameworkism — a set of mistaken priors as stubborn as they are destructive. Repairing sy…]]></summary>
+        <author>
+            <name>Infrequently Noted</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Monthly]]></title>
+        <id>https://xkcd.com/3339/</id>
+        <link href="https://xkcd.com/3339/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/monthly.png" title="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" alt="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Index: Issue #211]]></title>
+        <id>https://piccalil.li/the-index/211/?ref=main-rss-feed</id>
+        <link href="https://piccalil.li/the-index/211/?ref=main-rss-feed"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Howdy! Before we get into the links, I just wanted to take the opportunity to thank everyone to reading The Index this year. Your support and feedback are really appreciated.
+It's been a really difficult year for a lot of people and it's hard to feel positive as the year closes. The momentum has definitely shifted back in the right direction though and we at Piccalilli certainly feel like better things are coming, along with a lot of change.
+So, rest up, and get ready to make 2027 a much better year. We'll see you again in January. Let's get into the links!
+In 2027, leave futurelessness behind
+Pavel here, giving us all a much needed shot in the arm!
+Remixable scrollytelling with animation timelines
+Art direction is officially back on CSS-Tricks and this is really nicely done.
+A better Bluesky search
+I've been using this recently and it's really good. It feels close to Twitter's advanced search, pre Musk destruction job.
+Notes art
+I've been following this project for years and the best part for me is watching Chris' skills get better and better each time. All of this art is done in Apple Notes too, which makes it even more impressive.
+Refocusing
+A thorough run-through of focus styles by Donnie here. Very good stuff.
+Wrapping up 2026
+I'll close out this issue with a wrap up of 2026. There's lots of good to come in 2027, so we'll see you there.
+P.S. this made a lot of people cry this week. Use it as fuel to demand a better internet for everyone!
+Sponsor message
+
+It's been two years since we released Complete CSS and I'm back on the course making saddle. This time, I'm doing a much shorter skills course which will be the first of many in 2027.
+There's so much good new stuff in CSS and I'm gonna show you how to use it really well, with loads of confidence.
+The course launches early 2027 so sign up for updates!
+Sign up for updates]]></summary>
+        <author>
+            <name>Andy Bell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The future of web performance: 11 questions, and where we actually stand]]></title>
         <id>https://calendar.perfplanet.com/?p=3210</id>
@@ -2155,66 +2251,6 @@ And that's it. Short and sweet. As mentioned above, Robert’s responsible for K
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Where we’re going, we don’t need chatbots]]></title>
-        <id>https://dbushell.com/2026/11/19/we-dont-need-chatbots/</id>
-        <link href="https://dbushell.com/2026/11/19/we-dont-need-chatbots/"/>
-        <updated>2026-11-19T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[“You’ve been working hard, why not take a weekend vacation!” Your chatbot says, after a 72 hour unattended session. It says that New York is nice this time of year. You ask it to book the cheapest flights. Half the airlines respond with a 429 code because your residential IP is part of five botnets. […]]]></summary>
-        <author>
-            <name>dbushell.com (blog)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[scroll-state()]]></title>
-        <id>https://css-tricks.com/?page_id=397984</id>
-        <link href="https://css-tricks.com/almanac/functions/s/scroll-state/"/>
-        <updated>2026-11-19T14:57:54.000Z</updated>
-        <summary type="html"><![CDATA[The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.
-scroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>John Rhea</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Yes, I want to pay for that]]></title>
-        <id>https://gomakethings.com/articles/yes-i-want-to-pay-for-that/</id>
-        <link href="https://gomakethings.com/articles/yes-i-want-to-pay-for-that/"/>
-        <updated>2026-11-19T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[My last psychiatrist was terrible.
-Before every session, you fill out a form talking about how you’re feeling and so on as a way to evaluate whether or not your ADHD meds are working properly. For months, I’d invariably mention something about feeling pretty shitty about the political climate: ICE kidnapping people, trans folks having their very right to exist attacked, and so on.
-In our session, she’d always ask me, without fail:]]></summary>
-        <author>
-            <name>Go Make Things</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HUMAN.md by Briana (Mazzio) May [link]]]></title>
-        <id>2026-11-19-493a0242</id>
-        <link href="https://remysharp.com/links/2026-11-19-493a0242"/>
-        <updated>2026-11-19T13:08:45.000Z</updated>
-        <summary type="html"><![CDATA[This is a really good bit of writing (and reading). I'm not a huge fan of the animations, partly because they are constantly jittery, but also because there was some jankiness when being forced to scroll to the next part - BUT it did slow down how I read it and let me sit with the thoughts longer.
-I particularly liked:
-
-Our job is to know the rule cold, and then break it on purpose, in public, with a reason.
-
-Hard agree on this particular point.
-I also enjoyed how it didn't try to argue for or against AI but to talk think about our (human) role today and acknowledge that this is a working draft that can, should and will change even after 6 months.
-Original link: www.human-md.ai]]></summary>
-        <author>
-            <name>remy sharp's b:log</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why the Government’s flagship rent policy won’t survive contact with AI]]></title>
-        <id>http://loosemore.com/?p=626</id>
-        <link href="https://loosemore.com/2026/11/19/why-the-governments-flagship-rent-policy-wont-survive-contact-with-ai/"/>
-        <updated>2026-11-19T11:31:14.000Z</updated>
-        <summary type="html"><![CDATA[From 1 May 2026* you can appeal if your landlord tries to increase your rent. A tribunal then determines the fair rent. I think the intent behind this policy is pretty admirable. I also think it’s doomed in its current form. AI Agents like Meta’s Muse will make it unsustainable for taxpayers and landlords alike. […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Band-aid accessibility · Eric Eggert]]></title>
         <id>https://ellyloel.com/band-aid-accessibility-eric-eggert/</id>
         <link href="https://ellyloel.com/band-aid-accessibility-eric-eggert/"/>
@@ -2222,62 +2258,6 @@ Original link: www.human-md.ai]]></summary>
         <summary type="html"><![CDATA[View link]]></summary>
         <author>
             <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ground Stoppage: $1,825.15]]></title>
-        <id>https://chriscoyier.net/?p=29948</id>
-        <link href="https://chriscoyier.net/2026/11/18/ground-stoppage-1825-15/"/>
-        <updated>2026-11-19T01:43:04.000Z</updated>
-        <summary type="html"><![CDATA[I’m one of those lucky few that was trying to get on an airplane on Friday evening, November 13th. Just for my own memories and whatnot, I thought I’d write up my journey. I was visiting friends in Wichita, Kansas. My flight back home to the Redmond, Oregon, airport was that Friday at 3:37pm. Naturally, […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nudeps: bundler-like imports, none of the baggage]]></title>
-        <id>https://lea.verou.me/blog/2026/nudeps/</id>
-        <link href="https://lea.verou.me/blog/2026/nudeps/"/>
-        <updated>2026-11-19T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The goal is light-build, not no-build
-You npm install a package (e.g. vue), you write import { createApp } from "vue", and it works — as long as there is a bundler in between.
-Without one, the browser has no idea what "vue" is: it only understands URLs, and node_modules/ was never meant to be deployed.
-So even the simplest project ends up needing a bundler, only so it can use dependencies instead of reinventing the wheel.
-But bundlers add a significant tax. They process every single file, introduce several layers of abstraction between source and deployment, and these abstractions often leak:
-things that work fine in the browser can break in the build.
-Earlier this year, I published Web dependencies are broken: Can we fix them? that discusses this from a platform architecture perspective.
-…]]></summary>
-        <author>
-            <name>Lea Verou’s blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Autumn fields and horses]]></title>
-        <id>https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/</id>
-        <link href="https://www.baldurbjarnason.com/notes/photos/autumn-fields-and-horses-2026/"/>
-        <updated>2026-11-18T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Here are a few late autumn photos that I took about a month ago.]]></summary>
-        <author>
-            <name>Baldur Bjarnason's Notes on the Web</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[‘AI’ might be the end of our careers]]></title>
-        <id>https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/</id>
-        <link href="https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/"/>
-        <updated>2026-11-18T12:38:00.000Z</updated>
-        <summary type="html"><![CDATA[I never planned on becoming a software developer, and these days it feels like my exit from the industry might be similarly unplanned.
-The video version is on YouTube.
-‘AI’ might be the end of our careers
-  
-  Download audio
-
-Shifts in power #
-My education and training is entirely in art, literature, and media. Like many of my generation I got into web development because it was, quite simply, one of the more interesting things happening in the late nineties that a young person could get into without a big investment.
-Web and software development turned out to be a decent job with decent pay. Even with my tendency to work for charities, publishers, and cash-strapped media outfits, dev work has always been a steady gig that paid okay.
-But I’m increasingly concerned that the future might be …]]></summary>
-        <author>
-            <name>Baldur Bjarnason's Notes on the Web</name>
         </author>
     </entry>
     <entry>
