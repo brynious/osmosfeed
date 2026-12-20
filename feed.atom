@@ -2,10 +2,89 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-19T03:25:59.178Z</updated>
+    <updated>2026-12-20T03:05:40.767Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Justin Sun takes his World Liberty fight to state court]]></title>
+        <id>6b26149e9527798c58f66c98</id>
+        <link href="https://www.citationneeded.news/justin-sun-world-liberty-state-court/"/>
+        <updated>2026-12-19T21:39:21.000Z</updated>
+        <summary type="html"><![CDATA[Sun is no longer an “ardent supporter” of Trump, at least in court.]]></summary>
+        <author>
+            <name>Molly White</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Core Web Vitals can teach native apps: Core Mobile Vitals]]></title>
+        <id>https://calendar.perfplanet.com/?p=3213</id>
+        <link href="https://calendar.perfplanet.com/2026/core-mobile-vitals/"/>
+        <updated>2026-12-19T21:34:03.000Z</updated>
+        <summary type="html"><![CDATA[Adapted from my talk “Core Mobile Vitals: Building the missing standard for mobile apps” at performance.now() 2026 in Amsterdam. Slides are here. The web already made this trip If you’ve worked in web performance for any length of time, you remember what we tried before Core Web Vitals. Onload. Time to Interactive. Speed Index. Each […]]]></summary>
+        <author>
+            <name>Cliff Crocker</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Configurable spring animations in pure CSS with CSS Mixins]]></title>
+        <id>https://www.bram.us/?p=37099</id>
+        <link href="https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/"/>
+        <updated>2026-12-19T20:39:29.000Z</updated>
+        <summary type="html"><![CDATA[With the CSS linear() easing function, spring animations have been possible in CSS for quite a while now. With the experimental CSS Custom Functions and Mixins spec, you can move that entire spring solver into CSS itself.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS animation-speed with CSS Typed Arithmetic]]></title>
+        <id>https://www.bram.us/?p=37085</id>
+        <link href="https://www.bram.us/2026/12/19/css-animation-speed-with-css-typed-arithmetic/"/>
+        <updated>2026-12-19T15:48:15.000Z</updated>
+        <summary type="html"><![CDATA[CSS lets you define how long an animation takes (using animation-duration), not how fast it moves. When elements share the same duration but have to travel different distances, the ones covering more ground race ahead while shorter ones crawl.
+
+
+While CSS doesn’t have a native animation-speed property yet, it can be faked: thanks to CSS Typed Arithmetic, you can already derive constant-speed durations in pure CSS by dividing a travel distance by a custom --animation-speed property.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AuDHD Honesty]]></title>
+        <id>https://gomakethings.com/articles/audhd-honesty/</id>
+        <link href="https://gomakethings.com/articles/audhd-honesty/"/>
+        <updated>2026-12-19T14:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Something I’ve noticed a lot over my career: my ADHD/AuDHD tendency to just be honest and say what I mean is a career asset during the hiring phase, and a liability when I point out issues no one wants to actually address.
+As my internet friend Kyle Shevlin pointed out…
+ Everyone loves your candor until it points out something they don’t want others noticing.
+ My friend Eric Bailey also reminded me that this is closely related to neurodivergent pattern matching and the Cassandra Complex.]]></summary>
+        <author>
+            <name>Go Make Things</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Isn’t Web Performance as Successful as SEO? And What Can We Do About It?]]></title>
+        <id>https://calendar.perfplanet.com/?p=3212</id>
+        <link href="https://calendar.perfplanet.com/2026/why-web-performance-not-successful-as-seo-what-do-about-it/"/>
+        <updated>2026-12-19T03:45:44.000Z</updated>
+        <summary type="html"><![CDATA[I’ve never been as worried about my field as I am now, and it’s not just because of AI. I think AI is only accelerating something that has been going on for years. Web performance is a fragile field that doesn’t easily win its place. I’ve been building websites for over a quarter of a […]]]></summary>
+        <author>
+            <name>Martin MichÃ¡lek</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1 year as an engineer in marketing]]></title>
+        <id>https://samwho.dev/1-year-in-marketing/</id>
+        <link href="https://samwho.dev/1-year-in-marketing/"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This post
+  includes custom components
+      that
+      need to be viewed on my website. Sorry, I know it's not ideal.]]></summary>
+        <author>
+            <name>samwho.dev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Important Culture Artifacts of “dissin It” Videos]]></title>
         <id>https://chriscoyier.net/?p=30098</id>
@@ -2127,117 +2206,6 @@ Allo is a new open-source font and I really like the look of it. It's a variable
         <summary type="html"><![CDATA[Chris Enns shared in the ShopTalk Show Discord last month a review video for the YoloCam S7. It hit me at the right time, so I pulled the trigger. Here’s a short background. I was using my Canon 5D Mark IV with a 50mm prime lens. Kind of a lot of firepower for a webcam. […]]]></summary>
         <author>
             <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
-        <id>https://css-tricks.com/?p=397535</id>
-        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
-        <updated>2026-11-20T15:03:47.000Z</updated>
-        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
-The book draws …
-Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gardening updates for November 2026]]></title>
-        <id>https://gomakethings.com/articles/gardening-updates-for-november-2026/</id>
-        <link href="https://gomakethings.com/articles/gardening-updates-for-november-2026/"/>
-        <updated>2026-11-20T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[I’ve been doing a lot of digital gardening this week!
- I added content to the guides on Anarchy and Anti-Work (they had previously been placeholders). I wrote guides on the ResizeObserver and MutationObserver APIs. I made some small updates to the Array Methods guide, and removed the standalone guide on Array.prototype.slice().  Enjoy!]]></summary>
-        <author>
-            <name>Go Make Things</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[On Democracy Club having to block bots]]></title>
-        <id>http://loosemore.com/?p=638</id>
-        <link href="https://loosemore.com/2026/11/20/on-democracy-club-having-to-block-bots/"/>
-        <updated>2026-11-20T11:56:46.000Z</updated>
-        <summary type="html"><![CDATA[I’m sad but not surprised to learn that the wonderful folk at Democracy Club have had to put some constraints on the use of their awesome election data API. This is to stop bulk data scraper bots from overwhelming their whole service. There’s no point publishing open data if shitty bots take down your whole […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[On iPhone, everything is a web app, or is it?]]></title>
-        <id>https://dracos.co.uk/wrote/iphone-everything-is-a-web-app/</id>
-        <link href="https://dracos.co.uk/wrote/iphone-everything-is-a-web-app/"/>
-        <updated>2026-11-20T08:41:00.000Z</updated>
-        <summary type="html"><![CDATA[Can things not just work nicely for a sustained period of time]]></summary>
-        <author>
-            <name>Matthew Somerville</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A new talk in my pocket]]></title>
-        <id>https://ohhelloana.blog/i-spared-no-expense/</id>
-        <link href="https://ohhelloana.blog/i-spared-no-expense/"/>
-        <updated>2026-11-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Earlier this year, Pawel from NN1 Dev Club sent me a message inviting me to do a talk. According to him, the topic was simple: “whatever excites you at the moment”. This invitation came around the time I was having a big girl cry over an article that was going viral, claiming that people like me wouldn’t have a job soon because of AI. I really didn’t want to say no to this opportunity, so I gave myself a mission: build the ideas that had been sitting in my notebooks for years, and do it for no one but me.
-Then I pulled a classic: I submitted a title and description before writing the actual talk. But here we are! I Spared No Expense exists, and it has already made a few appearances: first at NN1 Dev Club, then at the London .NET User Group, and as a five-minute demo at Async in Brighton.
-The talk is about how two very unserious side projects came about. It also follows my ongoing move away from free tech towards European services, which has had an impact on how I build things... and on my bank account.
-I want to tinker with it, add more ideas and keep working on it. I’d also love to take it to more local communities. If you run an event and this sounds like something your community would enjoy, let me know!
-Next up is a lightning talk version at NDC London, followed by dotnetsheff in March, and I’m genuinely excited about both.
-Mandatory selfie with the hands-free microphone that always makes me feel like Britney Spears:]]></summary>
-        <author>
-            <name>Ana Rodrigues</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Web Weekly #202 (#blogPost)]]></title>
-        <id>https://www.stefanjudis.com/blog/web-weekly-202/</id>
-        <link href="https://www.stefanjudis.com/blog/web-weekly-202/"/>
-        <updated>2026-11-19T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Guten Tag! Guten Tag! 👋
-
-Have you heard that ariaNotify is now baseline newly available? And do you wonder if JPEG XL is better than AVIF? And what's your take on Safari's new adaptive dark mode?
-Turn on the Web Weekly tune and find some answers below. Enjoy!
-::: song by="Pablo" title="Modeselektor - Sónar Festival 2026" youtube="tXzWwMk-0Ak"
-I love Modeselektor, an iteration of Apparat as Moderat, and this trippy one long hour concert at Sónar is energizing.
-:::
-Do you want to share your favorite song with the Web Weekly community? Hit reply; there are two more songs left in the queue.
-Deno and Astro joined Cloudflare. Nuxt and Svelte belong to Vercel. Tailwind and Remix joined Shopify. Anthropic acquired Bun, and OpenAI got the people from Pierre Computer Company (I'm just calling them …]]></summary>
-        <author>
-            <name>Stefan Judis Web Development</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Knowember 2026 (#blogPost)]]></title>
-        <id>https://www.stefanjudis.com/blog/knowember-2026/</id>
-        <link href="https://www.stefanjudis.com/blog/knowember-2026/"/>
-        <updated>2026-11-19T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I discovered Robert's knowember page and thing it's a lovely idea. So here we go!
-A photo
-
-This year I discovered a new love for long distance cycling and participated in multiple 200km+ events. The photo was taken on the way to this year's Berlin bike marathon. If you're into video bike content, here's the tour of me and my friends on YouTube.
-Where in the world I blog from
-
-I'm based in Berlin, Germany. I've been living here for almost twenty years and don't see myself living anywhere else.
-What my blog is mostly about
-
-This blog used to be heavily focused on tech and Frontend topics but with the current changes in the industry I might open it up for any topic I feel like writing about.
-And that's it. Short and sweet. As mentioned above, Robert’s responsible for Knowember and you can check more posts on his site.
-
-
-          
-          
-            Reply to Stefan]]></summary>
-        <author>
-            <name>Stefan Judis Web Development</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CodePen Commander — Sync, serve, and build local CodePen 2.0 Pens straight from the CLI]]></title>
-        <id>https://www.bram.us/?p=37027</id>
-        <link href="https://www.bram.us/2026/11/19/codepen-commander-cli-tool-cdpn/"/>
-        <updated>2026-11-19T22:51:03.000Z</updated>
-        <summary type="html"><![CDATA[I scratched my own itch (again 😅) and built CodePen Commander — a CLI cdpn command to sync local folders with CodePen 2.0 Pens, deploy them, and manage privacy rules right from the terminal.]]></summary>
-        <author>
-            <name>Bramus!</name>
         </author>
     </entry>
     <entry>

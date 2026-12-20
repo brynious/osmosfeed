@@ -204,16 +204,6 @@
           "wordCount": 1910,
           "title": "Dev Material Archive",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397535",
-          "author": "Geoff Graham",
-          "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
-          "publishedOn": "2026-11-20T15:03:47.000Z",
-          "wordCount": 2539,
-          "title": "Andy Clarke answers six questions about Standout Designs for the Web",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
         }
       ]
     },
@@ -395,18 +385,7 @@
       "title": "Ana Rodrigues",
       "feedUrl": "https://ohhelloana.blog/feed.xml",
       "siteUrl": "https://ohhelloana.blog/feed.xml",
-      "articles": [
-        {
-          "id": "https://ohhelloana.blog/i-spared-no-expense/",
-          "author": null,
-          "description": "Earlier this year, Pawel from NN1 Dev Club sent me a message inviting me to do a talk. According to him, the topic was simple: “whatever excites you at the moment”. This invitation came around the time I was having a big girl cry over an article that was going viral, claiming that people like me wouldn’t have a job soon because of AI. I really didn’t want to say no to this opportunity, so I gave myself a mission: build the ideas that had been sitting in my notebooks for years, and do it for no one but me.\nThen I pulled a classic: I submitted a title and description before writing the actual talk. But here we are! I Spared No Expense exists, and it has already made a few appearances: first at NN1 Dev Club, then at the London .NET User Group, and as a five-minute demo at Async in Brighton.\nThe talk is about how two very unserious side projects came about. It also follows my ongoing move away from free tech towards European services, which has had an impact on how I build things... and on my bank account.\nI want to tinker with it, add more ideas and keep working on it. I’d also love to take it to more local communities. If you run an event and this sounds like something your community would enjoy, let me know!\nNext up is a lightning talk version at NDC London, followed by dotnetsheff in March, and I’m genuinely excited about both.\nMandatory selfie with the hands-free microphone that always makes me feel like Britney Spears:",
-          "link": "https://ohhelloana.blog/i-spared-no-expense/",
-          "publishedOn": "2026-11-20T00:00:00.000Z",
-          "wordCount": 1338,
-          "title": "A new talk in my pocket",
-          "imageUrl": "https://ohhelloana.blog/assets/icons/og.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Andrew Betts",
@@ -485,14 +464,29 @@
       "siteUrl": "https://www.bram.us",
       "articles": [
         {
-          "id": "https://www.bram.us/?p=37027",
+          "id": "https://www.bram.us/?p=37099",
           "author": "Bramus!",
-          "description": "I scratched my own itch (again 😅) and built CodePen Commander — a CLI cdpn command to sync local folders with CodePen 2.0 Pens, deploy them, and manage privacy rules right from the terminal.",
-          "link": "https://www.bram.us/2026/11/19/codepen-commander-cli-tool-cdpn/",
-          "publishedOn": "2026-11-19T22:51:03.000Z",
-          "wordCount": 3928,
-          "title": "CodePen Commander — Sync, serve, and build local CodePen 2.0 Pens straight from the CLI",
-          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/11/cdpn-cli-hero.png"
+          "description": "With the CSS linear() easing function, spring animations have been possible in CSS for quite a while now. With the experimental CSS Custom Functions and Mixins spec, you can move that entire spring solver into CSS itself.",
+          "link": "https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/",
+          "publishedOn": "2026-12-19T20:39:29.000Z",
+          "wordCount": 1947,
+          "title": "Configurable spring animations in pure CSS with CSS Mixins",
+          "enclosure": {
+            "url": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/recording.mp4",
+            "length": "3308435",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/spring-animations-mixin.jpg"
+        },
+        {
+          "id": "https://www.bram.us/?p=37085",
+          "author": "Bramus!",
+          "description": "CSS lets you define how long an animation takes (using animation-duration), not how fast it moves. When elements share the same duration but have to travel different distances, the ones covering more ground race ahead while shorter ones crawl.\n\r\n\r\nWhile CSS doesn’t have a native animation-speed property yet, it can be faked: thanks to CSS Typed Arithmetic, you can already derive constant-speed durations in pure CSS by dividing a travel distance by a custom --animation-speed property.",
+          "link": "https://www.bram.us/2026/12/19/css-animation-speed-with-css-typed-arithmetic/",
+          "publishedOn": "2026-12-19T15:48:15.000Z",
+          "wordCount": 2184,
+          "title": "CSS animation-speed with CSS Typed Arithmetic",
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/css-animation-speed-scaled.png"
         }
       ]
     },
@@ -886,6 +880,16 @@
       "siteUrl": "https://gomakethings.com/articles",
       "articles": [
         {
+          "id": "https://gomakethings.com/articles/audhd-honesty/",
+          "author": null,
+          "description": "Something I’ve noticed a lot over my career: my ADHD/AuDHD tendency to just be honest and say what I mean is a career asset during the hiring phase, and a liability when I point out issues no one wants to actually address.\nAs my internet friend Kyle Shevlin pointed out…\n Everyone loves your candor until it points out something they don’t want others noticing.\n My friend Eric Bailey also reminded me that this is closely related to neurodivergent pattern matching and the Cassandra Complex.",
+          "link": "https://gomakethings.com/articles/audhd-honesty/",
+          "publishedOn": "2026-12-19T14:30:00.000Z",
+          "wordCount": 6010,
+          "title": "AuDHD Honesty",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
           "id": "https://gomakethings.com/articles/the-joy-of-mending/",
           "author": null,
           "description": "Recently, I’ve become obsessed with visible mending and repair.\nIt’s allowed me to extend the life of well-loved (and often irreplaceable) items, saves money, adds artistic whimsy to garments, and breaks the cycle of buy=>trash=>repeat that modern capitalism thrives on.\nWhat is visible mending? Visible mending is an approach to repairing clothes and other garments where you make the repair stand out instead of trying to hide it.\nIt typically involves using vibrant or high-contrast thread, stitching fun patterns, or using unique patches.",
@@ -913,16 +917,6 @@
           "publishedOn": "2026-11-29T14:30:00.000Z",
           "wordCount": 6591,
           "title": "Show them the lie",
-          "imageUrl": "https://gomakethings.com/img/og.png"
-        },
-        {
-          "id": "https://gomakethings.com/articles/gardening-updates-for-november-2026/",
-          "author": null,
-          "description": "I’ve been doing a lot of digital gardening this week!\n I added content to the guides on Anarchy and Anti-Work (they had previously been placeholders). I wrote guides on the ResizeObserver and MutationObserver APIs. I made some small updates to the Array Methods guide, and removed the standalone guide on Array.prototype.slice().  Enjoy!",
-          "link": "https://gomakethings.com/articles/gardening-updates-for-november-2026/",
-          "publishedOn": "2026-11-20T14:30:00.000Z",
-          "wordCount": 5911,
-          "title": "Gardening updates for November 2026",
           "imageUrl": "https://gomakethings.com/img/og.png"
         }
       ]
@@ -1050,18 +1044,7 @@
       "title": "Matthew Somerville",
       "feedUrl": "https://dracos.co.uk/feed/",
       "siteUrl": "https://dracos.co.uk/",
-      "articles": [
-        {
-          "id": "https://dracos.co.uk/wrote/iphone-everything-is-a-web-app/",
-          "author": null,
-          "description": "Can things not just work nicely for a sustained period of time",
-          "link": "https://dracos.co.uk/wrote/iphone-everything-is-a-web-app/",
-          "publishedOn": "2026-11-20T08:41:00.000Z",
-          "wordCount": 340,
-          "title": "On iPhone, everything is a web app, or is it?",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "firt.dev",
@@ -1242,26 +1225,6 @@
           "wordCount": null,
           "title": "Web Weekly #203 (#blogPost)",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.stefanjudis.com/blog/web-weekly-202/",
-          "author": null,
-          "description": "Guten Tag! Guten Tag! 👋\n\nHave you heard that ariaNotify is now baseline newly available? And do you wonder if JPEG XL is better than AVIF? And what's your take on Safari's new adaptive dark mode?\nTurn on the Web Weekly tune and find some answers below. Enjoy!\n::: song by=\"Pablo\" title=\"Modeselektor - Sónar Festival 2026\" youtube=\"tXzWwMk-0Ak\"\nI love Modeselektor, an iteration of Apparat as Moderat, and this trippy one long hour concert at Sónar is energizing.\n:::\nDo you want to share your favorite song with the Web Weekly community? Hit reply; there are two more songs left in the queue.\nDeno and Astro joined Cloudflare. Nuxt and Svelte belong to Vercel. Tailwind and Remix joined Shopify. Anthropic acquired Bun, and OpenAI got the people from Pierre Computer Company (I'm just calling them …",
-          "link": "https://www.stefanjudis.com/blog/web-weekly-202/",
-          "publishedOn": "2026-11-19T23:00:00.000Z",
-          "wordCount": null,
-          "title": "Web Weekly #202 (#blogPost)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.stefanjudis.com/blog/knowember-2026/",
-          "author": null,
-          "description": "I discovered Robert's knowember page and thing it's a lovely idea. So here we go!\nA photo\n\nThis year I discovered a new love for long distance cycling and participated in multiple 200km+ events. The photo was taken on the way to this year's Berlin bike marathon. If you're into video bike content, here's the tour of me and my friends on YouTube.\nWhere in the world I blog from\n\nI'm based in Berlin, Germany. I've been living here for almost twenty years and don't see myself living anywhere else.\nWhat my blog is mostly about\n\nThis blog used to be heavily focused on tech and Frontend topics but with the current changes in the industry I might open it up for any topic I feel like writing about.\nAnd that's it. Short and sweet. As mentioned above, Robert’s responsible for Knowember and you can check more posts on his site.\n\n\n          \n          \n            Reply to Stefan",
-          "link": "https://www.stefanjudis.com/blog/knowember-2026/",
-          "publishedOn": "2026-11-19T23:00:00.000Z",
-          "wordCount": 1748,
-          "title": "Knowember 2026 (#blogPost)",
-          "imageUrl": "https://res.cloudinary.com/dfcwuxv3l/image/upload/w_1280,h_669,c_fill,q_auto,f_auto/w_900,c_fit,co_rgb:232129,g_south_west,x_70,y_160,l_text:oswald_84_bold_line_spacing_-34:Knowember%202026/w_900,c_fit,co_rgb:232129,g_north_west,x_70,y_540,l_text:ubuntu_38:%40stefanjudis/stefan-judis-website/social-image-with-new-dude"
         }
       ]
     },
@@ -1364,16 +1327,6 @@
           "wordCount": 3206,
           "title": "Agentic flooding will be a policy crisis, not just a capacity crunch.",
           "imageUrl": null
-        },
-        {
-          "id": "http://loosemore.com/?p=638",
-          "author": "Tom Loosemore",
-          "description": "I’m sad but not surprised to learn that the wonderful folk at Democracy Club have had to put some constraints on the use of their awesome election data API. This is to stop bulk data scraper bots from overwhelming their whole service. There’s no point publishing open data if shitty bots take down your whole […]",
-          "link": "https://loosemore.com/2026/11/20/on-democracy-club-having-to-block-bots/",
-          "publishedOn": "2026-11-20T11:56:46.000Z",
-          "wordCount": 3269,
-          "title": "On Democracy Club having to block bots",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/screenshot-2026-11-20-at-11.55.56.png"
         }
       ]
     },
@@ -1599,6 +1552,16 @@
       "siteUrl": "https://www.citationneeded.news/",
       "articles": [
         {
+          "id": "6b26149e9527798c58f66c98",
+          "author": "Molly White",
+          "description": "Sun is no longer an “ardent supporter” of Trump, at least in court.",
+          "link": "https://www.citationneeded.news/justin-sun-world-liberty-state-court/",
+          "publishedOn": "2026-12-19T21:39:21.000Z",
+          "wordCount": 3219,
+          "title": "Justin Sun takes his World Liberty fight to state court",
+          "imageUrl": "https://www.citationneeded.news/content/images/size/w1200/2026/12/491430855_18312119905235302_8838812857565621772_n.jpg"
+        },
+        {
           "id": "6b1473f1bfe0f805d55bca45",
           "author": "Molly White",
           "description": "Coinbase and Blockchain.com have given millions to Trump and benefited from his policies. Now his company owes them $450 million, backed by bitcoin that’s been losing value fast.",
@@ -1722,7 +1685,18 @@
       "title": "samwho.dev",
       "feedUrl": "https://samwho.dev/rss.xml",
       "siteUrl": "https://samwho.dev/rss.xml",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://samwho.dev/1-year-in-marketing/",
+          "author": null,
+          "description": "This post\n  includes custom components\n      that\n      need to be viewed on my website. Sorry, I know it's not ideal.",
+          "link": "https://samwho.dev/1-year-in-marketing/",
+          "publishedOn": "2026-12-19T00:00:00.000Z",
+          "wordCount": 2489,
+          "title": "1 year as an engineer in marketing",
+          "imageUrl": "https://samwho.dev/images/1-year-in-marketing-og.png?h=74580645e0b33d359022ed2718e9098b19dccac8b54c051b46d8eee761d10823"
+        }
+      ]
     },
     {
       "title": "xkcd.com",
@@ -2423,6 +2397,26 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3213",
+          "author": "Cliff Crocker",
+          "description": "Adapted from my talk “Core Mobile Vitals: Building the missing standard for mobile apps” at performance.now() 2026 in Amsterdam. Slides are here. The web already made this trip If you’ve worked in web performance for any length of time, you remember what we tried before Core Web Vitals. Onload. Time to Interactive. Speed Index. Each […]",
+          "link": "https://calendar.perfplanet.com/2026/core-mobile-vitals/",
+          "publishedOn": "2026-12-19T21:34:03.000Z",
+          "wordCount": 4106,
+          "title": "What Core Web Vitals can teach native apps: Core Mobile Vitals",
+          "imageUrl": "https://calendar.perfplanet.com/wp-content/uploads/2026/12/cliff-og.png"
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3212",
+          "author": "Martin MichÃ¡lek",
+          "description": "I’ve never been as worried about my field as I am now, and it’s not just because of AI. I think AI is only accelerating something that has been going on for years. Web performance is a fragile field that doesn’t easily win its place. I’ve been building websites for over a quarter of a […]",
+          "link": "https://calendar.perfplanet.com/2026/why-web-performance-not-successful-as-seo-what-do-about-it/",
+          "publishedOn": "2026-12-19T03:45:44.000Z",
+          "wordCount": 2340,
+          "title": "Why Isn’t Web Performance as Successful as SEO? And What Can We Do About It?",
+          "imageUrl": "https://calendar.perfplanet.com/images/2026/martin/webperf-intersection-nobody-here.png"
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3210",
           "author": "Karlijn LÃ¶wik",
