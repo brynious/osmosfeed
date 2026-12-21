@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T03:05:40.767Z</updated>
+    <updated>2026-12-21T03:28:17.916Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Making View Transitions Interruptible using Relative Additive Animations]]></title>
+        <id>https://www.bram.us/?p=37125</id>
+        <link href="https://www.bram.us/2026/12/20/retargetable-view-transitions/"/>
+        <updated>2026-12-20T22:29:10.000Z</updated>
+        <summary type="html"><![CDATA[By default, View Transitions are not interruptible: when you call document.startViewTransition() while another transition is still running, the browser immediately skips the active transition to its final state before capturing the next snapshot. Making View Transitions interruptible (or better said: retargetable) has been one of the top developer requests since day one. While we wait for a native implementation, there is a workaround you can use today, now packaged up in view-transitions-toolkit.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[InteractionContentfulPaint – the powerful new performance API that may have escaped your notice this year]]></title>
+        <id>https://calendar.perfplanet.com/?p=3217</id>
+        <link href="https://calendar.perfplanet.com/2026/interaction-contentful-paint/"/>
+        <updated>2026-12-20T20:51:33.000Z</updated>
+        <summary type="html"><![CDATA[One under-appreciated part of the Soft navigations work that Chrome released is the Interaction Contentful Paint API, which is used to measure soft LCP. While initially created for that, its scope can go well beyond using it for soft navigations. In fact in many ways it can be viewed as more of an extension to […]]]></summary>
+        <author>
+            <name>Barry Pollard</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Replacing IDREFs with CSS Selectors in HTML using selectorrefs]]></title>
+        <id>https://www.bram.us/?p=37111</id>
+        <link href="https://www.bram.us/2026/12/20/replacing-idrefs-with-css-selectors-in-html-using-selectorrefs/"/>
+        <updated>2026-12-20T13:58:47.000Z</updated>
+        <summary type="html"><![CDATA[Linking HTML elements with for, popovertarget, commandfor, or aria-* forces you to invent global ids. It works, but it doesn’t exactly scale. What if you could use CSS selectors and jQuery-like helpers such as $(+ input) or $.find() right inside those attributes instead?
+
+
+  
+Meet selectorrefs — a tiny prolyfill I built to test that idea.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Justin Sun takes his World Liberty fight to state court]]></title>
         <id>6b26149e9527798c58f66c98</id>
@@ -70,6 +104,16 @@ As my internet friend Kyle Shevlin pointed out…
         <summary type="html"><![CDATA[I’ve never been as worried about my field as I am now, and it’s not just because of AI. I think AI is only accelerating something that has been going on for years. Web performance is a fragile field that doesn’t easily win its place. I’ve been building websites for over a quarter of a […]]]></summary>
         <author>
             <name>Martin MichÃ¡lek</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sleep is forever magical]]></title>
+        <id>https://cassidoo.co/post/i-love-sleep/</id>
+        <link href="https://cassidoo.co/post/i-love-sleep/"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I never realized how much I love sleep until it went away.]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -332,6 +376,16 @@ JS gl…]]></summary>
         <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/internet_friends.png" title="Hello, internet friends." alt="Hello, internet friends." />]]></summary>
         <author>
             <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SVG IS AWESOME]]></title>
+        <id>https://patrickbrosset.com/lab/svg-is-awesome/</id>
+        <link href="https://patrickbrosset.com/lab/svg-is-awesome/"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[SVG is supposed to support text wrapping using the inline-size property on <text> elements. However, browsers don't implement this yet. Here is a little test case for it. Open the same image in a software like Inkscape to see the text wrap correctly.]]></summary>
+        <author>
+            <name>Patrick Brosset</name>
         </author>
     </entry>
     <entry>
@@ -604,6 +658,20 @@ A website can't trigger installation…]]></summary>
         <summary type="html"><![CDATA[Five years later In 2021, I wrote about web performance, Core Web Vitals and vanity metrics. One of the things I found while looking at the most popular websites in Nigeria was that 33% had a Largest Contentful Paint (LCP) of over five seconds for their origins. I also mentioned a rendering test I did […]]]></summary>
         <author>
             <name>Kanmi á»basa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Small Things Like These [book]]]></title>
+        <id>small-things-like-these</id>
+        <link href="https://remysharp.com/books/2026/small-things-like-these"/>
+        <updated>2026-12-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Gentle and quiet short story.
+I didn’t quite expect the story to be so short, but it was understated and a little sad (from the main character’s perspective).
+I want to write more about the story, but it such a short book (116 pages) and really, besides the
+"complicit silences of a people controlled by the Church" it's very subtle and softly trodden.
+There's been a movie made of the book and though I haven't seen it (yet), it stars Cillian Murphy who I can absolutely imagine in this role.]]></summary>
+        <author>
+            <name>remy sharp's b:log</name>
         </author>
     </entry>
     <entry>

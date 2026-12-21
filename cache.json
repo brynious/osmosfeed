@@ -464,6 +464,31 @@
       "siteUrl": "https://www.bram.us",
       "articles": [
         {
+          "id": "https://www.bram.us/?p=37125",
+          "author": "Bramus!",
+          "description": "By default, View Transitions are not interruptible: when you call document.startViewTransition() while another transition is still running, the browser immediately skips the active transition to its final state before capturing the next snapshot. Making View Transitions interruptible (or better said: retargetable) has been one of the top developer requests since day one. While we wait for a native implementation, there is a workaround you can use today, now packaged up in view-transitions-toolkit.",
+          "link": "https://www.bram.us/2026/12/20/retargetable-view-transitions/",
+          "publishedOn": "2026-12-20T22:29:10.000Z",
+          "wordCount": 2157,
+          "title": "Making View Transitions Interruptible using Relative Additive Animations",
+          "enclosure": {
+            "url": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/recording-1.mp4",
+            "length": "1733815",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/retargetable-view-transitions.jpg"
+        },
+        {
+          "id": "https://www.bram.us/?p=37111",
+          "author": "Bramus!",
+          "description": "Linking HTML elements with for, popovertarget, commandfor, or aria-* forces you to invent global ids. It works, but it doesn’t exactly scale. What if you could use CSS selectors and jQuery-like helpers such as $(+ input) or $.find() right inside those attributes instead?\n\r\n\r\n  \nMeet selectorrefs — a tiny prolyfill I built to test that idea.",
+          "link": "https://www.bram.us/2026/12/20/replacing-idrefs-with-css-selectors-in-html-using-selectorrefs/",
+          "publishedOn": "2026-12-20T13:58:47.000Z",
+          "wordCount": 2583,
+          "title": "Replacing IDREFs with CSS Selectors in HTML using selectorrefs",
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/selectorrefs.jpg"
+        },
+        {
           "id": "https://www.bram.us/?p=37099",
           "author": "Bramus!",
           "description": "With the CSS linear() easing function, spring animations have been possible in CSS for quite a while now. With the experimental CSS Custom Functions and Mixins spec, you can move that entire spring solver into CSS itself.",
@@ -1094,6 +1119,16 @@
       "siteUrl": "https://remysharp.com",
       "articles": [
         {
+          "id": "small-things-like-these",
+          "author": null,
+          "description": "Gentle and quiet short story.\nI didn’t quite expect the story to be so short, but it was understated and a little sad (from the main character’s perspective).\nI want to write more about the story, but it such a short book (116 pages) and really, besides the\n\"complicit silences of a people controlled by the Church\" it's very subtle and softly trodden.\nThere's been a movie made of the book and though I haven't seen it (yet), it stars Cillian Murphy who I can absolutely imagine in this role.",
+          "link": "https://remysharp.com/books/2026/small-things-like-these",
+          "publishedOn": "2026-12-12T00:00:00.000Z",
+          "wordCount": 637,
+          "title": "Small Things Like These [book]",
+          "imageUrl": null
+        },
+        {
           "id": "death-of-the-author",
           "author": null,
           "description": "Complex characters and surprisingly good book within a book.\nI've always enjoyed Okorafor's books and so when this came out in 2025, the title intrigued me and I immediately bought it. Weirdly this book took me a long time (competitively) to read, but it didn't feel like a slog.\nZelu is a fascinating character, and deeply layered. For a large part of the book I really felt for her and her struggles when her family wouldn't listen or support her. I would find myself getting quite upset, frustrated and annoyed with the family characters for the way they would behave towards Zelu - like Zelu had this constant uphill battle just to exist.\nI don't think it's a spoiler to say, Zelu writes a book, and within Death of the Author, that book's chapters are included. At first I didn't quite know why, but somehow I found myself very much engaged with these extra characters and impressively Okorafor gives us two stories that on the surface are two independent stories, whilst they're very much connected.\nI doubt it, but there's also a potential question as to what I had even read - which is the \"real\" story and which is the story within a story.\nA superb book, with superb characters. I've also never read a book where the protagonist is disabled and it's left me wondering why or even how.",
@@ -1364,6 +1399,16 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/i-love-sleep/",
+          "author": null,
+          "description": "I never realized how much I love sleep until it went away.",
+          "link": "https://cassidoo.co/post/i-love-sleep/",
+          "publishedOn": "2026-12-19T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Sleep is forever magical",
+          "imageUrl": null
+        },
         {
           "id": "https://cassidoo.co/post/good-ol-days/",
           "author": null,
@@ -2021,6 +2066,16 @@
       "siteUrl": "https://patrickbrosset.com/feed.xml",
       "articles": [
         {
+          "id": "https://patrickbrosset.com/lab/svg-is-awesome/",
+          "author": null,
+          "description": "SVG is supposed to support text wrapping using the inline-size property on <text> elements. However, browsers don't implement this yet. Here is a little test case for it. Open the same image in a software like Inkscape to see the text wrap correctly.",
+          "link": "https://patrickbrosset.com/lab/svg-is-awesome/",
+          "publishedOn": "2026-12-16T00:00:00.000Z",
+          "wordCount": 45,
+          "title": "SVG IS AWESOME",
+          "imageUrl": null
+        },
+        {
           "id": "https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/",
           "author": null,
           "description": "We just shipped the Web Install API (the <install> HTML element and the navigator.install() method) in Chromium, and our blog post received a lot of attention.\nPart of the discussion happened in a long thread on Hacker News and, in that thread, I noticed a few points from people who were concerned or confused about the announcement, and I thought it would be useful to address them.\n1. Fear of annoying install prompts\nOn the thread, several people worried that websites will start abusing installation prompts the same way that they've been abusing other types of notifications and permission requests.\nInstalling an app is always a user-initiated interaction, not an automatic prompt and the Web Install API includes safeguards against unwanted installations:\nA website can't trigger installation…",
@@ -2397,6 +2452,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3217",
+          "author": "Barry Pollard",
+          "description": "One under-appreciated part of the Soft navigations work that Chrome released is the Interaction Contentful Paint API, which is used to measure soft LCP. While initially created for that, its scope can go well beyond using it for soft navigations. In fact in many ways it can be viewed as more of an extension to […]",
+          "link": "https://calendar.perfplanet.com/2026/interaction-contentful-paint/",
+          "publishedOn": "2026-12-20T20:51:33.000Z",
+          "wordCount": 2991,
+          "title": "InteractionContentfulPaint – the powerful new performance API that may have escaped your notice this year",
+          "imageUrl": "https://calendar.perfplanet.com/wp-content/uploads/2026/12/barryog.png"
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3213",
           "author": "Cliff Crocker",
