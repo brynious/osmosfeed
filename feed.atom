@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T03:28:17.916Z</updated>
+    <updated>2026-12-21T10:58:26.855Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The unreasonable usefulness of document.currentScript]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/21/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/21/"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Peter Kröner
+Web developers like to attack every problem with only the most powerful tool available. Left to their own devices, they'll sail to the grocery store in Ford-class aircraft carriers, and they would consider commuting to work in Saturn V moon rockets, if only hydrazine prices came down a little. But as reasonable professionals, they of course mitigate the impacts of their choices! Acknowledging that big tools are bigly complicated, today's developers offload the ever-more disorienting task of actually building the usual amalgamations of React and TailwindCSS onto their AI boyfriends. This is, we are told, the way of the future.
+But there does exist another way: a way to build dazzling hypertext experiences while not only leaving the oceans unboiled but also circumventing all …]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Making View Transitions Interruptible using Relative Additive Animations]]></title>
         <id>https://www.bram.us/?p=37125</id>
@@ -38,6 +50,41 @@
 Meet selectorrefs — a tiny prolyfill I built to test that idea.]]></summary>
         <author>
             <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adobe Must Die.]]></title>
+        <id>https://ellyloel.com/adobe-must-die/</id>
+        <link href="https://ellyloel.com/adobe-must-die/"/>
+        <updated>2026-12-20T10:14:48.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HTML I refuse to use]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/20/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/20/"/>
+        <updated>2026-12-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Ida Franceen
+Have you heard that HTML is accessible by default? I used to believe that when I was younger. Surely the smart people writing specifications, deciding what elements should exist and implementing them in the browser made sure that it works for everyone. Guess what?
+There are gaps in the specification.
+Implementations in browsers are sometimes not good enough.
+Even if both the specification and the implementation are solid, HTML can still be misused.
+Right, so is this about old obscure elements and attributes that are rarely used? Well, there are a couple that I don't think I have used in a long time or even ever. Elements like <samp> and <rp> or the "ismap" attribute on an image. This is not about those. I like to dig into HTML that is quite commonly used but that maybe it w…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[People should be allowed to surf]]></title>
+        <id>https://cassidoo.co/post/surf-anonymously/</id>
+        <link href="https://cassidoo.co/post/surf-anonymously/"/>
+        <updated>2026-12-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Human access to information on the internet matters, and shouldn't be restricted.]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -107,6 +154,61 @@ As my internet friend Kyle Shevlin pointed out…
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Contemporary Web Architecture - Infrequently Noted]]></title>
+        <id>https://ellyloel.com/contemporary-web-architecture-infrequently-noted/</id>
+        <link href="https://ellyloel.com/contemporary-web-architecture-infrequently-noted/"/>
+        <updated>2026-12-19T01:25:11.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The dd element]]></title>
+        <id>https://ellyloel.com/the-dd-element/</id>
+        <link href="https://ellyloel.com/the-dd-element/"/>
+        <updated>2026-12-19T01:13:15.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Internet Friends]]></title>
+        <id>https://ellyloel.com/internet-friends/</id>
+        <link href="https://ellyloel.com/internet-friends/"/>
+        <updated>2026-12-19T01:09:51.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Betting on the humans | Rachel Andrew]]></title>
+        <id>https://ellyloel.com/betting-on-the-humans-rachel-andrew/</id>
+        <link href="https://ellyloel.com/betting-on-the-humans-rachel-andrew/"/>
+        <updated>2026-12-19T00:56:07.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[text-scale and what it solves]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/19/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/19/"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Kilian Valkhof
+If you're reading this post, you are probably using rems or ems to size your fonts. You do this because, when a user resizes their default font, your text will automatically scale to accommodate that. But what if I told you that's not exactly how it works? Read on to learn why and how to opt into text-scaling properly.
+Using rems
+Just a quick refresher: your browser has a default stylesheet for pages, and the default root font size is set to 100% (or, more specifically, the keyword medium). 1rem is the same as that 100%. 1.5rem is equivalent to 150%, and so on.
+The idea with using rems is that it doesn't really matter what that 100% is in "actual" pixels. You're designing with a relative scale that will adjust to whatever that 100% ends up being.
+When you look into this, …]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Sleep is forever magical]]></title>
         <id>https://cassidoo.co/post/i-love-sleep/</id>
         <link href="https://cassidoo.co/post/i-love-sleep/"/>
@@ -153,6 +255,34 @@ It typically involves using vibrant or high-contrast thread, stitching fun patte
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Conditionally loading images]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/18/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/18/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Sid Vishnoi
+In a design I worked on, the hero section featured two images arranged in an asymmetric grid (preview). On mobile, stacking both images pushed the actual content too far down, so we showed only one. The second image wasn't purely decorative, but it wasn't worth downloading on a phone either.
+We may be tempted to do something like this:
+<img
+  src="image.png"
+  class="desktop-only"
+  alt="description of image"
+  width="600"
+  height="400"
+/>
+
+<style>
+  @media (max-width: 480px) {
+    img.desktop-only {
+      display: none;
+    }
+  }
+</style>
+However, if we check the Network Panel in DevTools, we'll see that the image did load but was only hidden with CSS (demo). So, how can we prevent an image from loading altogether under particular conditions? The condition can be any media…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[These are the good ol' days]]></title>
         <id>https://cassidoo.co/post/good-ol-days/</id>
         <link href="https://cassidoo.co/post/good-ol-days/"/>
@@ -182,16 +312,6 @@ I won't sugarcoat it: if popular legacy, desktop-centric frameworks like React, 
 Fixing systems in this state is hard, but not because of the technologies involved. The primary impediment to progress is frameworkism — a set of mistaken priors as stubborn as they are destructive. Repairing sy…]]></summary>
         <author>
             <name>Infrequently Noted</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Monthly]]></title>
-        <id>https://xkcd.com/3339/</id>
-        <link href="https://xkcd.com/3339/"/>
-        <updated>2026-12-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/monthly.png" title="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" alt="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" />]]></summary>
-        <author>
-            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -226,6 +346,16 @@ Sign up for updates]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Monthly]]></title>
+        <id>https://xkcd.com/3339/</id>
+        <link href="https://xkcd.com/3339/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/monthly.png" title="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" alt="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The future of web performance: 11 questions, and where we actually stand]]></title>
         <id>https://calendar.perfplanet.com/?p=3210</id>
         <link href="https://calendar.perfplanet.com/2026/future-web-performance-11-questions-where-we-stand/"/>
@@ -247,6 +377,16 @@ Publishers like ours have been hammered by Google's "AI summaries" too this year
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Polyfill view transitions with view-transitions-mock]]></title>
+        <id>https://developer.chrome.com/blog/view-transitions-mock?hl=en</id>
+        <link href="https://developer.chrome.com/blog/view-transitions-mock?hl=en"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Scoped View Transitions]]></summary>
+        <author>
+            <name>developer.chrome.com: Blog</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
         <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
         <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
@@ -254,6 +394,28 @@ Publishers like ours have been hammered by Google's "AI summaries" too this year
         <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Tap tap] Uhm... is this thing on?]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/17/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/17/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Nadja Zollo
+In web development, as in most of life, there's rarely just one way to get the result you want. Sometimes that's overwhelming. How do you know which path to pick? The upside of having options is that you can try different approaches and see what sticks. The best part is discovering an option you didn't even know existed.
+This happened to me earlier this year when I was working on an AI-assisted tutoring web application. For the conversation with the AI assistant, the web app provides a chat component which, in addition to text input, also supports voice input. We use the Web Speech API and the SpeechRecognition interface to transcribe speech-to-text and send the user's message to the backend. The backend uses Server-Sent Events (SSE) to stream the AI response to the frontend…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mashups and nostalgia]]></title>
+        <id>https://cassidoo.co/post/mashups/</id>
+        <link href="https://cassidoo.co/post/mashups/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Listening to musical mashups takes me back to some good ol' times on the internet!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -265,16 +427,6 @@ Publishers like ours have been hammered by Google's "AI summaries" too this year
 xkcd - Internet Friends]]></summary>
         <author>
             <name>localghost</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mashups and nostalgia]]></title>
-        <id>https://cassidoo.co/post/mashups/</id>
-        <link href="https://cassidoo.co/post/mashups/"/>
-        <updated>2026-12-17T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Listening to musical mashups takes me back to some good ol' times on the internet!]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -359,6 +511,31 @@ JS gl…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[IMG sizes=auto end of lies]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/16/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/16/"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Michal Matuška
+For years, we lied to browsers. We told them how large images on the page would be, even though we often didn't know ourselves. Browsers believed us and downloaded data based on our estimates. With the sizes="auto" attribute, however, we are finally offloading this calculation directly to the browser.
+Combining srcset and sizes === HTMHell
+Responsive images are nothing new. The combination of the srcset and sizes attributes has allowed us for years to offer the browser multiple image sizes and let it pick the most suitable one.
+Let's remind ourselves how it works in code:
+<img
+  src="image-800.webp"
+  srcset="
+    image-400.webp   400w,
+    image-800.webp   800w,
+    image-1200.webp 1200w,
+    image-1600.webp 1600w
+  "
+  sizes="
+    (max-width: 600px) 100vw,
+    (max-widt…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Internet friends in an internet place]]></title>
         <id>https://cassidoo.co/post/internet-friends/</id>
         <link href="https://cassidoo.co/post/internet-friends/"/>
@@ -369,16 +546,6 @@ JS gl…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Internet Friends]]></title>
-        <id>https://xkcd.com/3338/</id>
-        <link href="https://xkcd.com/3338/"/>
-        <updated>2026-12-16T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/internet_friends.png" title="Hello, internet friends." alt="Hello, internet friends." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[SVG IS AWESOME]]></title>
         <id>https://patrickbrosset.com/lab/svg-is-awesome/</id>
         <link href="https://patrickbrosset.com/lab/svg-is-awesome/"/>
@@ -386,6 +553,16 @@ JS gl…]]></summary>
         <summary type="html"><![CDATA[SVG is supposed to support text wrapping using the inline-size property on <text> elements. However, browsers don't implement this yet. Here is a little test case for it. Open the same image in a software like Inkscape to see the text wrap correctly.]]></summary>
         <author>
             <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Internet Friends]]></title>
+        <id>https://xkcd.com/3338/</id>
+        <link href="https://xkcd.com/3338/"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/internet_friends.png" title="Hello, internet friends." alt="Hello, internet friends." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -454,6 +631,16 @@ I can certainly keep that promise because Pragmatic Modern CSS Volume #1 is not 
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[How I think about providing advice and guidance as an accessibility designer]]></title>
+        <id>https://ellyloel.com/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/</id>
+        <link href="https://ellyloel.com/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/"/>
+        <updated>2026-12-15T04:40:55.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[P75 is for Google, P90 is for the product]]></title>
         <id>https://calendar.perfplanet.com/?p=3205</id>
         <link href="https://calendar.perfplanet.com/2026/p75-is-for-google-p90-is-for-the-product/"/>
@@ -461,6 +648,34 @@ I can certainly keep that promise because Pragmatic Modern CSS Volume #1 is not 
         <summary type="html"><![CDATA[In an audit for a digital publisher that lives on advertising revenue, the monthly report the tech team reviews said the same thing every month: Core Web Vitals green at P75. Meanwhile, for eight days, a pop-up from a third-party tool pushed the page content down when it appeared, a CLS problem, in one out […]]]></summary>
         <author>
             <name>Joan Leon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Making complex numerical tables accessible in HTML]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/15/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/15/"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Renato Mancuso
+Is it feasible to write complex numerical tables in HTML that are compatible with screen readers while preserving their distinctive visual presentation?
+The majority of complex numerical tables can be made accessible through the integration of semantic HTML with server-side and client-side processing via JavaScript.
+What are numerical tables?
+A numerical table is a table used for displaying quantitative data (aka numbers).
+Numerical tables are common in accounting, finance, official government reports, and academic papers.
+They display complex visual layouts, and because these are hard to accommodate within responsive pages they rarely appear in HTML.
+They are also known for being hard, if not impossible, to code for accessibility.
+This is unfortunate because in many inst…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[50 things you should do on your website]]></title>
+        <id>https://cassidoo.co/post/things-to-do-on-your-website/</id>
+        <link href="https://cassidoo.co/post/things-to-do-on-your-website/"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[If you have a website and you're not sure what to do with it... you've come to the right place!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -479,13 +694,13 @@ I like to think of there being three main ways I evaluate and provide feedback a
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[50 things you should do on your website]]></title>
-        <id>https://cassidoo.co/post/things-to-do-on-your-website/</id>
-        <link href="https://cassidoo.co/post/things-to-do-on-your-website/"/>
+        <title type="html"><![CDATA[The little detail that makes your website feel like an app]]></title>
+        <id>https://marinaaisa.com/blog/view-transitions/</id>
+        <link href="https://marinaaisa.com/blog/view-transitions/"/>
         <updated>2026-12-15T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[If you have a website and you're not sure what to do with it... you've come to the right place!]]></summary>
+        <summary type="html"><![CDATA[Websites don’t have to feel static. I’ll show you how easy it is to add transitions between pages.]]></summary>
         <author>
-            <name>Cassidy Williams</name>
+            <name>Marina Aísa blog</name>
         </author>
     </entry>
     <entry>
@@ -566,6 +781,28 @@ following HTML snippet with two <script> tags:
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[I added the `crossoriginstorage` attribute to my `script` tags, and you won't believe what happened next]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/14/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/14/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Thomas Steiner
+Remember the "good old days" when we were all told to use a CDN and to agree on the same CDN URLs for maximum performance due to HTTP cache hits?
+The "good old days"
+Let's teleport us all back to the times when saying "HTML5" was considered cutting-edge. HTML5 Rocks. HTML5 Doctor. HTML5 Boilerplate. Rings a bell? Alright, let's dive in then! Up until h5bp/html5-boilerplate#2225, the, at the time, highly popular HTML5 Boilerplate template included the following HTML snippet with two <script> tags:
+<script
+    src="https://code.jquery.com/jquery-3.5.0.min.js"
+    integrity="sha256-xNzN2a4ltkB44Mc/Jz3pT4iU1cmeR0FkXs4pru/JxaQ="
+    crossorigin="anonymous"
+></script>
+<script>
+  window.jQuery || document.write('<script src="js/vendor/jquery-3.5.0.min.js"><\/script>')
+</script>
+…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Comparing analytics services: Fathom vs. NeatStats]]></title>
         <id>https://cassidoo.co/post/fathom-vs-neatstats/</id>
         <link href="https://cassidoo.co/post/fathom-vs-neatstats/"/>
@@ -586,16 +823,6 @@ following HTML snippet with two <script> tags:
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Helicopter Tree Trimming]]></title>
-        <id>https://xkcd.com/3337/</id>
-        <link href="https://xkcd.com/3337/"/>
-        <updated>2026-12-14T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/helicopter_tree_trimming.png" title="While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that." alt="While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Clearing up confusion about the Web Install API]]></title>
         <id>https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/</id>
         <link href="https://patrickbrosset.com/articles/2026-12-14-clearing-up-confusion-about-the-web-install-api/"/>
@@ -611,6 +838,16 @@ A website can't trigger installation…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Helicopter Tree Trimming]]></title>
+        <id>https://xkcd.com/3337/</id>
+        <link href="https://xkcd.com/3337/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/helicopter_tree_trimming.png" title="While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that." alt="While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Why is mobile LCP so hard to measure? And what can you do about it?]]></title>
         <id>https://calendar.perfplanet.com/?p=3203</id>
         <link href="https://calendar.perfplanet.com/2026/why-is-mobile-lcp-so-hard-to-measure/"/>
@@ -618,6 +855,32 @@ A website can't trigger installation…]]></summary>
         <summary type="html"><![CDATA[I’ve been thinking a lot about mobile performance these days. Roughly two-thirds of retail web traffic happens on mobile devices, yet our ability to monitor the mobile user experience has some major barriers… not least of which is the fact that our metrics may be telling us an inaccurate story. I was recently looking at […]]]></summary>
         <author>
             <name>Tammy Everts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Accessible interactive SVG maps]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/13/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/13/"/>
+        <updated>2026-12-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Pascal Cauhepe
+On many sites, maps are added without any thought for accessibility: countries you can click but cannot reach with the keyboard, links without a name, colour as the only way to tell one area from another.
+Let's explore.
+Part 1: a map of links
+I made an SVG map that links to the articles published in this calendar over the past few days.
+ ul > li { display: grid; grid-template-columns: 2em 1fr; gap: .5em; margin-block: .5em; }
+    advent-map .tm-swatch { width: 2em; height: 1em; margin-top: .25em; }
+    advent-map .tm-swatch rect { stroke: #333333; stroke-width: .3; }
+    advent-map .tm-advent {
+      --tm-context: #cccccc;
+      --tm-featured: #d72b2b;
+      --tm-active: #4f0d0d;
+      --tm-accent: #000000;
+      display: block;
+      width: 100%;
+      height: auto;
+    …]]></summary>
+        <author>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -661,6 +924,30 @@ A website can't trigger installation…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Displaying structured data: HTML table vs. CSS grid]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/12/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/12/"/>
+        <updated>2026-12-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Krisztina Závecz
+Let’s travel back in time!
+At first, we had <table>. In the early days of web development, it was very common to define the page layout as a <table> element, basically abusing an HTML tag for something it was probably never intended to do. Web designers and webmasters did it, for lack of better tools, to allow a full-width header span over two or three columns of content, then close them down again with a full-width footer (aka different versions of “The Holy Grail Layout”).
+Ready for a time-travel? You can check my example of one such old-school table-based layout here (you’ve been warned! 🤪)
+Then, if you really needed to add a genuine table, you added a nested <table> (see my example here). You did the same if you had a specific part with a more unique layout. That w…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My Obsidian theme Cardstock]]></title>
+        <id>https://cassidoo.co/post/obsidian-cardstock/</id>
+        <link href="https://cassidoo.co/post/obsidian-cardstock/"/>
+        <updated>2026-12-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[My journaling-friendly Obsidian theme Cardstock is 5 years old!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Small Things Like These [book]]]></title>
         <id>small-things-like-these</id>
         <link href="https://remysharp.com/books/2026/small-things-like-these"/>
@@ -672,16 +959,6 @@ I want to write more about the story, but it such a short book (116 pages) and r
 There's been a movie made of the book and though I haven't seen it (yet), it stars Cillian Murphy who I can absolutely imagine in this role.]]></summary>
         <author>
             <name>remy sharp's b:log</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Obsidian theme Cardstock]]></title>
-        <id>https://cassidoo.co/post/obsidian-cardstock/</id>
-        <link href="https://cassidoo.co/post/obsidian-cardstock/"/>
-        <updated>2026-12-12T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[My journaling-friendly Obsidian theme Cardstock is 5 years old!]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -706,16 +983,6 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences]]></title>
-        <id>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</id>
-        <link href="https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"/>
-        <updated>2026-12-11T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Soumyo Chaki)</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Direct3D 12 video encoding ships in Chrome on Windows]]></title>
         <id>https://developer.chrome.com/blog/d3d12-video-encoding?hl=en</id>
         <link href="https://developer.chrome.com/blog/d3d12-video-encoding?hl=en"/>
@@ -736,6 +1003,16 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences]]></title>
+        <id>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</id>
+        <link href="https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Soumyo Chaki)</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Is Google Tag Manager slowing down your website?]]></title>
         <id>https://calendar.perfplanet.com/?p=3197</id>
         <link href="https://calendar.perfplanet.com/2026/is-google-tag-manager-slowing-down-your-website/"/>
@@ -743,6 +1020,23 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         <summary type="html"><![CDATA[Developers argue:“GTM is to blame for everything. If we turn it off, we’ll have a score of 95 in Lighthouse.” Analysts object:“Don’t exaggerate. GTM is asynchronous and doesn’t block the user in any way.” You hear this passionate exchange over and over again in teams and agencies. Developers blame the slow website on analysts, analysts […]]]></summary>
         <author>
             <name>Michal MatuÅ¡ka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Let's Code Like It's 1995]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/11/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/11/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Kate Bolin
+Let's go back in time.
+It's Friday, November 24th, 1995. You're 18, you're at college, you're looking forward to tonight's The X-Files and you've given up trying to talk most of your new college friends into watching Babylon 5, but that's fine, alt.tv.babylon-5 is there for you.
+You're sitting in your friend's dorm room, probably listening to They Might Be Giants or something similar, and she points to the computer.
+"You want to learn how to make a website?"
+Hell YEAH you want to learn how to make a website.
+She sits you down, you sign up for a whole whopping 5MB of space on your college's studentweb server, she opens HotDog, and before you know it, you've built your first website.
+It's not much, just a bunch of links to all the things you like, Oingo Boingo and the Morbid Fa…]]></summary>
+        <author>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -763,16 +1057,6 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         <summary type="html"><![CDATA[Reflections on the book that convinced me to stop using my smartphone.]]></summary>
         <author>
             <name>Joel Hawksley</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bank Exchange]]></title>
-        <id>https://xkcd.com/3336/</id>
-        <link href="https://xkcd.com/3336/"/>
-        <updated>2026-12-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/bank_exchange.png" title="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." alt="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -822,6 +1106,26 @@ Help your users edit profile pictures, upload photos for print, personalise a ca
 Try the live demo]]></summary>
         <author>
             <name>Andy Bell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank Exchange]]></title>
+        <id>https://xkcd.com/3336/</id>
+        <link href="https://xkcd.com/3336/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/bank_exchange.png" title="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." alt="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Contemporary Web Architecture Guidance - Infrequently Noted]]></title>
+        <id>https://ellyloel.com/contemporary-web-architecture-guidance-infrequently-noted/</id>
+        <link href="https://ellyloel.com/contemporary-web-architecture-guidance-infrequently-noted/"/>
+        <updated>2026-12-10T21:46:22.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
         </author>
     </entry>
     <entry>
@@ -875,6 +1179,19 @@ This is possible by defining the styles in a @starting-style block, from…]]></
         <summary type="html"><![CDATA[A Fast Page Is Not the Whole Experience A product page appears quickly, its layout stays stable, and the buttons respond without delay. From a technical performance perspective, everything looks good. Yet a shopper navigating with a keyboard cannot complete the checkout, while another visitor struggles to find the information they need. The page may […]]]></summary>
         <author>
             <name>Edwin Molina HernÃ¡ndez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mind the gap – how a div can make or break a layout]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/10/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/10/"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Lara Aigmüller
+Working on different web projects with other developers from various backgrounds left me with the impression that it’s not always obvious to everyone how to structure HTML code in a way that lets CSS layouts work their magic. In a previous HTML advent calendar article I wrote about how to get started with a web page’s HTML code based on a given wireframe. This time, I’d like to go a bit further and talk about additional (non-semantic) markup required to build micro- and macro layouts.
+Today I’d like to talk about when and where to open and close a div element, and why.
+I’m going to show you three examples I picked from real projects built by real developers who had all the help they could possibly get: a design system including component documentation, code that has alrea…]]></summary>
+        <author>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -969,6 +1286,19 @@ This is possible by defining the styles in a @starting-style block, from…]]></
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[An accessible product page that still looks good]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/9/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/9/"/>
+        <updated>2026-12-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Dave Davies
+
+If you dive deep into the source of many modern product pages, you'll see colour swatches and size pickers built from <div>s, and quantity steppers made from buttons without accessible names. Unfortunately, the narrative tends to be: the designer didn't want a native control, so someone built one that matched. We're developers, we're smart, we can build it! But when recreating native form controls from scratch how many of us are then testing them for full browser functionality and accessibility?
+This year I tested 59,400 product pages from Shopify and WooCommerce stores ranked in the top million websites for the State of Ecommerce Accessibility report 2026. 64% had at least one accessibility issue that axe-core rates as critical. Plenty of those failures sit in the product …]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Relative Units in CSS: cqi and rch]]></title>
         <id>https://cassidoo.co/post/cqi-rch-css/</id>
         <link href="https://cassidoo.co/post/cqi-rch-css/"/>
@@ -1051,18 +1381,17 @@ What’s !important Newsletter #23 originally handwritten and published with lov
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Death of the Author [book]]]></title>
-        <id>death-of-the-author</id>
-        <link href="https://remysharp.com/books/2026/death-of-the-author"/>
+        <title type="html"><![CDATA[A Viewport On The Past]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/8/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/8/"/>
         <updated>2026-12-08T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Complex characters and surprisingly good book within a book.
-I've always enjoyed Okorafor's books and so when this came out in 2025, the title intrigued me and I immediately bought it. Weirdly this book took me a long time (competitively) to read, but it didn't feel like a slog.
-Zelu is a fascinating character, and deeply layered. For a large part of the book I really felt for her and her struggles when her family wouldn't listen or support her. I would find myself getting quite upset, frustrated and annoyed with the family characters for the way they would behave towards Zelu - like Zelu had this constant uphill battle just to exist.
-I don't think it's a spoiler to say, Zelu writes a book, and within Death of the Author, that book's chapters are included. At first I didn't quite know why, but somehow I found myself very much engaged with these extra characters and impressively Okorafor gives us two stories that on the surface are two independent stories, whilst they're very much connected.
-I doubt it, but there's also a potential question as to what I had even read - which is the "real" story and which is the story within a story.
-A superb book, with superb characters. I've also never read a book where the protagonist is disabled and it's left me wondering why or even how.]]></summary>
+        <summary type="html"><![CDATA[by ppk
+Back in September I noticed a question by Declan Chidlow, who wondered if initial-scale=1 is still necessary in meta viewport boilerplate - a question that turned out to be asked first by our gracious host. Since I happen to be partly responsible for putting it in the boilerplate - dare I say it? - initially, my interest was piqued.
+Doing the research and writing this article was fun, especially when I realised that, while AI could have written this article if I gave it notes, it cannot do original browser compatibility research.
+The change
+I started studying mobile browsers in 2009 and became a thought leader for a while because there were few others thinking about the mobile web. One of my areas of expertise is the viewports. Back in 2011 or so I evangelised the old meta viewport …]]></summary>
         <author>
-            <name>remy sharp's b:log</name>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -1100,6 +1429,21 @@ The unceasing parade of failure has systemic root causes. False stories, propaga
         <summary type="html"><![CDATA[A tiny stick figure falls down the page as you scroll and gets swallowed by a hole. This is an experimental demo that uses SVG, a bunch of CSS math, scroll-driven animations, and the upcoming CSS link-parameters feature. To learn more, read What if your SVG could take arguments?]]></summary>
         <author>
             <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Death of the Author [book]]]></title>
+        <id>death-of-the-author</id>
+        <link href="https://remysharp.com/books/2026/death-of-the-author"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Complex characters and surprisingly good book within a book.
+I've always enjoyed Okorafor's books and so when this came out in 2025, the title intrigued me and I immediately bought it. Weirdly this book took me a long time (competitively) to read, but it didn't feel like a slog.
+Zelu is a fascinating character, and deeply layered. For a large part of the book I really felt for her and her struggles when her family wouldn't listen or support her. I would find myself getting quite upset, frustrated and annoyed with the family characters for the way they would behave towards Zelu - like Zelu had this constant uphill battle just to exist.
+I don't think it's a spoiler to say, Zelu writes a book, and within Death of the Author, that book's chapters are included. At first I didn't quite know why, but somehow I found myself very much engaged with these extra characters and impressively Okorafor gives us two stories that on the surface are two independent stories, whilst they're very much connected.
+I doubt it, but there's also a potential question as to what I had even read - which is the "real" story and which is the story within a story.
+A superb book, with superb characters. I've also never read a book where the protagonist is disabled and it's left me wondering why or even how.]]></summary>
+        <author>
+            <name>remy sharp's b:log</name>
         </author>
     </entry>
     <entry>
@@ -1144,6 +1488,19 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Build an Accessible Responsive Header Navigation with HTML and CSS]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/7/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/7/"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Michaël Vanderheyden
+Imagine a header that keeps its navigation links in a clean row when there's room, then turns them into a compact navigation when the header gets narrow—all without JavaScript or duplicate markup. That's what we'll build: one semantic navigation enhanced with the Popover API and a CSS container query, so it adapts to the header's width whether it's in a full page or a narrow sidebar.
+Preview the finished result in the CodePen. Resize the header and try both left-to-right and right-to-left text directions to see how the same navigation adapts.
+We'll build it as a progressive enhancement: the basic navigation works first, and browsers that support the newer features get the compact navigation as an extra. In browsers without popover support, the links stay visible and…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The joy of constantly updating my own website]]></title>
         <id>https://cassidoo.co/post/constant-website-updates/</id>
         <link href="https://cassidoo.co/post/constant-website-updates/"/>
@@ -1151,16 +1508,6 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
         <summary type="html"><![CDATA[Our websites are our spaces to do whatever you want with them, for better or for worse!]]></summary>
         <author>
             <name>Cassidy Williams</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Metacleaner]]></title>
-        <id>https://xkcd.com/3334/</id>
-        <link href="https://xkcd.com/3334/"/>
-        <updated>2026-12-07T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/metacleaner.png" title="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." alt="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1176,6 +1523,16 @@ Link parameters unlock something we've wanted to do for a long time. Imagine the
 Your designer gives you a really nice image to display on your site. You have the image as an SVG file and, to display it, you have several options. The most obvious one is to jus…]]></summary>
         <author>
             <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Metacleaner]]></title>
+        <id>https://xkcd.com/3334/</id>
+        <link href="https://xkcd.com/3334/"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/metacleaner.png" title="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." alt="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1209,6 +1566,20 @@ Your designer gives you a really nice image to display on your site. You have th
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Minimal javascript accordions]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/6/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/6/"/>
+        <updated>2026-12-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Justin Yarbrough
+As a blind screen reader user and accessibility specialist, nothing gets under my skin quite like when I see no JavaScript components talked about like they're the greatest thing since sliced bread. While they may sound simple on the surface, they often use non-standard patterns and create accessibility barriers.
+That being said, I do believe that we can learn from some of these patterns and take advantage of CSS to minimize the amount of JavaScript needed for a project. Below I'll break down my approach to developing an accordion that uses just a tiny bit of JavaScript and leans heavily on CSS to provide core functionality.
+Why not just use summary/details?
+You can create more or less the same functionality as I’ll describe below by simply using the summary and details…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Being advanced maternal age... and baby number 3!]]></title>
         <id>https://cassidoo.co/post/i-am-35-and-geriatric/</id>
         <link href="https://cassidoo.co/post/i-am-35-and-geriatric/"/>
@@ -1216,6 +1587,19 @@ Your designer gives you a really nice image to display on your site. You have th
         <summary type="html"><![CDATA[Today, officially, I am now considered advanced maternal age at 35!]]></summary>
         <author>
             <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HTML-in-Canvas: The “why” behind the viral]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/5/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/5/"/>
+        <updated>2026-12-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Natalia Markoborodova
+In the history of HTMHell, 35 entries in the Hell collection and about 130 Advent Calendar articles since 2021, the <canvas> element has never been roasted. Not once.
+This is probably because there was never much to roast. Until Chrome 157, a canvas full of text and buttons was, as far as HTML was concerned, a single element: the text and buttons were just pixels, with no markup behind them. You can't write bad markup if there's no markup. Canvas wasn't in HTMHell. Like the souls in limbo, the first circle of Dante's hell, it did nothing wrong. It was just shut out on a technicality.
+This year, the deal changed. Chrome 157 shipped the HTML-in-Canvas API, and before it even shipped, the web lost its mind over it. Let's talk about what it is, and, more interestingly,…]]></summary>
+        <author>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -1280,6 +1664,19 @@ Strings in text-overflow: A Win for Truncated Text! originally handwritten and p
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Hidden until found]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/4/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/4/"/>
+        <updated>2026-12-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Roy Keur
+The hidden attribute has always been an odd way of hiding elements. It allows a developer to hide elements with HTML and this by itself has been a source of debate since it was introduced. A couple of years ago, this attribute was already discussed over here, but what has been predicted as the future has turned into a reality today.
+hidden is no longer truly hidden since the introduction of until-found as a new value for this attribute.
+From the beginning, we were promised in the specs that when you add hidden to an element, you make it hidden from all presentations. Since until-found has been implemented, I feel a bit lied to, as this new value seems to break that promise. I would say it is a good idea to revisit this nefarious attribute to see what has actually changed and wh…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Actually using my own things]]></title>
         <id>https://cassidoo.co/post/using-things/</id>
         <link href="https://cassidoo.co/post/using-things/"/>
@@ -1287,16 +1684,6 @@ Strings in text-overflow: A Win for Truncated Text! originally handwritten and p
         <summary type="html"><![CDATA[I've been saving too many stickers, courses, notebooks, lotions, and other things instead of just using them. No more!]]></summary>
         <author>
             <name>Cassidy Williams</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Canal Construction]]></title>
-        <id>https://xkcd.com/3333/</id>
-        <link href="https://xkcd.com/3333/"/>
-        <updated>2026-12-04T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/canal_construction.png" title="It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly." alt="It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1326,6 +1713,16 @@ Every course purchase is distributed equally between author and publisher and an
 Get half price courses]]></summary>
         <author>
             <name>Andy Bell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Canal Construction]]></title>
+        <id>https://xkcd.com/3333/</id>
+        <link href="https://xkcd.com/3333/"/>
+        <updated>2026-12-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/canal_construction.png" title="It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly." alt="It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1360,16 +1757,6 @@ translate3d() originally handwritten and published with love on CSS-Tricks. You 
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[the xkcd store is back]]></title>
-        <id>https://store.xkcd.com/</id>
-        <link href="https://store.xkcd.com/"/>
-        <updated>2026-12-03T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<a href="https://store.xkcd.com/"><img src="https://imgs.xkcd.com/store_news/news_back.png" srcset="https://imgs.xkcd.com/store_news/news_back_2x.png 2x" alt="The xkcd store is back, with shirts, stickers, and posters for sale." title="xkcd store news" /></ a>]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[8-Bit Nostalgia Meets Modern CSS: My ZX Spectrum Blog Theme]]></title>
         <id>https://nooshu.com/blog/2026/12/03/8-bit-nostalgia-meets-modern-css-my-zx-spectrum-blog-theme/</id>
         <link href="https://nooshu.com/blog/2026/12/03/8-bit-nostalgia-meets-modern-css-my-zx-spectrum-blog-theme/"/>
@@ -1378,6 +1765,16 @@ translate3d() originally handwritten and published with love on CSS-Tricks. You 
 Then, during a conversation with my youngest son about the computer games I played growing up, inspiration struck. Why not create themes inspired by retro computers and gaming? I started with the distinc…]]></summary>
         <author>
             <name>Matt Hobbs</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[the xkcd store is back]]></title>
+        <id>https://store.xkcd.com/</id>
+        <link href="https://store.xkcd.com/"/>
+        <updated>2026-12-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<a href="https://store.xkcd.com/"><img src="https://imgs.xkcd.com/store_news/news_back.png" srcset="https://imgs.xkcd.com/store_news/news_back_2x.png 2x" alt="The xkcd store is back, with shirts, stickers, and posters for sale." title="xkcd store news" /></ a>]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1451,17 +1848,16 @@ This led me to ask myself: How can people with seizure and vestibular disorders 
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[User preferences, exclusion, and understanding what you’re deciding]]></title>
-        <id>https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/</id>
-        <link href="https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/"/>
+        <title type="html"><![CDATA[Accessible Fallback HTML for Canvas Elements]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/2/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/2/"/>
         <updated>2026-12-02T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[This is an article about user preferences. It is also about the larger framework of decisions designers sit inside of when employing them, and the outcomes that they can create.
-I wrote this article because the power dynamics and downstream effects surrounding user preferences is something multiple accessibility practitioners I know are aware of. My, and their thinking about these dynamics and end results is worth being aware of.
-Discussing the concerns that surround how user preferences are introduced can also be, ahem, counterproductive to healthy working relationships when brought up in the moment. So, I am writing it out here instead for people to read and digest at their own pace.
-What are user preferences?
-For the uninitiated, user preferences are different modes you can set in your …]]></summary>
+        <summary type="html"><![CDATA[by Rhiana Heppenstall
+Canvas, the Good, the Bad and the Inaccessible
+If you’re a parent (or primary school teacher) you’re probably familiar with Readingeggs. A colourful, engaging, learning to read program with ants that sing and dance. Activities range from tapping the correct letter, matching words with their pictures, reading books and answering quiz questions.
+Back when it was being developed it was using Flash, which supported that fun, interactive mix of animations and activities. With the decline of Flash, especially for iOS apps, in 2010, the team quickly converted the hundreds and possibly thousands of activities and videos onto Canvas, an HTML element that can support this functionality. With it you are free to draw, add images, animations, sound effects and interactive elements…]]></summary>
         <author>
-            <name>Eric Bailey</name>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -1475,13 +1871,17 @@ For the uninitiated, user preferences are different modes you can set in your �
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dark Water]]></title>
-        <id>https://xkcd.com/3332/</id>
-        <link href="https://xkcd.com/3332/"/>
+        <title type="html"><![CDATA[User preferences, exclusion, and understanding what you’re deciding]]></title>
+        <id>https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/</id>
+        <link href="https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/"/>
         <updated>2026-12-02T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/dark_water.png" title="The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter." alt="The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter." />]]></summary>
+        <summary type="html"><![CDATA[This is an article about user preferences. It is also about the larger framework of decisions designers sit inside of when employing them, and the outcomes that they can create.
+I wrote this article because the power dynamics and downstream effects surrounding user preferences is something multiple accessibility practitioners I know are aware of. My, and their thinking about these dynamics and end results is worth being aware of.
+Discussing the concerns that surround how user preferences are introduced can also be, ahem, counterproductive to healthy working relationships when brought up in the moment. So, I am writing it out here instead for people to read and digest at their own pace.
+What are user preferences?
+For the uninitiated, user preferences are different modes you can set in your …]]></summary>
         <author>
-            <name>xkcd.com</name>
+            <name>Eric Bailey</name>
         </author>
     </entry>
     <entry>
@@ -1536,6 +1936,16 @@ This is a critical opportunity to secure a future in which browsers, browser eng
         <author>
             <name>Open Web Advocacy
     RSS Feed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dark Water]]></title>
+        <id>https://xkcd.com/3332/</id>
+        <link href="https://xkcd.com/3332/"/>
+        <updated>2026-12-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/dark_water.png" title="The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter." alt="The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1598,6 +2008,32 @@ The post WebGPU Wins for WebRTC Video Effects appeared first on webrtcHacks.]]><
         <summary type="html"><![CDATA[As a developer, I’ve always thought of myself as the “accessibility guy,” not the “performance guy.” Semantic HTML and clean CSS were my bread and butter. Sure, accessibility and performance tend to overlap — you can’t think about alt text without looking at the nuances of <img> elements, you inherently reach for <details> and <summary> […]]]></summary>
         <author>
             <name>Mark Kimmerle</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HTML esoterica - en-GB vs en_GB]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/1/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/1/"/>
+        <updated>2026-12-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Terence Eden
+Here's a fun little historic mystery for HTML nerds.
+Most websites report the language they're written in using the lang attribute.
+<html lang="en-GB">
+But on the <meta> element, it's common to see:
+<meta content="en_GB" property="og:locale">
+Why does that use an underscore rather than a hyphen?
+What is a language anyway?
+Here's how the lang attribute works:
+3.2.6.2 The lang and xml:lang attributes
+
+OK, so what is a valid BCP 47 language tag?
+6.  Character Set Considerations
+
+For example, en is English. en-GB is British English and en-CA is Canadian English.  The two parts are separated by a hyphen.
+Where else is language specificity useful?
+That's not the only way language tags can appear in HTML. If you want your web page to show a little preview when you share it - perha…]]></summary>
+        <author>
+            <name>HTMHell</name>
         </author>
     </entry>
     <entry>
@@ -1845,29 +2281,6 @@ Check it out!]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[On FFConf 2026 [blog]]]></title>
-        <id>on-ffconf-2026</id>
-        <link href="https://remysharp.com/2026/11/27/on-ffconf-2026"/>
-        <updated>2026-11-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[It's been two weeks since the latest FFConf and I've been busy to the point that I've not had a huge amount of time to let it all sink in.
-At the after-party often people ask are we glad now it's all done, but there's always the last 5% to be done after the event - and it's all critical. Admittedly that split is more like 1:5 between me and Julie - Julie has some of the last payments to make (speakers), sorting out dates for 2027 and a number of other bits that I'm hidden from.
-Due to timing, it was also Julie's birthday on Wednesday and I returned to work on Thursday, so I can see why I've not had a huge amount of time to reflect.
-That all said, let's have a go.]]></summary>
-        <author>
-            <name>remy sharp's b:log</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tiny Squirrels]]></title>
-        <id>https://xkcd.com/3330/</id>
-        <link href="https://xkcd.com/3330/"/>
-        <updated>2026-11-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/tiny_squirrels.png" title="It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number." alt="It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Commission Responds, Declares Browser Competition a Digital Markets Act Priority]]></title>
         <id>https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/</id>
         <link href="https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/"/>
@@ -1927,6 +2340,29 @@ The letter has garnered incredible support. We want to say a massive thank you t
         <summary type="html"><![CDATA[A beat maker pad that works with touch, mouse, and keyboard. Sample sounds from the microphone, tweak every pad, and use it as a WebMIDI controller for a DAW like GarageBand.]]></summary>
         <author>
             <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[On FFConf 2026 [blog]]]></title>
+        <id>on-ffconf-2026</id>
+        <link href="https://remysharp.com/2026/11/27/on-ffconf-2026"/>
+        <updated>2026-11-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[It's been two weeks since the latest FFConf and I've been busy to the point that I've not had a huge amount of time to let it all sink in.
+At the after-party often people ask are we glad now it's all done, but there's always the last 5% to be done after the event - and it's all critical. Admittedly that split is more like 1:5 between me and Julie - Julie has some of the last payments to make (speakers), sorting out dates for 2027 and a number of other bits that I'm hidden from.
+Due to timing, it was also Julie's birthday on Wednesday and I returned to work on Thursday, so I can see why I've not had a huge amount of time to reflect.
+That all said, let's have a go.]]></summary>
+        <author>
+            <name>remy sharp's b:log</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tiny Squirrels]]></title>
+        <id>https://xkcd.com/3330/</id>
+        <link href="https://xkcd.com/3330/"/>
+        <updated>2026-11-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/tiny_squirrels.png" title="It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number." alt="It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -2066,16 +2502,6 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cesium Atom]]></title>
-        <id>https://xkcd.com/3329/</id>
-        <link href="https://xkcd.com/3329/"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/cesium_atom.png" title="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." alt="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Mixin Zen Garden]]></title>
         <id>https://patrickbrosset.com/lab/mixins-zen-garden/</id>
         <link href="https://patrickbrosset.com/lab/mixins-zen-garden/"/>
@@ -2110,6 +2536,16 @@ So, instead of just returning the value red, a mi…]]></summary>
         <summary type="html"><![CDATA[An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.]]></summary>
         <author>
             <name>Patrick Brosset</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cesium Atom]]></title>
+        <id>https://xkcd.com/3329/</id>
+        <link href="https://xkcd.com/3329/"/>
+        <updated>2026-11-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/cesium_atom.png" title="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." alt="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -2264,76 +2700,6 @@ Allo is a new open-source font and I really like the look of it. It's a variable
         <summary type="html"><![CDATA[A DM: Well, thank you! We really did recently launch CodePen AI and WebMCP Support. Who is this person I don’t recognize? Tricia Troth. Never met her. But she’s at OpenAI, eh? And a decent number of followers. That tracks. I feel like there are people like Tricia at companies like OpenAI that aren’t that […]]]></summary>
         <author>
             <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[YoloCam S7]]></title>
-        <id>https://chriscoyier.net/?p=29957</id>
-        <link href="https://chriscoyier.net/2026/11/21/yolocam-s7/"/>
-        <updated>2026-11-21T17:13:54.000Z</updated>
-        <summary type="html"><![CDATA[Chris Enns shared in the ShopTalk Show Discord last month a review video for the YoloCam S7. It hit me at the right time, so I pulled the trigger. Here’s a short background. I was using my Canon 5D Mark IV with a 50mm prime lens. Kind of a lot of firepower for a webcam. […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is CSS the future of design data?]]></title>
-        <id>https://ellyloel.com/is-css-the-future-of-design-data/</id>
-        <link href="https://ellyloel.com/is-css-the-future-of-design-data/"/>
-        <updated>2026-11-19T21:10:53.000Z</updated>
-        <summary type="html"><![CDATA[View link]]></summary>
-        <author>
-            <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Band-aid accessibility · Eric Eggert]]></title>
-        <id>https://ellyloel.com/band-aid-accessibility-eric-eggert/</id>
-        <link href="https://ellyloel.com/band-aid-accessibility-eric-eggert/"/>
-        <updated>2026-11-19T06:08:25.000Z</updated>
-        <summary type="html"><![CDATA[View link]]></summary>
-        <author>
-            <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My HTML Wishlist: Partial HTML Includes]]></title>
-        <id>https://ellyloel.com/my-html-wishlist-partial-html-includes/</id>
-        <link href="https://ellyloel.com/my-html-wishlist-partial-html-includes/"/>
-        <updated>2026-11-18T09:12:45.000Z</updated>
-        <summary type="html"><![CDATA[View link]]></summary>
-        <author>
-            <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The CSS caret-* properties and custom caret accessibility]]></title>
-        <id>https://ellyloel.com/the-css-caret-properties-and-custom-caret-accessibility/</id>
-        <link href="https://ellyloel.com/the-css-caret-properties-and-custom-caret-accessibility/"/>
-        <updated>2026-11-16T21:48:10.000Z</updated>
-        <summary type="html"><![CDATA[View link]]></summary>
-        <author>
-            <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Who are we willing to exclude? | Scottish Enterprise Design blog]]></title>
-        <id>https://ellyloel.com/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/</id>
-        <link href="https://ellyloel.com/who-are-we-willing-to-exclude-scottish-enterprise-design-blog/"/>
-        <updated>2026-11-16T00:36:22.000Z</updated>
-        <summary type="html"><![CDATA[View link]]></summary>
-        <author>
-            <name>Elly Loel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tech Companies Are Trying to Shift the Entire Concept of Privacy]]></title>
-        <id>https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/</id>
-        <link href="https://ellyloel.com/tech-companies-are-trying-to-shift-the-entire-concept-of-privacy/"/>
-        <updated>2026-11-15T22:31:05.000Z</updated>
-        <summary type="html"><![CDATA[View link]]></summary>
-        <author>
-            <name>Elly Loel</name>
         </author>
     </entry>
 </feed>
