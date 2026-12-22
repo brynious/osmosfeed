@@ -413,6 +413,16 @@
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
         {
+          "id": "https://calendar.perfplanet.com/?p=3220",
+          "author": "Ian Duffy",
+          "description": "One thing I have seen on a lot of e-commerce and travel/hotel sites, including ones I have worked to improve the performance of, is that they tend to have a lot of personalisation for returning users. This is typically done via client-side JavaScript. I have seen sites A/B test adding this kind of component above […]",
+          "link": "https://calendar.perfplanet.com/2026/web-personalisation-above-the-fold-without-the-layout-shift-cost/",
+          "publishedOn": "2026-12-22T01:50:32.000Z",
+          "wordCount": 2273,
+          "title": "Web Personalisation above the fold without the Layout Shift cost",
+          "imageUrl": "https://calendar.perfplanet.com/wp-content/uploads/2026/12/ianog.png"
+        },
+        {
           "id": "https://calendar.perfplanet.com/?p=3217",
           "author": "Barry Pollard",
           "description": "One under-appreciated part of the Soft navigations work that Chrome released is the Interaction Contentful Paint API, which is used to measure soft LCP. While initially created for that, its scope can go well beyond using it for soft navigations. In fact in many ways it can be viewed as more of an extension to […]",
@@ -1551,6 +1561,16 @@
       "siteUrl": "https://gomakethings.com/articles",
       "articles": [
         {
+          "id": "https://gomakethings.com/articles/songs-of-2026/",
+          "author": null,
+          "description": "As the year winds down, I wanted to share my favorite songs of 2026…\nOff With Their Heads I’ve had Off With Their Heads by Spose on loop for months…\n  Everybody all rise for the last stand against the system that enslaved every black man. Against the system killed 100,000 Afghans. They’ll hold a dollar on a fishin’ pole to keep us all miserable.\n I first learned about him from _Open Their Wallets_",
+          "link": "https://gomakethings.com/articles/songs-of-2026/",
+          "publishedOn": "2026-12-21T14:30:00.000Z",
+          "wordCount": 6945,
+          "title": "Songs of 2026",
+          "imageUrl": "https://gomakethings.com/img/og.png"
+        },
+        {
           "id": "https://gomakethings.com/articles/audhd-honesty/",
           "author": null,
           "description": "Something I’ve noticed a lot over my career: my ADHD/AuDHD tendency to just be honest and say what I mean is a career asset during the hiring phase, and a liability when I point out issues no one wants to actually address.\nAs my internet friend Kyle Shevlin pointed out…\n Everyone loves your candor until it points out something they don’t want others noticing.\n My friend Eric Bailey also reminded me that this is closely related to neurodivergent pattern matching and the Cassandra Complex.",
@@ -1681,6 +1701,16 @@
       "feedUrl": "https://ishadeed.com/feed.xml",
       "siteUrl": "https://ishadeed.com/",
       "articles": [
+        {
+          "id": "https://ishadeed.com/article/navigation-in-the-browser/",
+          "author": null,
+          "description": "",
+          "link": "https://ishadeed.com/article/navigation-in-the-browser/",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 4425,
+          "title": "Designing a navigation in the browser",
+          "imageUrl": "https://ishadeed.com/assets/design-in-the-browser-nav/thumb.jpg"
+        },
         {
           "id": "https://ishadeed.com/article/web-personality/",
           "author": null,
@@ -2481,6 +2511,21 @@
       "siteUrl": "https://www.bram.us",
       "articles": [
         {
+          "id": "https://www.bram.us/?p=37138",
+          "author": "Bramus!",
+          "description": "Once again, it has been an amazing year for CSS and UI. Two weeks ago, we — the Chrome DevRel team — published CSS Wrapped 2026, our annual overview of (most of) the CSS and UI features shipped in Chromium this year.",
+          "link": "https://www.bram.us/2026/12/21/css-wrapped-2026/",
+          "publishedOn": "2026-12-21T20:23:56.000Z",
+          "wordCount": 1796,
+          "title": "CSS Wrapped 2026",
+          "enclosure": {
+            "url": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/css-wrapped-footer-50p.mp4",
+            "length": "6820764",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/css-wrapped-2026-scaled.png"
+        },
+        {
           "id": "https://www.bram.us/?p=37125",
           "author": "Bramus!",
           "description": "By default, View Transitions are not interruptible: when you call document.startViewTransition() while another transition is still running, the browser immediately skips the active transition to its final state before capturing the next snapshot. Making View Transitions interruptible (or better said: retargetable) has been one of the top developer requests since day one. While we wait for a native implementation, there is a workaround you can use today, now packaged up in view-transitions-toolkit.",
@@ -2786,6 +2831,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3340/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/landing_rockets.png\" title=\"It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.\" alt=\"It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.\" />",
+          "link": "https://xkcd.com/3340/",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 187,
+          "title": "Landing Rockets",
+          "imageUrl": "https://imgs.xkcd.com/comics/landing_rockets_2x.png"
+        },
         {
           "id": "https://xkcd.com/3339/",
           "author": null,

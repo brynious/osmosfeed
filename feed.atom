@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T10:58:26.855Z</updated>
+    <updated>2026-12-22T05:02:57.741Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Web Personalisation above the fold without the Layout Shift cost]]></title>
+        <id>https://calendar.perfplanet.com/?p=3220</id>
+        <link href="https://calendar.perfplanet.com/2026/web-personalisation-above-the-fold-without-the-layout-shift-cost/"/>
+        <updated>2026-12-22T01:50:32.000Z</updated>
+        <summary type="html"><![CDATA[One thing I have seen on a lot of e-commerce and travel/hotel sites, including ones I have worked to improve the performance of, is that they tend to have a lot of personalisation for returning users. This is typically done via client-side JavaScript. I have seen sites A/B test adding this kind of component above […]]]></summary>
+        <author>
+            <name>Ian Duffy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS Wrapped 2026]]></title>
+        <id>https://www.bram.us/?p=37138</id>
+        <link href="https://www.bram.us/2026/12/21/css-wrapped-2026/"/>
+        <updated>2026-12-21T20:23:56.000Z</updated>
+        <summary type="html"><![CDATA[Once again, it has been an amazing year for CSS and UI. Two weeks ago, we — the Chrome DevRel team — published CSS Wrapped 2026, our annual overview of (most of) the CSS and UI features shipped in Chromium this year.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Songs of 2026]]></title>
+        <id>https://gomakethings.com/articles/songs-of-2026/</id>
+        <link href="https://gomakethings.com/articles/songs-of-2026/"/>
+        <updated>2026-12-21T14:30:00.000Z</updated>
+        <summary type="html"><![CDATA[As the year winds down, I wanted to share my favorite songs of 2026…
+Off With Their Heads I’ve had Off With Their Heads by Spose on loop for months…
+  Everybody all rise for the last stand against the system that enslaved every black man. Against the system killed 100,000 Afghans. They’ll hold a dollar on a fishin’ pole to keep us all miserable.
+ I first learned about him from _Open Their Wallets_]]></summary>
+        <author>
+            <name>Go Make Things</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The unreasonable usefulness of document.currentScript]]></title>
         <id>https://htmhell.dev/adventcalendar/2026/21/</id>
@@ -16,6 +49,25 @@ Web developers like to attack every problem with only the most powerful tool ava
 But there does exist another way: a way to build dazzling hypertext experiences while not only leaving the oceans unboiled but also circumventing all …]]></summary>
         <author>
             <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing a navigation in the browser]]></title>
+        <id>https://ishadeed.com/article/navigation-in-the-browser/</id>
+        <link href="https://ishadeed.com/article/navigation-in-the-browser/"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <author>
+            <name>Ahmad Shadeed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Landing Rockets]]></title>
+        <id>https://xkcd.com/3340/</id>
+        <link href="https://xkcd.com/3340/"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/landing_rockets.png" title="It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it." alt="It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
