@@ -12,6 +12,16 @@
       "siteUrl": "https://htmhell.dev/feed.xml",
       "articles": [
         {
+          "id": "https://htmhell.dev/adventcalendar/2026/22/",
+          "author": null,
+          "description": "by Cristian Díaz\nI have been working as an accessibility auditor for almost three years at the moment of writing this article, and something that I have learned is how HTML sometimes hides complexity beneath its simple structure. I found it fascinating how certain patterns can affect accessibility. Fascinating and a bit frustrating because that can create unintended interactions.\nIn this article I want to dig into nesting in HTML, read the HTML and ARIA specs and understand the technical details about why certain things are the way they are and what can we learn from it to make sure to write accessible HTML markup.\nSemantics inside interactive elements\nA pattern I have noticed when people create elements like disclosure widgets or if they want to add links that also work as headings, is th…",
+          "link": "https://htmhell.dev/adventcalendar/2026/22/",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Nesting in HTML and its impact on accessibility",
+          "imageUrl": null
+        },
+        {
           "id": "https://htmhell.dev/adventcalendar/2026/21/",
           "author": null,
           "description": "by Peter Kröner\nWeb developers like to attack every problem with only the most powerful tool available. Left to their own devices, they'll sail to the grocery store in Ford-class aircraft carriers, and they would consider commuting to work in Saturn V moon rockets, if only hydrazine prices came down a little. But as reasonable professionals, they of course mitigate the impacts of their choices! Acknowledging that big tools are bigly complicated, today's developers offload the ever-more disorienting task of actually building the usual amalgamations of React and TailwindCSS onto their AI boyfriends. This is, we are told, the way of the future.\nBut there does exist another way: a way to build dazzling hypertext experiences while not only leaving the oceans unboiled but also circumventing all …",
@@ -190,6 +200,16 @@
           "wordCount": 2578,
           "title": "Hidden until found",
           "imageUrl": "https://www.htmhell.dev/images/og/advent26_4.png?s=171224"
+        },
+        {
+          "id": "https://htmhell.dev/adventcalendar/2026/3/",
+          "author": null,
+          "description": "by mehm8128\nMany of us in Japan have accidentally submitted a form or a command by pressing Enter while typing. That's not a Japanese-specific problem: it can affect Chinese and Korean users as well.\nSo why does it happen? Let's dive into the cause and its solutions.\nThe problem\nFirst, please watch the GIF.\nThe user types \"標準化団体\" (standards organization) with an IME (Input Method Editor). Pressing Enter to confirm the conversion also submits the form.[1]\n\nChinese, Japanese, and Korean (CJK) users type text with an IME. With an IME, we type the sounds of the words on a keyboard, and the IME converts them into the intended characters. The conversion is called \"composition\", and the Enter key is typically used to confirm the converted text.\nAn IME operates at the OS level, so it works in ever…",
+          "link": "https://htmhell.dev/adventcalendar/2026/3/",
+          "publishedOn": "2026-12-03T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The struggle with the IME composition issue during form submit events",
+          "imageUrl": null
         },
         {
           "id": "https://htmhell.dev/adventcalendar/2026/2/",
@@ -412,6 +432,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3223",
+          "author": "Noam Rosenthal",
+          "description": "We, the people who build browsers, hate breaking backwards compatibility. One of the things that’s more difficult than adding web features is removing them (hi XSLT, happy holidays!). But sometimes we do deprecate things. I thought I’d enjoy walking through a few of the dead features. But more specifically: the ones that were born as […]",
+          "link": "https://calendar.perfplanet.com/2026/ghost-of-the-webperf-past/",
+          "publishedOn": "2026-12-23T02:57:09.000Z",
+          "wordCount": null,
+          "title": "Ghost of the WebPerf past",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3220",
           "author": "Ian Duffy",
@@ -639,6 +669,26 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/writing-utensil-snob-part-3/",
+          "author": null,
+          "description": "I only use nice pencils and pens now and nothing can stop me!",
+          "link": "https://cassidoo.co/post/writing-utensil-snob-part-3/",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": 614,
+          "title": "I have accepted that I am a writing utensil snob",
+          "imageUrl": "https://cassidoo.co/og-image/writing-utensil-snob-part-3.png"
+        },
+        {
+          "id": "https://cassidoo.co/post/board-games-2026/",
+          "author": null,
+          "description": "I love playing board games when I can, and here's some I particularly enjoy!",
+          "link": "https://cassidoo.co/post/board-games-2026/",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 469,
+          "title": "Board games I like",
+          "imageUrl": "https://cassidoo.co/og-image/board-games-2026.png"
+        },
         {
           "id": "https://cassidoo.co/post/surf-anonymously/",
           "author": null,
@@ -905,16 +955,6 @@
           "wordCount": 1389,
           "title": "Quick Holiday Project: DragonWood Rules",
           "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvY2hyaXNjb3lpZXIubmV0XC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvSU1HXzA3NjUtNzY4eDEwMjQuanBlZyIsInR4dCI6Ikp1c3QgQnVpbGQgV2Vic2l0ZXMiLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NzQwNzQyNDh9.R-cIiXoavpgQMl3S5B83xD8mVR7OSxh0GEiRlMTWtUwMQ"
-        },
-        {
-          "id": "https://chriscoyier.net/?p=29965",
-          "author": "Chris Coyier",
-          "description": "A DM: Well, thank you! We really did recently launch CodePen AI and WebMCP Support. Who is this person I don’t recognize? Tricia Troth. Never met her. But she’s at OpenAI, eh? And a decent number of followers. That tracks. I feel like there are people like Tricia at companies like OpenAI that aren’t that […]",
-          "link": "https://chriscoyier.net/2026/11/22/the-idiot-files-how-i-let-my-x-account-get-hacked/",
-          "publishedOn": "2026-11-22T20:30:33.000Z",
-          "wordCount": 1377,
-          "title": "The Idiot Files: How I Let My X Account Get Hacked",
-          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJ0eHQiOiJUaGUgSWRpb3QgRmlsZXM6IEhvdyBJIExldCBNeSBYIEFjY291bnQgR2V0IEhhY2tlZCIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo3NDA3NDI0OH0.7xPJ7lisiRLkztEMj7swpYAiy_tUt6mLqejmTrM7cZ0MQ"
         }
       ]
     },
@@ -935,6 +975,16 @@
       "feedUrl": "https://css-tricks.com/feed/",
       "siteUrl": "https://css-tricks.com",
       "articles": [
+        {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=399925",
+          "author": "Geoff Graham",
+          "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\nWhat’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-24/",
+          "publishedOn": "2026-12-22T15:29:10.000Z",
+          "wordCount": null,
+          "title": "What’s !important Newsletter #24",
+          "imageUrl": null
+        },
         {
           "id": "https://css-tricks.com/?p=398716",
           "author": "Lee Meyer",
@@ -1114,26 +1164,6 @@
           "wordCount": 2636,
           "title": "What’s !important Newsletter #22",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396490",
-          "author": "Steve Frenzel",
-          "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-frontend-fallbacks/",
-          "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3427,
-          "title": "Using Fallbacks for a Robust Front-End",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398239",
-          "author": "Geoff Graham",
-          "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/dev-material-archive/",
-          "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1910,
-          "title": "Dev Material Archive",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
         }
       ]
     },
@@ -1561,6 +1591,26 @@
       "siteUrl": "https://gomakethings.com/articles",
       "articles": [
         {
+          "id": "https://gomakethings.com/articles/how-will-you-pay-for-that/",
+          "author": null,
+          "description": "Propose any major social program, and without fail someone will ask…\n But how will we pay for that!?\n The answer is always painfully simple and easy: tax the rich.\n Universal healthcare? Tax the rich! Guaranteed housing? Tax the rich! Universal food programs? Tax the rich! Clothing? Tax the rich! Free higher education? Tax the rich! Green energy investments? Tax the rich! Universal Basic Income? Tax the rich!  Solvable, today.",
+          "link": "https://gomakethings.com/articles/how-will-you-pay-for-that/",
+          "publishedOn": "2026-12-22T14:30:00.000Z",
+          "wordCount": null,
+          "title": "How will you pay for that?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://gomakethings.com/articles/the-craft-that-we-lost/",
+          "author": null,
+          "description": "There’s a lot to hate about AI, but one of the things I hate the most is how it robbed me of a career that I loved.\nI’m still employed as a web developer, and I still love the web (or pockets of it, anyways, or perhaps just the idea of it).\nBut AI has robbed the profession of its craft.\nThe stench of AI Working as a web craftsperson used to involve sharing best practices with peers.",
+          "link": "https://gomakethings.com/articles/the-craft-that-we-lost/",
+          "publishedOn": "2026-12-22T14:30:00.000Z",
+          "wordCount": null,
+          "title": "The craft that we lost",
+          "imageUrl": null
+        },
+        {
           "id": "https://gomakethings.com/articles/songs-of-2026/",
           "author": null,
           "description": "As the year winds down, I wanted to share my favorite songs of 2026…\nOff With Their Heads I’ve had Off With Their Heads by Spose on loop for months…\n  Everybody all rise for the last stand against the system that enslaved every black man. Against the system killed 100,000 Afghans. They’ll hold a dollar on a fishin’ pole to keep us all miserable.\n I first learned about him from _Open Their Wallets_",
@@ -1826,16 +1876,6 @@
           "wordCount": 3379,
           "title": "AI agents: a new dimension of disintermediation",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/38292.png"
-        },
-        {
-          "id": "http://loosemore.com/?p=645",
-          "author": "Tom Loosemore",
-          "description": "The voice techies at ElevenLabs are claiming they have a magic answer to AI agents calling up public services and causing agentic flooding. Public services can either ‘block all agents’, or use clever tech like theirs to ‘increase capacity’. That’s both a false binary, and ignores the biggest issue completely. Agentic flooding is a problem […]",
-          "link": "https://loosemore.com/2026/11/23/agentic-flooding-will-be-a-policy-crisis-not-just-a-capacity-crunch/",
-          "publishedOn": "2026-11-23T12:48:28.000Z",
-          "wordCount": 3206,
-          "title": "Agentic flooding will be a policy crisis, not just a capacity crunch.",
-          "imageUrl": null
         }
       ]
     },
@@ -2014,36 +2054,6 @@
           "publishedOn": "2026-11-27T00:00:00.000Z",
           "wordCount": null,
           "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
-          "author": null,
-          "description": "More than two and a half years after Apple was required to comply with the Digital Markets Act (DMA) on 7 March 2024, not a single browser vendor has been able to upgrade its existing EU users from Apple’s WebKit engine to its own. Apple's technical and legal barriers continue to prevent meaningful browser competition, allowing it to limit the capabilities of the web on iOS and keep developers and consumers locked into its proprietary App Store ecosystem. These barriers deny us, and our customers, the genuine browser choice and web app competition the DMA was designed to enable.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\nToday, Open Web Advocacy is joining forces with an extraordinary coalition of businesses, industry associations and civil society organisations fr…",
-          "link": "https://open-web-advocacy.org/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
-          "publishedOn": "2026-11-23T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Europe Rallies for a Free and Competitive Web on iOS",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/ja/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
-          "author": null,
-          "description": "More than two and a half years after Apple was required to comply with the Digital Markets Act (DMA) on 7 March 2024, not a single browser vendor has been able to upgrade its existing EU users from Apple’s WebKit engine to its own. Apple's technical and legal barriers continue to prevent meaningful browser competition, allowing it to limit the capabilities of the web on iOS and keep developers and consumers locked into its proprietary App Store ecosystem. These barriers deny us, and our customers, the genuine browser choice and web app competition the DMA was designed to enable.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\nToday, Open Web Advocacy is joining forces with an extraordinary coalition of businesses, industry associations and civil society organisations fr…",
-          "link": "https://open-web-advocacy.org/ja/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
-          "publishedOn": "2026-11-23T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Europe Rallies for a Free and Competitive Web on iOS",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/es/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
-          "author": null,
-          "description": "More than two and a half years after Apple was required to comply with the Digital Markets Act (DMA) on 7 March 2024, not a single browser vendor has been able to upgrade its existing EU users from Apple’s WebKit engine to its own. Apple's technical and legal barriers continue to prevent meaningful browser competition, allowing it to limit the capabilities of the web on iOS and keep developers and consumers locked into its proprietary App Store ecosystem. These barriers deny us, and our customers, the genuine browser choice and web app competition the DMA was designed to enable.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\nToday, Open Web Advocacy is joining forces with an extraordinary coalition of businesses, industry associations and civil society organisations fr…",
-          "link": "https://open-web-advocacy.org/es/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/",
-          "publishedOn": "2026-11-23T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Europe Rallies for a Free and Competitive Web on iOS",
           "imageUrl": null
         }
       ]
@@ -2461,6 +2471,16 @@
       "siteUrl": "https://webrtchacks.com/",
       "articles": [
         {
+          "id": "https://webrtchacks.com/?p=5228",
+          "author": "Gustavo Garcia",
+          "description": "How much of Google Meet is in Gemini Live? Gustavo García looks at a WebRTC call to Gemini, from the SDP offer and ICE candidates to the codecs and events on the data channel.\nThe post How Google uses WebRTC in Gemini Live appeared first on webrtcHacks.",
+          "link": "https://webrtchacks.com/how-google-uses-webrtc-in-gemini-live/",
+          "publishedOn": "2026-12-22T16:20:10.000Z",
+          "wordCount": null,
+          "title": "How Google uses WebRTC in Gemini Live",
+          "imageUrl": null
+        },
+        {
           "id": "https://webrtchacks.com/?p=5164",
           "author": "Philipp Hancke",
           "description": "Philipp Hancke explains how post-quantum cryptography changes WebRTC’s DTLS handshake, which browsers support hybrid key exchange, and how to check what your call negotiated.\nThe post What moving to Post-Quantum Cryptography means for WebRTC appeared first on webrtcHacks.",
@@ -2664,6 +2684,21 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "publishedOn": "2026-12-22T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Designing AI Recommendations Users Can Own",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "author": "hello@smashingmagazine.com (Eleanor Hecks)",
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
@@ -2789,16 +2824,6 @@
           "publishedOn": "2026-11-29T23:00:00.000Z",
           "wordCount": null,
           "title": "Web Weekly #204 (#blogPost)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.stefanjudis.com/blog/web-weekly-203/",
-          "author": null,
-          "description": "Guten Tag! Guten Tag! 👋\n\nAre you ready to use scroll-driven animations now that they work in every browser? Do you know what scroll-target-group does? And do you know of good places to discover fancy fonts?\nTurn on the Web Weekly tune and find some answers below. Enjoy!\n::: song by=\"Gab\" title=\"Katy Hurt - Unfinished Business\" youtube=\"3simw2b2ctM\"\nIt’s one of my favorite songs and I think it’ll be a nice vibe for a coffee and css catchup. :)\n:::\nDo you want to share your favorite song with the Web Weekly community? Hit reply; there's only one more song left in the queue. 😱\nYou might know that I'm no font person, but here are some fancy fonts I came across recently.\nAllo is a new open-source font and I really like the look of it. It's a variable font coming with controllable weight, roun…",
-          "link": "https://www.stefanjudis.com/blog/web-weekly-203/",
-          "publishedOn": "2026-11-22T23:00:00.000Z",
-          "wordCount": null,
-          "title": "Web Weekly #203 (#blogPost)",
           "imageUrl": null
         }
       ]
