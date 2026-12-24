@@ -12,6 +12,16 @@
       "siteUrl": "https://htmhell.dev/feed.xml",
       "articles": [
         {
+          "id": "https://htmhell.dev/adventcalendar/2026/23/",
+          "author": null,
+          "description": "by Eric W. Bailey\nIt is 2026 and many web experiences are still missing the lang attribute.\nYou don’t have to take my word for it, either. It is one of the biggest categories of programatically detectable accessibility issues, according to WebAIM’s Millions report. The 2025 edition of the Web Almanac also cites that ~15% of all sites are also missing it.\nThis stinks, because adding this little attribute and the relevant value has a great impact:\nHelps to programatically set the language of an entire experience, for better browser translation efforts,\nInstructs screen readers how to pronounce content,\nHelps inform OS spellchecking,\nCreates better browser automatic hyphenation results,\nGuides the browser to generate accurate quotation marks and ligatures,\nHelps with font and glyph selection …",
+          "link": "https://htmhell.dev/adventcalendar/2026/23/",
+          "publishedOn": "2026-12-23T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Use CSS to enforce the use of the <code>lang</code> attribute",
+          "imageUrl": null
+        },
+        {
           "id": "https://htmhell.dev/adventcalendar/2026/22/",
           "author": null,
           "description": "by Cristian Díaz\nI have been working as an accessibility auditor for almost three years at the moment of writing this article, and something that I have learned is how HTML sometimes hides complexity beneath its simple structure. I found it fascinating how certain patterns can affect accessibility. Fascinating and a bit frustrating because that can create unintended interactions.\nIn this article I want to dig into nesting in HTML, read the HTML and ARIA specs and understand the technical details about why certain things are the way they are and what can we learn from it to make sure to write accessible HTML markup.\nSemantics inside interactive elements\nA pattern I have noticed when people create elements like disclosure widgets or if they want to add links that also work as headings, is th…",
@@ -432,6 +442,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3225",
+          "author": "Alex Podelko",
+          "description": "Historic View In A Short History of Performance Engineering, my observation was that, after a new technology appears, significant time passes before performance engineering matures for that technology. While everybody says that changes happen faster nowadays, we still see the same pattern with Artificial Intelligence (AI). Of course, AI has its own long and very […]",
+          "link": "https://calendar.perfplanet.com/2026/ai-performance-engineering/",
+          "publishedOn": "2026-12-24T04:10:41.000Z",
+          "wordCount": null,
+          "title": "AI Performance and Performance Engineering",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3223",
           "author": "Noam Rosenthal",
@@ -1154,16 +1174,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
-        },
-        {
-          "id": "https://css-tricks.com/?post_type=newsletters&p=398637",
-          "author": "Geoff Graham",
-          "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/newsletter/whats-important-22/",
-          "publishedOn": "2026-11-23T19:33:31.000Z",
-          "wordCount": 2636,
-          "title": "What’s !important Newsletter #22",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
         }
       ]
     },
@@ -1172,6 +1182,16 @@
       "feedUrl": "https://csswizardry.com/feed",
       "siteUrl": "https://csswizardry.com/",
       "articles": [
+        {
+          "id": "https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/",
+          "author": null,
+          "description": "TalksMedia shows why third-party scripts need testing on the publisher pages where they run; Prebid and Safari provide practical follow-ups.",
+          "link": "https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/",
+          "publishedOn": "2026-12-23T12:00:00.000Z",
+          "wordCount": 3727,
+          "title": "Web-Perf Wednesday 023 – Test Third-Party Scripts on Real Pages",
+          "imageUrl": "https://csswizardry.com/img/css/masthead-small.jpg"
+        },
         {
           "id": "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/",
           "author": null,
@@ -1274,16 +1294,6 @@
           "wordCount": 2641,
           "title": "The year the web industry gave up",
           "imageUrl": "https://dbushell.com/images/articles/2026-11-25-web-industry.png"
-        },
-        {
-          "id": "https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/",
-          "author": null,
-          "description": "I have to hand it to Andreas Kling’s chatbot, it really got the vibes just right with the Ladybird web browser. I honestly didn’t think a chatbot was capable of slopping out a renderer of this quality. I was wrong to discriminate against chatbots. […]",
-          "link": "https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/",
-          "publishedOn": "2026-11-24T10:00:00.000Z",
-          "wordCount": 2097,
-          "title": "Ladybird is freakin’ awesome!",
-          "imageUrl": "https://dbushell.com/images/articles/2026-11-24-ladybird-is-freakin-awesome.png"
         }
       ]
     },
@@ -1702,6 +1712,73 @@
       "articles": []
     },
     {
+      "title": "HeydonWorks",
+      "feedUrl": "https://heydonworks.com/feed",
+      "siteUrl": "https://heydonworks.com",
+      "articles": [
+        {
+          "id": "https://heydonworks.com/article/the-details-element/",
+          "author": null,
+          "description": "An unofficial guide to the HTML details element",
+          "link": "https://heydonworks.com/article/the-details-element/",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The details element",
+          "imageUrl": null
+        },
+        {
+          "id": "https://heydonworks.com/article/the-del-element/",
+          "author": null,
+          "description": "An unofficial guide to the HTML del element",
+          "link": "https://heydonworks.com/article/the-del-element/",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The del element",
+          "imageUrl": null
+        },
+        {
+          "id": "https://heydonworks.com/article/the-dd-element/",
+          "author": null,
+          "description": "An unofficial guide to the HTML dd element",
+          "link": "https://heydonworks.com/article/the-dd-element/",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The dd element",
+          "imageUrl": null
+        },
+        {
+          "id": "https://heydonworks.com/article/the-datalist-element/",
+          "author": null,
+          "description": "An unofficial guide to the HTML datalist element",
+          "link": "https://heydonworks.com/article/the-datalist-element/",
+          "publishedOn": "2026-12-14T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The datalist element",
+          "imageUrl": null
+        },
+        {
+          "id": "https://heydonworks.com/article/the-command-element/",
+          "author": null,
+          "description": "An unofficial guide to the HTML command element",
+          "link": "https://heydonworks.com/article/the-command-element/",
+          "publishedOn": "2026-12-07T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The command element",
+          "imageUrl": null
+        },
+        {
+          "id": "https://heydonworks.com/article/hybrid-props-for-custom-elements/",
+          "author": null,
+          "description": "Hybrid props that take Boolean values and overrides.",
+          "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/",
+          "publishedOn": "2026-11-25T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Hybrid Props For Custom Elements",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "title": "HTTP Toolkit",
       "feedUrl": "https://httptoolkit.com/rss.xml",
       "siteUrl": "https://httptoolkit.com/blog/",
@@ -1837,6 +1914,16 @@
       "feedUrl": "https://loosemore.com/feed/",
       "siteUrl": "https://loosemore.com",
       "articles": [
+        {
+          "id": "http://loosemore.com/?p=672",
+          "author": "Tom Loosemore",
+          "description": "Google has just published a big study of what people use its AI for. It covers 46 million conversations with Gemini, mostly from September 2026. If you run a public service, I’d recommend giving page 22 a read. In the US, ‘government and civic tasks’ get more than 25 times the share of AI conversations […]",
+          "link": "https://loosemore.com/2026/12/23/people-using-googles-ai-often-use-it-to-do-battle-with-public-services/",
+          "publishedOn": "2026-12-23T14:09:59.000Z",
+          "wordCount": null,
+          "title": "People using Google’s AI often use it to do battle with public services",
+          "imageUrl": null
+        },
         {
           "id": "http://loosemore.com/?p=658",
           "author": "Tom Loosemore",
@@ -2531,6 +2618,46 @@
       "siteUrl": "https://www.bram.us",
       "articles": [
         {
+          "id": "https://www.bram.us/?p=37179",
+          "author": "Bramus!",
+          "description": "On Nov 25, 2026 I gave a (very last minute) talk at the devs.gent November meetup in Ghent about GTA.js — a side project I built over October and November (and first announced back in October) that reimplements the original 1997 Grand Theft Auto engine in JavaScript and WebGL.",
+          "link": "https://www.bram.us/2026/12/23/gta-js-a-reimplementation-of-the-1997-grand-theft-auto-in-javascriptwebgl-2026-11-25-devs-gent/",
+          "publishedOn": "2026-12-23T21:31:26.000Z",
+          "wordCount": null,
+          "title": "GTA.js: A reimplementation of the 1997 Grand Theft Auto in JavaScript+WebGL (2026.11.25 @ devs.gent)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.bram.us/?p=37172",
+          "author": "Bramus!",
+          "description": "On Day 2 of CSS Day 2026 (Jun 12, 2026), Noam Rosenthal and I hosted a breakout session called “Styling the Navigation” in the CSS Day breakout room. The session was a first public pitch of our work on declarative route and navigation matching in CSS — exploring things like @route, @navigation, and new link-matching pseudo-classes in the WIP css-navigation-1 spec.",
+          "link": "https://www.bram.us/2026/12/23/styling-the-navigation-2026-06-12-css-day-breakout/",
+          "publishedOn": "2026-12-23T20:56:12.000Z",
+          "wordCount": null,
+          "title": "Styling the Navigation (2026.06.12 @ CSS Day Breakout)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.bram.us/?p=37168",
+          "author": "Bramus!",
+          "description": "On Jun 13, 2026 — right after CSS Day — I gave a talk at the in-person CSS Cafe pop-up meetup in Amsterdam (unlike my last-minute CSS Day slot, this one was actually pre-planned 😉). The talk was called “Anchors Aweigh!” and covered CSS Anchor Positioning.",
+          "link": "https://www.bram.us/2026/12/23/anchors-aweigh-2026-06-13-css-cafe/",
+          "publishedOn": "2026-12-23T20:31:55.000Z",
+          "wordCount": null,
+          "title": "Anchors Aweigh! (2026.06.13 @ CSS Cafe)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.bram.us/?p=37152",
+          "author": "Bramus!",
+          "description": "Back in June I was in Amsterdam for CSS Day 2026, where I stepped in at the last minute to give a talk on pushing the View Transition API to its limits. While writing my recent post on interruptible View Transitions I realized I had completely forgotten to publish a write-up for this one 😅 — so here I am, finally making up for that!",
+          "link": "https://www.bram.us/2026/12/23/cranking-view-transitions-up-to-11-2026-06-11-css-day/",
+          "publishedOn": "2026-12-23T20:17:43.000Z",
+          "wordCount": null,
+          "title": "Cranking View Transitions up to 11 (2026.06.11 @ CSS Day)",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.bram.us/?p=37138",
           "author": "Bramus!",
           "description": "Once again, it has been an amazing year for CSS and UI. Two weeks ago, we — the Chrome DevRel team — published CSS Wrapped 2026, our annual overview of (most of) the CSS and UI features shipped in Chromium this year.",
@@ -2838,24 +2965,23 @@
       "title": "Zach Leatherman",
       "feedUrl": "https://www.zachleat.com/web/feed/",
       "siteUrl": "https://www.zachleat.com/web/feed/atom.xml",
-      "articles": [
-        {
-          "id": "https://www.zachleat.com/web/npm-audit-report/",
-          "author": null,
-          "description": "Meaningful Audits are Important\nLook at these two npm audit outputs generated this morning and tell me which project is more secure:\n$ npm audit\n# uh… 521 lines of vulnerability reports truncated\n78 vulnerabilities (7 low, 23 moderate, 46 high, 2 critical)\n$ npm audit\nfound 0 vulnerabilities\nWhich project is more secure? The one with 0 vulnerabilities, right? Not necessarily!\nThe former was created from a fresh create-gatsby command to make a Gatsby project. The latter was created from a fresh create-next-app to create a Next.js project (defaults selected for both).\nSpicy take incoming: both Next.js and Gatsby have similarly egregious security footprints but Next sweeps their vulnerability reports under the rug.\nDependency Hide and Seek\nnext (v16.4.6 at time of writing) bypasses node_modul…",
-          "link": "https://www.zachleat.com/web/npm-audit-report/",
-          "publishedOn": "2026-11-24T06:00:00.000Z",
-          "wordCount": null,
-          "title": "Your Tools are Hiding npm Audits from You",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "xkcd.com",
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3341/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/observatory.png\" title=\"And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.\" alt=\"And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.\" />",
+          "link": "https://xkcd.com/3341/",
+          "publishedOn": "2026-12-23T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Observatory",
+          "imageUrl": null
+        },
         {
           "id": "https://xkcd.com/3340/",
           "author": null,

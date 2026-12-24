@@ -2,10 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T04:19:05.404Z</updated>
+    <updated>2026-12-24T04:26:31.252Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[AI Performance and Performance Engineering]]></title>
+        <id>https://calendar.perfplanet.com/?p=3225</id>
+        <link href="https://calendar.perfplanet.com/2026/ai-performance-engineering/"/>
+        <updated>2026-12-24T04:10:41.000Z</updated>
+        <summary type="html"><![CDATA[Historic View In A Short History of Performance Engineering, my observation was that, after a new technology appears, significant time passes before performance engineering matures for that technology. While everybody says that changes happen faster nowadays, we still see the same pattern with Artificial Intelligence (AI). Of course, AI has its own long and very […]]]></summary>
+        <author>
+            <name>Alex Podelko</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GTA.js: A reimplementation of the 1997 Grand Theft Auto in JavaScript+WebGL (2026.11.25 @ devs.gent)]]></title>
+        <id>https://www.bram.us/?p=37179</id>
+        <link href="https://www.bram.us/2026/12/23/gta-js-a-reimplementation-of-the-1997-grand-theft-auto-in-javascriptwebgl-2026-11-25-devs-gent/"/>
+        <updated>2026-12-23T21:31:26.000Z</updated>
+        <summary type="html"><![CDATA[On Nov 25, 2026 I gave a (very last minute) talk at the devs.gent November meetup in Ghent about GTA.js — a side project I built over October and November (and first announced back in October) that reimplements the original 1997 Grand Theft Auto engine in JavaScript and WebGL.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Styling the Navigation (2026.06.12 @ CSS Day Breakout)]]></title>
+        <id>https://www.bram.us/?p=37172</id>
+        <link href="https://www.bram.us/2026/12/23/styling-the-navigation-2026-06-12-css-day-breakout/"/>
+        <updated>2026-12-23T20:56:12.000Z</updated>
+        <summary type="html"><![CDATA[On Day 2 of CSS Day 2026 (Jun 12, 2026), Noam Rosenthal and I hosted a breakout session called “Styling the Navigation” in the CSS Day breakout room. The session was a first public pitch of our work on declarative route and navigation matching in CSS — exploring things like @route, @navigation, and new link-matching pseudo-classes in the WIP css-navigation-1 spec.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anchors Aweigh! (2026.06.13 @ CSS Cafe)]]></title>
+        <id>https://www.bram.us/?p=37168</id>
+        <link href="https://www.bram.us/2026/12/23/anchors-aweigh-2026-06-13-css-cafe/"/>
+        <updated>2026-12-23T20:31:55.000Z</updated>
+        <summary type="html"><![CDATA[On Jun 13, 2026 — right after CSS Day — I gave a talk at the in-person CSS Cafe pop-up meetup in Amsterdam (unlike my last-minute CSS Day slot, this one was actually pre-planned 😉). The talk was called “Anchors Aweigh!” and covered CSS Anchor Positioning.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cranking View Transitions up to 11 (2026.06.11 @ CSS Day)]]></title>
+        <id>https://www.bram.us/?p=37152</id>
+        <link href="https://www.bram.us/2026/12/23/cranking-view-transitions-up-to-11-2026-06-11-css-day/"/>
+        <updated>2026-12-23T20:17:43.000Z</updated>
+        <summary type="html"><![CDATA[Back in June I was in Amsterdam for CSS Day 2026, where I stepped in at the last minute to give a talk on pushing the View Transition API to its limits. While writing my recent post on interruptible View Transitions I realized I had completely forgotten to publish a write-up for this one 😅 — so here I am, finally making up for that!]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[People using Google’s AI often use it to do battle with public services]]></title>
+        <id>http://loosemore.com/?p=672</id>
+        <link href="https://loosemore.com/2026/12/23/people-using-googles-ai-often-use-it-to-do-battle-with-public-services/"/>
+        <updated>2026-12-23T14:09:59.000Z</updated>
+        <summary type="html"><![CDATA[Google has just published a big study of what people use its AI for. It covers 46 million conversations with Gemini, mostly from September 2026. If you run a public service, I’d recommend giving page 22 a read. In the US, ‘government and civic tasks’ get more than 25 times the share of AI conversations […]]]></summary>
+        <author>
+            <name>Tom Loosemore</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web-Perf Wednesday 023 – Test Third-Party Scripts on Real Pages]]></title>
+        <id>https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/</id>
+        <link href="https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/"/>
+        <updated>2026-12-23T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[TalksMedia shows why third-party scripts need testing on the publisher pages where they run; Prebid and Safari provide practical follow-ups.]]></summary>
+        <author>
+            <name>CSS Wizardry</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ghost of the WebPerf past]]></title>
         <id>https://calendar.perfplanet.com/?p=3223</id>
@@ -14,6 +84,35 @@
         <summary type="html"><![CDATA[We, the people who build browsers, hate breaking backwards compatibility. One of the things that’s more difficult than adding web features is removing them (hi XSLT, happy holidays!). But sometimes we do deprecate things. I thought I’d enjoy walking through a few of the dead features. But more specifically: the ones that were born as […]]]></summary>
         <author>
             <name>Noam Rosenthal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Use CSS to enforce the use of the <code>lang</code> attribute]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/23/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/23/"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Eric W. Bailey
+It is 2026 and many web experiences are still missing the lang attribute.
+You don’t have to take my word for it, either. It is one of the biggest categories of programatically detectable accessibility issues, according to WebAIM’s Millions report. The 2025 edition of the Web Almanac also cites that ~15% of all sites are also missing it.
+This stinks, because adding this little attribute and the relevant value has a great impact:
+Helps to programatically set the language of an entire experience, for better browser translation efforts,
+Instructs screen readers how to pronounce content,
+Helps inform OS spellchecking,
+Creates better browser automatic hyphenation results,
+Guides the browser to generate accurate quotation marks and ligatures,
+Helps with font and glyph selection …]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Observatory]]></title>
+        <id>https://xkcd.com/3341/</id>
+        <link href="https://xkcd.com/3341/"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/observatory.png" title="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." alt="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -106,6 +205,16 @@ A pattern I have noticed when people create elements like disclosure widgets or 
         <summary type="html"><![CDATA[I only use nice pencils and pens now and nothing can stop me!]]></summary>
         <author>
             <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The details element]]></title>
+        <id>https://heydonworks.com/article/the-details-element/</id>
+        <link href="https://heydonworks.com/article/the-details-element/"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An unofficial guide to the HTML details element]]></summary>
+        <author>
+            <name>HeydonWorks</name>
         </author>
     </entry>
     <entry>
@@ -447,6 +556,16 @@ However, if we check the Network Panel in DevTools, we'll see that the image did
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The del element]]></title>
+        <id>https://heydonworks.com/article/the-del-element/</id>
+        <link href="https://heydonworks.com/article/the-del-element/"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An unofficial guide to the HTML del element]]></summary>
+        <author>
+            <name>HeydonWorks</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Contemporary Web Architecture]]></title>
         <id>https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/</id>
         <link href="https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/"/>
@@ -570,6 +689,16 @@ This happened to me earlier this year when I was working on an AI-assisted tutor
         <summary type="html"><![CDATA[Listening to musical mashups takes me back to some good ol' times on the internet!]]></summary>
         <author>
             <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The dd element]]></title>
+        <id>https://heydonworks.com/article/the-dd-element/</id>
+        <link href="https://heydonworks.com/article/the-dd-element/"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An unofficial guide to the HTML dd element]]></summary>
+        <author>
+            <name>HeydonWorks</name>
         </author>
     </entry>
     <entry>
@@ -974,6 +1103,16 @@ Let's teleport us all back to the times when saying "HTML5" was considered cutti
         <summary type="html"><![CDATA[I want to enthusiastically recommend reading Refactoring English by Michael Lynch. It's full of short, to-the-point lessons on improving your technical writing.]]></summary>
         <author>
             <name>Joel Hawksley</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The datalist element]]></title>
+        <id>https://heydonworks.com/article/the-datalist-element/</id>
+        <link href="https://heydonworks.com/article/the-datalist-element/"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An unofficial guide to the HTML datalist element]]></summary>
+        <author>
+            <name>HeydonWorks</name>
         </author>
     </entry>
     <entry>
@@ -1662,6 +1801,16 @@ We'll build it as a progressive enhancement: the basic navigation works first, a
         <summary type="html"><![CDATA[Our websites are our spaces to do whatever you want with them, for better or for worse!]]></summary>
         <author>
             <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The command element]]></title>
+        <id>https://heydonworks.com/article/the-command-element/</id>
+        <link href="https://heydonworks.com/article/the-command-element/"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An unofficial guide to the HTML command element]]></summary>
+        <author>
+            <name>HeydonWorks</name>
         </author>
     </entry>
     <entry>
@@ -2674,6 +2823,16 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Hybrid Props For Custom Elements]]></title>
+        <id>https://heydonworks.com/article/hybrid-props-for-custom-elements/</id>
+        <link href="https://heydonworks.com/article/hybrid-props-for-custom-elements/"/>
+        <updated>2026-11-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Hybrid props that take Boolean values and overrides.]]></summary>
+        <author>
+            <name>HeydonWorks</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Mixin Zen Garden]]></title>
         <id>https://patrickbrosset.com/lab/mixins-zen-garden/</id>
         <link href="https://patrickbrosset.com/lab/mixins-zen-garden/"/>
@@ -2728,48 +2887,6 @@ So, instead of just returning the value red, a mi…]]></summary>
         <summary type="html"><![CDATA[After a blue wave, the “crypto president” can’t save bitcoin’s price, Washington is bracing for subpoenas, and a Trump-linked company distances itself]]></summary>
         <author>
             <name>Molly White</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ladybird is freakin’ awesome!]]></title>
-        <id>https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/</id>
-        <link href="https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/"/>
-        <updated>2026-11-24T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I have to hand it to Andreas Kling’s chatbot, it really got the vibes just right with the Ladybird web browser. I honestly didn’t think a chatbot was capable of slopping out a renderer of this quality. I was wrong to discriminate against chatbots. […]]]></summary>
-        <author>
-            <name>dbushell.com (blog)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your Tools are Hiding npm Audits from You]]></title>
-        <id>https://www.zachleat.com/web/npm-audit-report/</id>
-        <link href="https://www.zachleat.com/web/npm-audit-report/"/>
-        <updated>2026-11-24T06:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Meaningful Audits are Important
-Look at these two npm audit outputs generated this morning and tell me which project is more secure:
-$ npm audit
-# uh… 521 lines of vulnerability reports truncated
-78 vulnerabilities (7 low, 23 moderate, 46 high, 2 critical)
-$ npm audit
-found 0 vulnerabilities
-Which project is more secure? The one with 0 vulnerabilities, right? Not necessarily!
-The former was created from a fresh create-gatsby command to make a Gatsby project. The latter was created from a fresh create-next-app to create a Next.js project (defaults selected for both).
-Spicy take incoming: both Next.js and Gatsby have similarly egregious security footprints but Next sweeps their vulnerability reports under the rug.
-Dependency Hide and Seek
-next (v16.4.6 at time of writing) bypasses node_modul…]]></summary>
-        <author>
-            <name>Zach Leatherman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What’s !important Newsletter #22]]></title>
-        <id>https://css-tricks.com/?post_type=newsletters&amp;p=398637</id>
-        <link href="https://css-tricks.com/newsletter/whats-important-22/"/>
-        <updated>2026-11-23T19:33:31.000Z</updated>
-        <summary type="html"><![CDATA[Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!
-What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
 </feed>
