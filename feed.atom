@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T04:26:31.252Z</updated>
+    <updated>2026-12-25T04:04:41.588Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Fix me, fix me not: debugging CLS with AI agents]]></title>
+        <id>https://calendar.perfplanet.com/?p=3227</id>
+        <link href="https://calendar.perfplanet.com/2026/fix-me-fix-me-not-debugging-cls-with-ai-agents/"/>
+        <updated>2026-12-24T22:03:33.000Z</updated>
+        <summary type="html"><![CDATA[Cumulative Layout Shift (CLS) problems aren’t hard to spot, and there are plenty of tools that will point them out. The hard part is reproducing the shift, because CLS lives in edge cases: the device nobody on the team tests on, or a visitor outside your main market on a slightly slower connection. Until recently, […]]]></summary>
+        <author>
+            <name>Ivailo Hristov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can we “prove” a browser spec?]]></title>
+        <id>http://nolanlawson.com/?p=20005</id>
+        <link href="https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/"/>
+        <updated>2026-12-24T18:53:25.000Z</updated>
+        <summary type="html"><![CDATA[There’s been a lot of hubbub around formal methods these days, in particular Lean as well as Rust-like mishmashes like Rattle and Blood. It makes sense: LLMs are really good at doing the tedious parts of programming, and the more tedious and formal a language is, the fewer ways the LLM can mess it…]]></summary>
+        <author>
+            <name>Nolan Lawson</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AI Performance and Performance Engineering]]></title>
         <id>https://calendar.perfplanet.com/?p=3225</id>
@@ -14,6 +34,29 @@
         <summary type="html"><![CDATA[Historic View In A Short History of Performance Engineering, my observation was that, after a new technology appears, significant time passes before performance engineering matures for that technology. While everybody says that changes happen faster nowadays, we still see the same pattern with Artificial Intelligence (AI). Of course, AI has its own long and very […]]]></summary>
         <author>
             <name>Alex Podelko</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aria-label all the things?!]]></title>
+        <id>https://htmhell.dev/adventcalendar/2026/24/</id>
+        <link href="https://htmhell.dev/adventcalendar/2026/24/"/>
+        <updated>2026-12-24T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[by Heather Migliorisi
+
+Lately, I’ve noticed a drastic increase in the use of the aria-label attribute in sites when I am reviewing them for accessibility. And it’s not just me, WebAIM’s one million (an accessibility report card for the top one million web sites) reported a 28% increase in the use of ARIA labels and descriptions in the past year. I’ve even seen a site where aria-label is used on every (EVERY!!) html element in the body and it contained the exact same content as the text of the element. Clearly, this attribute is being added in earnest because developers think they’re helping, but as we all know: the road to html hell is paved with good intentions.
+So, what is Accessible Rich Internet Applications (ARIA) and why am I mad at aria-label? ARIA a set of roles, states and propert…]]></summary>
+        <author>
+            <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wrapping up Blogvent 2026]]></title>
+        <id>https://cassidoo.co/post/blogvent-wrap-up-2026/</id>
+        <link href="https://cassidoo.co/post/blogvent-wrap-up-2026/"/>
+        <updated>2026-12-24T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Don't be sad that Blogvent is over, be happy that Blogvent happened. Here's all the posts I wrote in December 2026!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -103,6 +146,16 @@ Guides the browser to generate accurate quotation marks and ligatures,
 Helps with font and glyph selection …]]></summary>
         <author>
             <name>HTMHell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Survey results: Would you go back to a pre-LLM world/industry?]]></title>
+        <id>https://cassidoo.co/post/pre-llm-world-survey/</id>
+        <link href="https://cassidoo.co/post/pre-llm-world-survey/"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I surveyed nearly 1500 developers to ask if they'd go back to a world before LLMs. Here's what they said!]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
@@ -2749,80 +2802,6 @@ I can’t make up my mind which one of the first two I prefer, but then I realis
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
-        <id>https://css-tricks.com/?p=398743</id>
-        <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
-        <updated>2026-11-25T15:32:42.000Z</updated>
-        <summary type="html"><![CDATA[Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.
-We’re going full 2013-meets-2026 with an art-directed piece that …
-RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[There’s hope on the other side (and a crass black friday sale!)]]></title>
-        <id>https://www.baldurbjarnason.com/2026/theres-hope-on-the-other-side/</id>
-        <link href="https://www.baldurbjarnason.com/2026/theres-hope-on-the-other-side/"/>
-        <updated>2026-11-25T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Much of what I’ve been writing about lately looks quite depressing. If you look through my last few posts, each looks more depressing than the other.
-“AI” causing widespread deskilling which is likely to lower our pay.
-Algorithms leading people to censor themselves.
-How our job has been changed so that it no longer depends on our expertise and instead puts us in a position of incompetence.
-How unions don’t fix employers (still useful, though).
-That software developers, largely, aren’t doing so well.
-These are not uplifting essays and, as everything everywhere looks increasingly dire, it’s reasonable to ask why?
-Why put yourself through this?
-Why dive into topics where people are mostly kind of miserable?
-Why look into the void when you don’t have to?
-Well…
-Because there’s hope on the other…]]></summary>
-        <author>
-            <name>Baldur Bjarnason's Notes on the Web</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Style Queries as Conditional Modifiers]]></title>
-        <id>https://css-tricks.com/?p=398126</id>
-        <link href="https://css-tricks.com/css-style-queries-as-conditional-modifiers/"/>
-        <updated>2026-11-25T14:06:34.000Z</updated>
-        <summary type="html"><![CDATA[Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.
-Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Web-Perf Wednesday 019 – Firefox Ships Dictionary Compression]]></title>
-        <id>https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/</id>
-        <link href="https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/"/>
-        <updated>2026-11-25T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Firefox 161 adds Compression Dictionary Transport, making much smaller repeat downloads worth testing while browser support remains limited.]]></summary>
-        <author>
-            <name>CSS Wizardry</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI agents: a new dimension of disintermediation]]></title>
-        <id>http://loosemore.com/?p=648</id>
-        <link href="https://loosemore.com/2026/11/25/ai-agents-a-new-dimension-of-disintermediation/"/>
-        <updated>2026-11-25T10:05:50.000Z</updated>
-        <summary type="html"><![CDATA[“Meta has committed to a voluntary monitoring and reporting scheme with the ICO to ensure we can scrutinise the technology, the user experience and feedback as it is developing.” The Information Commission’s Office will receive ‘voluntary’ insight from Meta into Muse‘s UK launch. The UK regulators seem to understand the potential significance of personal AI […]]]></summary>
-        <author>
-            <name>Tom Loosemore</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The year the web industry gave up]]></title>
-        <id>https://dbushell.com/2026/11/25/web-industry/</id>
-        <link href="https://dbushell.com/2026/11/25/web-industry/"/>
-        <updated>2026-11-25T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I’ve been drafting my personal “year in review” and one topic stood out as needing its own follow-up. So let’s get that out of the way! Twenty twenty six, what an uneventful year, eh? That’s sarcasm. The entire year has been nothing but incessant chatbot addicts toking their token pipes and […]]]></summary>
-        <author>
-            <name>dbushell.com (blog)</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Hybrid Props For Custom Elements]]></title>
         <id>https://heydonworks.com/article/hybrid-props-for-custom-elements/</id>
         <link href="https://heydonworks.com/article/hybrid-props-for-custom-elements/"/>
@@ -2830,63 +2809,6 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         <summary type="html"><![CDATA[Hybrid props that take Boolean values and overrides.]]></summary>
         <author>
             <name>HeydonWorks</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mixin Zen Garden]]></title>
-        <id>https://patrickbrosset.com/lab/mixins-zen-garden/</id>
-        <link href="https://patrickbrosset.com/lab/mixins-zen-garden/"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The beauty of CSS mixins]]></title>
-        <id>https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/</id>
-        <link href="https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I've been playing with CSS mixins recently, and I'm super excited about what this new CSS construct will bring to the way we write CSS. I think the CSS we'll write when CSS mixins are available will look very different from the CSS we write today.
-What's a mixin?
-In its simplest form, a mixin is a named piece of CSS code that you define once and can reuse elsewhere in a style sheet. In that sense, it's very similar to a custom property (also known as a CSS variable) or a CSS function.
-The big difference is what mixins can hold:
-A custom property holds a single value (or part of a value).
-A CSS function is similar: it can only be used as part of a CSS property value.
-A mixin, however, holds any number of declarations, including nested rules.
-So, instead of just returning the value red, a mi…]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mixin Zen Garden]]></title>
-        <id>https://patrickbrosset.com/lab/mixins-zen-garden</id>
-        <link href="https://patrickbrosset.com/lab/mixins-zen-garden"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.]]></summary>
-        <author>
-            <name>Patrick Brosset</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cesium Atom]]></title>
-        <id>https://xkcd.com/3329/</id>
-        <link href="https://xkcd.com/3329/"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/cesium_atom.png" title="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." alt="We've all chipped in to buy the retiring committee chair a gold-plated cesium atom." />]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Issue 112 – We have a lot of advisers]]></title>
-        <id>6b03593abfe0f805d55a7500</id>
-        <link href="https://www.citationneeded.news/issue-112/"/>
-        <updated>2026-11-24T17:05:51.000Z</updated>
-        <summary type="html"><![CDATA[After a blue wave, the “crypto president” can’t save bitcoin’s price, Washington is bracing for subpoenas, and a Trump-linked company distances itself]]></summary>
-        <author>
-            <name>Molly White</name>
         </author>
     </entry>
 </feed>

@@ -12,6 +12,16 @@
       "siteUrl": "https://htmhell.dev/feed.xml",
       "articles": [
         {
+          "id": "https://htmhell.dev/adventcalendar/2026/24/",
+          "author": null,
+          "description": "by Heather Migliorisi\n\nLately, I’ve noticed a drastic increase in the use of the aria-label attribute in sites when I am reviewing them for accessibility. And it’s not just me, WebAIM’s one million (an accessibility report card for the top one million web sites) reported a 28% increase in the use of ARIA labels and descriptions in the past year. I’ve even seen a site where aria-label is used on every (EVERY!!) html element in the body and it contained the exact same content as the text of the element. Clearly, this attribute is being added in earnest because developers think they’re helping, but as we all know: the road to html hell is paved with good intentions.\nSo, what is Accessible Rich Internet Applications (ARIA) and why am I mad at aria-label? ARIA a set of roles, states and propert…",
+          "link": "https://htmhell.dev/adventcalendar/2026/24/",
+          "publishedOn": "2026-12-24T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Aria-label all the things?!",
+          "imageUrl": null
+        },
+        {
           "id": "https://htmhell.dev/adventcalendar/2026/23/",
           "author": null,
           "description": "by Eric W. Bailey\nIt is 2026 and many web experiences are still missing the lang attribute.\nYou don’t have to take my word for it, either. It is one of the biggest categories of programatically detectable accessibility issues, according to WebAIM’s Millions report. The 2025 edition of the Web Almanac also cites that ~15% of all sites are also missing it.\nThis stinks, because adding this little attribute and the relevant value has a great impact:\nHelps to programatically set the language of an entire experience, for better browser translation efforts,\nInstructs screen readers how to pronounce content,\nHelps inform OS spellchecking,\nCreates better browser automatic hyphenation results,\nGuides the browser to generate accurate quotation marks and ligatures,\nHelps with font and glyph selection …",
@@ -283,16 +293,6 @@
           "wordCount": null,
           "title": "Brief winter snow",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.baldurbjarnason.com/2026/theres-hope-on-the-other-side/",
-          "author": null,
-          "description": "Much of what I’ve been writing about lately looks quite depressing. If you look through my last few posts, each looks more depressing than the other.\n“AI” causing widespread deskilling which is likely to lower our pay.\nAlgorithms leading people to censor themselves.\nHow our job has been changed so that it no longer depends on our expertise and instead puts us in a position of incompetence.\nHow unions don’t fix employers (still useful, though).\nThat software developers, largely, aren’t doing so well.\nThese are not uplifting essays and, as everything everywhere looks increasingly dire, it’s reasonable to ask why?\nWhy put yourself through this?\nWhy dive into topics where people are mostly kind of miserable?\nWhy look into the void when you don’t have to?\nWell…\nBecause there’s hope on the other…",
-          "link": "https://www.baldurbjarnason.com/2026/theres-hope-on-the-other-side/",
-          "publishedOn": "2026-11-25T15:00:00.000Z",
-          "wordCount": null,
-          "title": "There’s hope on the other side (and a crass black friday sale!)",
-          "imageUrl": null
         }
       ]
     },
@@ -442,6 +442,16 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3227",
+          "author": "Ivailo Hristov",
+          "description": "Cumulative Layout Shift (CLS) problems aren’t hard to spot, and there are plenty of tools that will point them out. The hard part is reproducing the shift, because CLS lives in edge cases: the device nobody on the team tests on, or a visitor outside your main market on a slightly slower connection. Until recently, […]",
+          "link": "https://calendar.perfplanet.com/2026/fix-me-fix-me-not-debugging-cls-with-ai-agents/",
+          "publishedOn": "2026-12-24T22:03:33.000Z",
+          "wordCount": null,
+          "title": "Fix me, fix me not: debugging CLS with AI agents",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3225",
           "author": "Alex Podelko",
@@ -689,6 +699,26 @@
       "feedUrl": "https://cassidoo.co/rss.xml",
       "siteUrl": "https://cassidoo.co/",
       "articles": [
+        {
+          "id": "https://cassidoo.co/post/blogvent-wrap-up-2026/",
+          "author": null,
+          "description": "Don't be sad that Blogvent is over, be happy that Blogvent happened. Here's all the posts I wrote in December 2026!",
+          "link": "https://cassidoo.co/post/blogvent-wrap-up-2026/",
+          "publishedOn": "2026-12-24T00:00:00.000Z",
+          "wordCount": 584,
+          "title": "Wrapping up Blogvent 2026",
+          "imageUrl": "https://cassidoo.co/og-image/blogvent-wrap-up-2026.png"
+        },
+        {
+          "id": "https://cassidoo.co/post/pre-llm-world-survey/",
+          "author": null,
+          "description": "I surveyed nearly 1500 developers to ask if they'd go back to a world before LLMs. Here's what they said!",
+          "link": "https://cassidoo.co/post/pre-llm-world-survey/",
+          "publishedOn": "2026-12-23T00:00:00.000Z",
+          "wordCount": 1515,
+          "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+          "imageUrl": "https://cassidoo.co/og-image/pre-llm-world-survey.png"
+        },
         {
           "id": "https://cassidoo.co/post/writing-utensil-snob-part-3/",
           "author": null,
@@ -1144,36 +1174,6 @@
           "wordCount": 2535,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398743",
-          "author": "Geoff Graham",
-          "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-          "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1714,
-          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
-            "length": "15516421",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398126",
-          "author": "Kevin Powell",
-          "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
-          "publishedOn": "2026-11-25T14:06:34.000Z",
-          "wordCount": 3483,
-          "title": "Style Queries as Conditional Modifiers",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
-            "length": "5847089",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
         }
       ]
     },
@@ -1220,16 +1220,6 @@
           "publishedOn": "2026-12-02T12:00:00.000Z",
           "wordCount": null,
           "title": "Web-Perf Wednesday 020 – Prebid Cuts Repeated Auction Work",
-          "imageUrl": null
-        },
-        {
-          "id": "https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/",
-          "author": null,
-          "description": "Firefox 161 adds Compression Dictionary Transport, making much smaller repeat downloads worth testing while browser support remains limited.",
-          "link": "https://csswizardry.com/2026/11/web-perf-wednesday-019-firefox-ships-dictionary-compression/",
-          "publishedOn": "2026-11-25T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Web-Perf Wednesday 019 – Firefox Ships Dictionary Compression",
           "imageUrl": null
         }
       ]
@@ -1284,16 +1274,6 @@
           "wordCount": 3172,
           "title": "Noscript November challenge",
           "imageUrl": "https://dbushell.com/images/articles/2026-11-30-no-javascript-november-challenge.png"
-        },
-        {
-          "id": "https://dbushell.com/2026/11/25/web-industry/",
-          "author": null,
-          "description": "I’ve been drafting my personal “year in review” and one topic stood out as needing its own follow-up. So let’s get that out of the way! Twenty twenty six, what an uneventful year, eh? That’s sarcasm. The entire year has been nothing but incessant chatbot addicts toking their token pipes and […]",
-          "link": "https://dbushell.com/2026/11/25/web-industry/",
-          "publishedOn": "2026-11-25T10:00:00.000Z",
-          "wordCount": 2641,
-          "title": "The year the web industry gave up",
-          "imageUrl": "https://dbushell.com/images/articles/2026-11-25-web-industry.png"
         }
       ]
     },
@@ -1953,16 +1933,6 @@
           "wordCount": 3280,
           "title": "My first agentic purchase. Rubicon crossed.",
           "imageUrl": "https://loosemore.com/wp-content/uploads/2026/12/pxl_20261207_151540180.jpg"
-        },
-        {
-          "id": "http://loosemore.com/?p=648",
-          "author": "Tom Loosemore",
-          "description": "“Meta has committed to a voluntary monitoring and reporting scheme with the ICO to ensure we can scrutinise the technology, the user experience and feedback as it is developing.” The Information Commission’s Office will receive ‘voluntary’ insight from Meta into Muse‘s UK launch. The UK regulators seem to understand the potential significance of personal AI […]",
-          "link": "https://loosemore.com/2026/11/25/ai-agents-a-new-dimension-of-disintermediation/",
-          "publishedOn": "2026-11-25T10:05:50.000Z",
-          "wordCount": 3379,
-          "title": "AI agents: a new dimension of disintermediation",
-          "imageUrl": "https://loosemore.com/wp-content/uploads/2026/11/38292.png"
         }
       ]
     },
@@ -2047,7 +2017,18 @@
       "title": "Read the Tea Leaves",
       "feedUrl": "https://nolanlawson.com/feed/",
       "siteUrl": "https://nolanlawson.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "http://nolanlawson.com/?p=20005",
+          "author": "Nolan Lawson",
+          "description": "There’s been a lot of hubbub around formal methods these days, in particular Lean as well as Rust-like mishmashes like Rattle and Blood. It makes sense: LLMs are really good at doing the tedious parts of programming, and the more tedious and formal a language is, the fewer ways the LLM can mess it…",
+          "link": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+          "publishedOn": "2026-12-24T18:53:25.000Z",
+          "wordCount": null,
+          "title": "Can we “prove” a browser spec?",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Noncombatant",
@@ -2228,36 +2209,6 @@
           "publishedOn": "2026-11-27T00:00:00.000Z",
           "wordCount": null,
           "title": "BeatPad",
-          "imageUrl": null
-        },
-        {
-          "id": "https://patrickbrosset.com/lab/mixins-zen-garden/",
-          "author": null,
-          "description": "An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.",
-          "link": "https://patrickbrosset.com/lab/mixins-zen-garden/",
-          "publishedOn": "2026-11-25T00:00:00.000Z",
-          "wordCount": 977,
-          "title": "Mixin Zen Garden",
-          "imageUrl": null
-        },
-        {
-          "id": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
-          "author": null,
-          "description": "I've been playing with CSS mixins recently, and I'm super excited about what this new CSS construct will bring to the way we write CSS. I think the CSS we'll write when CSS mixins are available will look very different from the CSS we write today.\nWhat's a mixin?\nIn its simplest form, a mixin is a named piece of CSS code that you define once and can reuse elsewhere in a style sheet. In that sense, it's very similar to a custom property (also known as a CSS variable) or a CSS function.\nThe big difference is what mixins can hold:\nA custom property holds a single value (or part of a value).\nA CSS function is similar: it can only be used as part of a CSS property value.\nA mixin, however, holds any number of declarations, including nested rules.\nSo, instead of just returning the value red, a mi…",
-          "link": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
-          "publishedOn": "2026-11-25T00:00:00.000Z",
-          "wordCount": 2064,
-          "title": "The beauty of CSS mixins",
-          "imageUrl": "/assets/mixin-zen-garden.png"
-        },
-        {
-          "id": "https://patrickbrosset.com/lab/mixins-zen-garden",
-          "author": null,
-          "description": "An experiment heavily inspired by the CSS Zen Garden, showcasing the use of CSS mixins for theming. To learn more, read The beauty of CSS mixins first.",
-          "link": "https://patrickbrosset.com/lab/mixins-zen-garden",
-          "publishedOn": "2026-11-25T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Mixin Zen Garden",
           "imageUrl": null
         }
       ]
@@ -2768,16 +2719,6 @@
           "wordCount": null,
           "title": "Trump’s crypto company scrambles to save a loan backed by its own token",
           "imageUrl": null
-        },
-        {
-          "id": "6b03593abfe0f805d55a7500",
-          "author": "Molly White",
-          "description": "After a blue wave, the “crypto president” can’t save bitcoin’s price, Washington is bracing for subpoenas, and a Trump-linked company distances itself",
-          "link": "https://www.citationneeded.news/issue-112/",
-          "publishedOn": "2026-11-24T17:05:51.000Z",
-          "wordCount": null,
-          "title": "Issue 112 – We have a lot of advisers",
-          "imageUrl": null
         }
       ]
     },
@@ -3100,16 +3041,6 @@
           "publishedOn": "2026-11-27T00:00:00.000Z",
           "wordCount": null,
           "title": "Tiny Squirrels",
-          "imageUrl": null
-        },
-        {
-          "id": "https://xkcd.com/3329/",
-          "author": null,
-          "description": "<img src=\"https://imgs.xkcd.com/comics/cesium_atom.png\" title=\"We've all chipped in to buy the retiring committee chair a gold-plated cesium atom.\" alt=\"We've all chipped in to buy the retiring committee chair a gold-plated cesium atom.\" />",
-          "link": "https://xkcd.com/3329/",
-          "publishedOn": "2026-11-25T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Cesium Atom",
           "imageUrl": null
         }
       ]
