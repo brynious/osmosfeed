@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T04:04:41.588Z</updated>
+    <updated>2026-12-26T04:02:50.875Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Triple Slit Experiment]]></title>
+        <id>https://xkcd.com/3342/</id>
+        <link href="https://xkcd.com/3342/"/>
+        <updated>2026-12-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" title="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Fix me, fix me not: debugging CLS with AI agents]]></title>
         <id>https://calendar.perfplanet.com/?p=3227</id>
@@ -2754,51 +2764,6 @@ Most of us are in an industry where it is our job to look for mistakes or find t
 It's amazing what a minor, trivial boost in happiness can dramatically increase empathy, generosity, and positive social behavior toward strangers. Give more dimes.]]></summary>
         <author>
             <name>Burton Smith</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Redesign Notes: ReadWriteWeb Theme & Using Claude]]></title>
-        <id>https://ricmac.org/?p=10006762</id>
-        <link href="https://ricmac.org/2026/11/26/redesign-notes-readwriteweb-theme-using-claude/"/>
-        <updated>2026-11-26T12:15:57.000Z</updated>
-        <summary type="html"><![CDATA[Why I redesigned my personal website using a classic ReadWriteWeb theme from 2009. Also, how I used Claude to do this.
-The post Redesign Notes: ReadWriteWeb Theme & Using Claude appeared first on Richard MacManus.]]></summary>
-        <author>
-            <name>Richard MacManus</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Select Styling Specimens [link]]]></title>
-        <id>2026-11-26-b2e11563</id>
-        <link href="https://remysharp.com/links/2026-11-26-b2e11563"/>
-        <updated>2026-11-26T10:08:25.000Z</updated>
-        <summary type="html"><![CDATA[Simon points an LLM to create every variation of ways a select box can be styled - because (and I'd agree), Chrome's select box is ugly.
-This is the kind of tedium that LLMs should be used for (though I wonder if it could, or would have been created using code pre-LLM era… 🤷).
-I'll be pinching that style and adding to my mini bank of CSS tweaks - Lea's outline trick being another one.
-Original link: simonwillison.net/[…]/select-styling]]></summary>
-        <author>
-            <name>remy sharp's b:log</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The web is losing its personality]]></title>
-        <id>https://ishadeed.com/article/web-personality/</id>
-        <link href="https://ishadeed.com/article/web-personality/"/>
-        <updated>2026-11-26T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A look at why websites started to look the same, and how we got here.]]></summary>
-        <author>
-            <name>Ahmad Shadeed</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Brief winter snow]]></title>
-        <id>https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/</id>
-        <link href="https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/"/>
-        <updated>2026-11-25T16:05:00.000Z</updated>
-        <summary type="html"><![CDATA[Snow came and went here in Hveragerði, but not without me capturing a few shots of horses in snow.
-I can’t make up my mind which one of the first two I prefer, but then I realised I don’t have to choose. I can just publish both.]]></summary>
-        <author>
-            <name>Baldur Bjarnason's Notes on the Web</name>
         </author>
     </entry>
     <entry>

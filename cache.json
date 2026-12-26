@@ -283,16 +283,6 @@
           "wordCount": null,
           "title": "Black Friday sale!",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/",
-          "author": null,
-          "description": "Snow came and went here in Hveragerði, but not without me capturing a few shots of horses in snow.\nI can’t make up my mind which one of the first two I prefer, but then I realised I don’t have to choose. I can just publish both.",
-          "link": "https://www.baldurbjarnason.com/notes/photos/brief-winter-snow/",
-          "publishedOn": "2026-11-25T16:05:00.000Z",
-          "wordCount": null,
-          "title": "Brief winter snow",
-          "imageUrl": null
         }
       ]
     },
@@ -1817,16 +1807,6 @@
           "wordCount": 4425,
           "title": "Designing a navigation in the browser",
           "imageUrl": "https://ishadeed.com/assets/design-in-the-browser-nav/thumb.jpg"
-        },
-        {
-          "id": "https://ishadeed.com/article/web-personality/",
-          "author": null,
-          "description": "A look at why websites started to look the same, and how we got here.",
-          "link": "https://ishadeed.com/article/web-personality/",
-          "publishedOn": "2026-11-26T00:00:00.000Z",
-          "wordCount": 5405,
-          "title": "The web is losing its personality",
-          "imageUrl": "https://ishadeed.com/assets/web-personality/thumb.jpg"
         }
       ]
     },
@@ -2366,16 +2346,6 @@
           "wordCount": 1734,
           "title": "On FFConf 2026 [blog]",
           "imageUrl": "https://remysharp.com/images/ffconf-speakers-2026.avif"
-        },
-        {
-          "id": "2026-11-26-b2e11563",
-          "author": null,
-          "description": "Simon points an LLM to create every variation of ways a select box can be styled - because (and I'd agree), Chrome's select box is ugly.\nThis is the kind of tedium that LLMs should be used for (though I wonder if it could, or would have been created using code pre-LLM era… 🤷).\nI'll be pinching that style and adding to my mini bank of CSS tweaks - Lea's outline trick being another one.\nOriginal link: simonwillison.net/[…]/select-styling",
-          "link": "https://remysharp.com/links/2026-11-26-b2e11563",
-          "publishedOn": "2026-11-26T10:08:25.000Z",
-          "wordCount": 620,
-          "title": "Select Styling Specimens [link]",
-          "imageUrl": null
         }
       ]
     },
@@ -2383,18 +2353,7 @@
       "title": "Richard MacManus",
       "feedUrl": "https://ricmac.org/feed/",
       "siteUrl": "https://ricmac.org/",
-      "articles": [
-        {
-          "id": "https://ricmac.org/?p=10006762",
-          "author": "Richard MacManus",
-          "description": "Why I redesigned my personal website using a classic ReadWriteWeb theme from 2009. Also, how I used Claude to do this.\nThe post Redesign Notes: ReadWriteWeb Theme & Using Claude appeared first on Richard MacManus.",
-          "link": "https://ricmac.org/2026/11/26/redesign-notes-readwriteweb-theme-using-claude/",
-          "publishedOn": "2026-11-26T12:15:57.000Z",
-          "wordCount": 3010,
-          "title": "Redesign Notes: ReadWriteWeb Theme & Using Claude",
-          "imageUrl": "https://ricmac.org/wp-content/uploads/2026/11/rww-theme-1280x720-1.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "rviscomi.dev",
@@ -2913,6 +2872,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3342/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/triple_slit_experiment.png\" title=\"Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.\" alt=\"Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.\" />",
+          "link": "https://xkcd.com/3342/",
+          "publishedOn": "2026-12-25T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Triple Slit Experiment",
+          "imageUrl": null
+        },
         {
           "id": "https://xkcd.com/3341/",
           "author": null,
