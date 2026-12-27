@@ -273,16 +273,6 @@
           "wordCount": null,
           "title": "The Poverty of Software",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.baldurbjarnason.com/2026/black-friday-2026/",
-          "author": null,
-          "description": "This sale is now over. Original post is below.\nFor this Black Friday I’m offering a 50% discount on my books, the premium newsletter, and the bundle that includes all of both.\nFor those of us who are making a living selling books and the like, this sale is the most important one of the year. Today’s sales are what pays for much of our bills. So, I would really appreciate it if you could spread the word where you can, not just about my sale, but the sales of others whose writing you like and want to see more of.\nFor many, this is the make-or-break day for the coming months.\nAnd if you aren’t in the position to buy something outright, I also have a Liberapay profile for donations. For those of you who want to support the newsletter, podcast, or YouTube channel, but can’t spare as much.\n\nEboo…",
-          "link": "https://www.baldurbjarnason.com/2026/black-friday-2026/",
-          "publishedOn": "2026-11-27T11:15:00.000Z",
-          "wordCount": null,
-          "title": "Black Friday sale!",
-          "imageUrl": null
         }
       ]
     },
@@ -1281,16 +1271,6 @@
           "wordCount": null,
           "title": "Making Your Data-Intensive Custom Elements Faster",
           "imageUrl": null
-        },
-        {
-          "id": "https://dev.to/stuffbreaker/give-more-dimes-3bmp",
-          "author": "Burton Smith",
-          "description": "When I used to teach martial arts, one of the things we would discuss is the \"warm glow\" effect (or contagious positivity). One of the ways we would reinforce the point was with the 1972 psychology experiment by Alice Isen and Paul Levin involving some loose change and a payphone.\nI know I'm dating myself a little here, but back in the day when we used payphones, after hanging up the phone we always did one thing - check the coin return to see if the phone accidentally returned our money or someone forgot to collect their change.\nThis experiment tapped into that behavior to see what happens when people do find something in there. The test was simple:\nResearchers watched people using public phone booths in shopping malls. For some of the unsuspecting callers, the researchers secretly planted a dime (10¢) in the coin return slot to give them a small, pleasant surprise.\nRight as each person stepped out of the phone booth, an actor working with the researchers walked past and \"accidentally\" dropped a folder full of papers onto the ground.\nRoughly 88% (14 out of 16) of the people who found the coin stopped to help pick up the papers, compared to only 4% (1 out of 25) of the people who did not find a coin.\nMost of us are in an industry where it is our job to look for mistakes or find the shortcomings in others' work, which can make hard to recognize the positives and forget what affect small acts of kindness can have one someone.\nIt's amazing what a minor, trivial boost in happiness can dramatically increase empathy, generosity, and positive social behavior toward strangers. Give more dimes.",
-          "link": "https://dev.to/stuffbreaker/give-more-dimes-3bmp",
-          "publishedOn": "2026-11-26T22:34:08.000Z",
-          "wordCount": 1607,
-          "title": "Give More Dimes",
-          "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyn1cy07e8aqp0r6bgixm.jpg"
         }
       ]
     },
@@ -1401,7 +1381,18 @@
       "title": "Matthew Somerville",
       "feedUrl": "https://dracos.co.uk/feed/",
       "siteUrl": "https://dracos.co.uk/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://dracos.co.uk/wrote/asns-of-note/",
+          "author": null,
+          "description": "Some networks I have blocked this year",
+          "link": "https://dracos.co.uk/wrote/asns-of-note/",
+          "publishedOn": "2026-12-26T12:38:00.000Z",
+          "wordCount": null,
+          "title": "ASNs of note",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "eieio.games",
@@ -2073,36 +2064,6 @@
           "wordCount": null,
           "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
           "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-          "author": null,
-          "description": "In comments to Politico regarding our open letter, the European Commission acknowledged the letter and noted that browsers are “effectively the entry point to the web” and one of the main ways publishers reach readers. They went on to say that “browser competition is one of the priorities of the Digital Markets Act”. The EU Commission also stated it is in talks to ensure rival browsers “can effectively compete” with Safari on iPhones and iPads.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\n# An Extraordinary Coalition in Defence of the Web\nThe letter has garnered incredible support. We want to say a massive thank you to all the organisations, businesses and individuals that have stepped forward to defend the web's ability to compete fairly as an open platform for cons…",
-          "link": "https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/ja/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-          "author": null,
-          "description": "In comments to Politico regarding our open letter, the European Commission acknowledged the letter and noted that browsers are “effectively the entry point to the web” and one of the main ways publishers reach readers. They went on to say that “browser competition is one of the priorities of the Digital Markets Act”. The EU Commission also stated it is in talks to ensure rival browsers “can effectively compete” with Safari on iPhones and iPads.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\n# An Extraordinary Coalition in Defence of the Web\nThe letter has garnered incredible support. We want to say a massive thank you to all the organisations, businesses and individuals that have stepped forward to defend the web's ability to compete fairly as an open platform for cons…",
-          "link": "https://open-web-advocacy.org/ja/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-          "author": null,
-          "description": "In comments to Politico regarding our open letter, the European Commission acknowledged the letter and noted that browsers are “effectively the entry point to the web” and one of the main ways publishers reach readers. They went on to say that “browser competition is one of the priorities of the Digital Markets Act”. The EU Commission also stated it is in talks to ensure rival browsers “can effectively compete” with Safari on iPhones and iPads.\nShare and join the conversation: Mastodon, LinkedIn, Bluesky and X.\n# An Extraordinary Coalition in Defence of the Web\nThe letter has garnered incredible support. We want to say a massive thank you to all the organisations, businesses and individuals that have stepped forward to defend the web's ability to compete fairly as an open platform for cons…",
-          "link": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Commission Responds, Declares Browser Competition a Digital Markets Act Priority",
-          "imageUrl": null
         }
       ]
     },
@@ -2170,26 +2131,6 @@
           "wordCount": 1827,
           "title": "What if your SVG could take arguments?",
           "imageUrl": "/assets/link-params.avif"
-        },
-        {
-          "id": "https://patrickbrosset.com/lab/beatpad/",
-          "author": null,
-          "description": "A beat maker pad that works with touch, mouse, and keyboard. Sample sounds from the microphone, tweak every pad, and use it as a WebMIDI controller for a DAW like GarageBand.",
-          "link": "https://patrickbrosset.com/lab/beatpad/",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": 214,
-          "title": "BeatPad",
-          "imageUrl": null
-        },
-        {
-          "id": "https://patrickbrosset.com/lab/beatpad",
-          "author": null,
-          "description": "A beat maker pad that works with touch, mouse, and keyboard. Sample sounds from the microphone, tweak every pad, and use it as a WebMIDI controller for a DAW like GarageBand.",
-          "link": "https://patrickbrosset.com/lab/beatpad",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": null,
-          "title": "BeatPad",
-          "imageUrl": null
         }
       ]
     },
@@ -2277,26 +2218,6 @@
           "wordCount": null,
           "title": "Another Q&A with JavaScript for Everyone author, Mat Marquis",
           "imageUrl": null
-        },
-        {
-          "id": "https://piccalil.li/the-index/208/?ref=main-rss-feed",
-          "author": "Andy Bell",
-          "description": "A round-up of round-ups of Black Friday deals\nIt's that time of year again! Let's have a look at the deals we, and our much loved community are offering this year. It's the most important time of year for independents, so let's give them our support 💛\nButton sounds\nJosh Comeau is here producing the goods, yet again. The CRT effect he's achieved is delightful too.\nIf your strategy is the same as everyone else’s, it’s not a strategy\nPavel here with plenty of sage advice on how to navigate an industry in flux.\nThe beauty of CSS mixins\nAside from $ variables I think mixins are the main thing I miss from Sass. This is going to be a very useful addition to CSS!\nThe Intl API: the best browser API you're not using\nKilian is one of the best in the biz at explaining APIs and this API really does reduce the need for third party dependencies.\nAs the credits roll on the AI industry, now is the time re-evaluate its use in your organisation\nThings are not going well for the AI industry! I think it's time to reverse the mandates now, rather than waiting for the inevitable burst.\nSponsor message\n\nGet all of our courses for half price!\nWe're not just a newsletter, but also a design and tech education publisher and until December 4, you can save a massive 50% off all of our courses. It's the lowest price any of the courses have been since pre-orders.\nEvery course purchase is distributed equally between author and publisher. Anything we keep gets invested right back into Piccalilli to provide as much free education as possible.\nGet half price courses",
-          "link": "https://piccalil.li/the-index/208/?ref=main-rss-feed",
-          "publishedOn": "2026-11-27T01:55:00.000Z",
-          "wordCount": null,
-          "title": "The Index: Issue #208",
-          "imageUrl": null
-        },
-        {
-          "id": "https://piccalil.li/links/black-friday-deals-2026/?ref=main-rss-feed",
-          "author": "Andy Bell",
-          "description": "The independent education community are really coming together this year to give each other a foot-up. It's in response to the bad times we've gone through and we've ended up becoming a nice, tight community.\nWe're all determined to push on in 2027 and give you, the readers, the good stuff as we navigate more and more change in our industry. The tighter the industry community is, the better for everyone. Us independent educators and publishers won't stop and will try to be at the centre of that.\nTraditionally, we've done a round up of Black Friday deals on Black Friday itself here, but this year, we're mixing it up a bit. We're rounding up the other round-ups. The hope is to give as many as possible a signal boost at what is the most important time of year.\nIf you can, support independents so we can all move into 2027 with a boost. We all win then 💛\nCSS-Tricks\nOur very good friends over at CSS-Tricks have compiled a big collection of courses and resources, broken down by discipline for you to browse through. They have also released a new book that's on sale too!\nSara Soueidan\nSara's list is focused on front-end, design systems and accessibility, which is very handy for those looking for a more filtered collection.\nBrad Frost\nBrad has an important message about community too in his round-up, followed by a vast array of independent educator's course sales.\nBaldur Bjarnason\nI like the intro to Baldur's list. He's covered a lot of the grim, but there's a lot to be hopeful for too!\nSpecial mentions\nWe just want to link out to a couple of deals that you might have missed too:\nPolyPane (our favourite development browser) has a great, up to 25% discount running\nYou can get Every Layout for half price\nDeclan created a handy thread of deals on Bluesky\nLastly, here's our deals 👇\n\n        \nCheck it out!",
-          "link": "https://piccalil.li/links/black-friday-deals-2026/?ref=main-rss-feed",
-          "publishedOn": "2026-11-27T00:55:00.000Z",
-          "wordCount": null,
-          "title": "A round-up of round-ups of Black Friday deals",
-          "imageUrl": null
         }
       ]
     },
@@ -2336,16 +2257,6 @@
           "wordCount": 802,
           "title": "Death of the Author [book]",
           "imageUrl": null
-        },
-        {
-          "id": "on-ffconf-2026",
-          "author": null,
-          "description": "It's been two weeks since the latest FFConf and I've been busy to the point that I've not had a huge amount of time to let it all sink in.\nAt the after-party often people ask are we glad now it's all done, but there's always the last 5% to be done after the event - and it's all critical. Admittedly that split is more like 1:5 between me and Julie - Julie has some of the last payments to make (speakers), sorting out dates for 2027 and a number of other bits that I'm hidden from.\nDue to timing, it was also Julie's birthday on Wednesday and I returned to work on Thursday, so I can see why I've not had a huge amount of time to reflect.\nThat all said, let's have a go.",
-          "link": "https://remysharp.com/2026/11/27/on-ffconf-2026",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": 1734,
-          "title": "On FFConf 2026 [blog]",
-          "imageUrl": "https://remysharp.com/images/ffconf-speakers-2026.avif"
         }
       ]
     },
@@ -3000,16 +2911,6 @@
           "publishedOn": "2026-11-30T00:00:00.000Z",
           "wordCount": null,
           "title": "Home Advice",
-          "imageUrl": null
-        },
-        {
-          "id": "https://xkcd.com/3330/",
-          "author": null,
-          "description": "<img src=\"https://imgs.xkcd.com/comics/tiny_squirrels.png\" title=\"It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.\" alt=\"It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.\" />",
-          "link": "https://xkcd.com/3330/",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Tiny Squirrels",
           "imageUrl": null
         }
       ]
