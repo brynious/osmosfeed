@@ -2,10 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-27T03:45:50.171Z</updated>
+    <updated>2026-12-28T04:09:30.409Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Vibe Check №44]]></title>
+        <id>https://daverupert.com/2026/12/vibe-check-44/</id>
+        <link href="https://daverupert.com/2026/12/vibe-check-44/"/>
+        <updated>2026-12-27T22:33:00.000Z</updated>
+        <summary type="html"><![CDATA[It’s been a Fall to remember around the Rupert household. I know an entire semester has passed since my last update and we’ve already passed the threshold of Winter and are hurtling into the new year, but it’s worth it to me to remember a rather musical season of life.
+I’m also in Arizona for Christmas at my in-laws and I locked my work computer in a safe in Austin, my kids are fully entertained by cousins, so I’ve got some spare time and brain cells to spend on blogging.
+Otis got Weezer’d!
+I took my son Otis to see Weezer and this happened…
+
+We bought our Weezer tickets earlier in the year. Otis was looking forward to the concert all year but on that fateful Sunday Otis was in bed at 5:45pm sick and the concert started at 7pm. My wife even suggested I invite a friend instead, but no. Hell…]]></summary>
+        <author>
+            <name>daverupert.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ASNs of note]]></title>
         <id>https://dracos.co.uk/wrote/asns-of-note/</id>
@@ -14,6 +29,23 @@
         <summary type="html"><![CDATA[Some networks I have blocked this year]]></summary>
         <author>
             <name>Matthew Somerville</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Twelve Days of Murder [book]]]></title>
+        <id>the-twelve-days-of-murder</id>
+        <link href="https://remysharp.com/books/2026/the-twelve-days-of-murder"/>
+        <updated>2026-12-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Recommended somewhere, and decent fun. Probably a 3.5 rating in reality.
+I'd read somewhere that the book had taken inspiration, or maybe had an air of And Then There Were None - and it definitely smacked of a good Agatha Christie novel.
+However, the characters did read as fairly shallow (not their character, but the richness on the pages), which actually meant that there were two characters that I really couldn't recall and kept getting confused as to which was which (Sam and Leo - both well off men in a soft life of privilege - which is actually a large part of the story).
+This confusion did eventually peter out (though I suspect that was purely due to the length of the book, distinction through repetition) and it stopped being a tripping point.
+The story is: group of posh wealthy students plus our protagonist (not wealthy, not a toff) start their own murder mystery club (not solving, but playing out) during university, one of them goes missing (not a spoiler) and a decade later they're invited to re-unite, maybe to get past the past or maybe … for something more sinister (dun-dun-duh).
+I mentioned two of the male characters, the women on the other hand, although drawn out rather trope-like, were distinct and easier to follow, perhaps stereotypes, but that really isn't the goal of the book.
+The book is separated in to Parts, and when it got to "The Truth" part, instead of being a murder mystery, it's actually a psychopathic murderer which, I guess is more believable but I would have been happy with an Agatha Christie/Scooby Doo moment for the ending rather than something I could believe happened today. I think I prefer the more "classic"/older style of murder mysteries in that sense.
+A good romp that had me wanting to read more in each sitting, even if it took my half the book to actually start distinguishing the (male) characters apart.]]></summary>
+        <author>
+            <name>remy sharp's b:log</name>
         </author>
     </entry>
     <entry>
@@ -186,6 +218,16 @@ Helps with font and glyph selection …]]></summary>
         <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/observatory.png" title="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." alt="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." />]]></summary>
         <author>
             <name>xkcd.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The details element]]></title>
+        <id>https://ellyloel.com/the-details-element/</id>
+        <link href="https://ellyloel.com/the-details-element/"/>
+        <updated>2026-12-22T23:04:53.000Z</updated>
+        <summary type="html"><![CDATA[View link]]></summary>
+        <author>
+            <name>Elly Loel</name>
         </author>
     </entry>
     <entry>
@@ -2567,20 +2609,6 @@ This post appeared first on https://blog.tomayac.com/2026/11/29/on-the-2026-gene
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Poverty of Software]]></title>
-        <id>https://www.baldurbjarnason.com/2026/poverty-of-software/</id>
-        <link href="https://www.baldurbjarnason.com/2026/poverty-of-software/"/>
-        <updated>2026-11-28T14:12:00.000Z</updated>
-        <summary type="html"><![CDATA[One of my major frustrations with the modern software environment is how little we have of actually useful and productive software, outside a few highly specific niches.
-We have had an overabundance of Software-as-a-Service “offerings” which usually do little more than wrap a shitty, generic UI around a poorly-thought-out data model
-We’ve also seen a steady deterioration in our preexisting “actually productive” software. WordPress is a mess. Word is now a messy, unreliable cloud-local hybrid. Lightroom and Photoshop now directly compromise the integrity of professional work by constantly pushing “AI” when it isn’t needed.
-But what also annoys me, even as we face an explosion of generative pap are the obvious gaps in the market.
-Like content management systems and ecommerce sites, for examp…]]></summary>
-        <author>
-            <name>Baldur Bjarnason's Notes on the Web</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[UI style guides]]></title>
         <id>https://aresluna.org/ui-style-guides</id>
         <link href="https://aresluna.org/ui-style-guides"/>
@@ -2588,17 +2616,6 @@ Like content management systems and ecommerce sites, for examp…]]></summary>
         <summary type="html"><![CDATA[A library of every single UI style guide and guideline document]]></summary>
         <author>
             <name>Aresluna</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
-        <id>https://css-tricks.com/?p=398761</id>
-        <link href="https://css-tricks.com/using-light-dark-without-getting-caught-out/"/>
-        <updated>2026-11-27T16:01:31.000Z</updated>
-        <summary type="html"><![CDATA[I honestly hadn't thought about "getting caught" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.
-Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
     <entry>

@@ -263,18 +263,7 @@
       "title": "Baldur Bjarnason's Notes on the Web",
       "feedUrl": "http://www.baldurbjarnason.com/feed.xml",
       "siteUrl": "https://feedpress.superfeedr.com/",
-      "articles": [
-        {
-          "id": "https://www.baldurbjarnason.com/2026/poverty-of-software/",
-          "author": null,
-          "description": "One of my major frustrations with the modern software environment is how little we have of actually useful and productive software, outside a few highly specific niches.\nWe have had an overabundance of Software-as-a-Service “offerings” which usually do little more than wrap a shitty, generic UI around a poorly-thought-out data model\nWe’ve also seen a steady deterioration in our preexisting “actually productive” software. WordPress is a mess. Word is now a messy, unreliable cloud-local hybrid. Lightroom and Photoshop now directly compromise the integrity of professional work by constantly pushing “AI” when it isn’t needed.\nBut what also annoys me, even as we face an explosion of generative pap are the obvious gaps in the market.\nLike content management systems and ecommerce sites, for examp…",
-          "link": "https://www.baldurbjarnason.com/2026/poverty-of-software/",
-          "publishedOn": "2026-11-28T14:12:00.000Z",
-          "wordCount": null,
-          "title": "The Poverty of Software",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Jack Franklin",
@@ -1144,16 +1133,6 @@
           "wordCount": 3133,
           "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398761",
-          "author": "Geoff Graham",
-          "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-          "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2535,
-          "title": "Using light-dark() without getting caught out",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         }
       ]
     },
@@ -1208,7 +1187,18 @@
       "title": "daverupert.com",
       "feedUrl": "https://daverupert.com/atom.xml",
       "siteUrl": "https://daverupert.com",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://daverupert.com/2026/12/vibe-check-44/",
+          "author": null,
+          "description": "It’s been a Fall to remember around the Rupert household. I know an entire semester has passed since my last update and we’ve already passed the threshold of Winter and are hurtling into the new year, but it’s worth it to me to remember a rather musical season of life.\nI’m also in Arizona for Christmas at my in-laws and I locked my work computer in a safe in Austin, my kids are fully entertained by cousins, so I’ve got some spare time and brain cells to spend on blogging.\nOtis got Weezer’d!\nI took my son Otis to see Weezer and this happened…\n\nWe bought our Weezer tickets earlier in the year. Otis was looking forward to the concert all year but on that fateful Sunday Otis was in bed at 5:45pm sick and the concert started at 7pm. My wife even suggested I invite a friend instead, but no. Hell…",
+          "link": "https://daverupert.com/2026/12/vibe-check-44/",
+          "publishedOn": "2026-12-27T22:33:00.000Z",
+          "wordCount": 3261,
+          "title": "Vibe Check №44",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "dbushell.com (blog)",
@@ -1405,6 +1395,16 @@
       "feedUrl": "https://ellyloel.com/feed.atom",
       "siteUrl": "https://ellyloel.com/feed.atom",
       "articles": [
+        {
+          "id": "https://ellyloel.com/the-details-element/",
+          "author": null,
+          "description": "View link",
+          "link": "https://ellyloel.com/the-details-element/",
+          "publishedOn": "2026-12-22T23:04:53.000Z",
+          "wordCount": null,
+          "title": "The details element",
+          "imageUrl": null
+        },
         {
           "id": "https://ellyloel.com/adobe-must-die/",
           "author": null,
@@ -2238,6 +2238,16 @@
       "feedUrl": "https://remysharp.com/feed.xml",
       "siteUrl": "https://remysharp.com",
       "articles": [
+        {
+          "id": "the-twelve-days-of-murder",
+          "author": null,
+          "description": "Recommended somewhere, and decent fun. Probably a 3.5 rating in reality.\nI'd read somewhere that the book had taken inspiration, or maybe had an air of And Then There Were None - and it definitely smacked of a good Agatha Christie novel.\nHowever, the characters did read as fairly shallow (not their character, but the richness on the pages), which actually meant that there were two characters that I really couldn't recall and kept getting confused as to which was which (Sam and Leo - both well off men in a soft life of privilege - which is actually a large part of the story).\nThis confusion did eventually peter out (though I suspect that was purely due to the length of the book, distinction through repetition) and it stopped being a tripping point.\nThe story is: group of posh wealthy students plus our protagonist (not wealthy, not a toff) start their own murder mystery club (not solving, but playing out) during university, one of them goes missing (not a spoiler) and a decade later they're invited to re-unite, maybe to get past the past or maybe … for something more sinister (dun-dun-duh).\nI mentioned two of the male characters, the women on the other hand, although drawn out rather trope-like, were distinct and easier to follow, perhaps stereotypes, but that really isn't the goal of the book.\nThe book is separated in to Parts, and when it got to \"The Truth\" part, instead of being a murder mystery, it's actually a psychopathic murderer which, I guess is more believable but I would have been happy with an Agatha Christie/Scooby Doo moment for the ending rather than something I could believe happened today. I think I prefer the more \"classic\"/older style of murder mysteries in that sense.\nA good romp that had me wanting to read more in each sitting, even if it took my half the book to actually start distinguishing the (male) characters apart.",
+          "link": "https://remysharp.com/books/2026/the-twelve-days-of-murder",
+          "publishedOn": "2026-12-26T00:00:00.000Z",
+          "wordCount": null,
+          "title": "The Twelve Days of Murder [book]",
+          "imageUrl": null
+        },
         {
           "id": "small-things-like-these",
           "author": null,
