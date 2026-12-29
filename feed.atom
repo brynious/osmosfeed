@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-28T04:09:30.409Z</updated>
+    <updated>2026-12-29T05:30:27.116Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Punch Card Wreath]]></title>
+        <id>https://chriscoyier.net/?p=30127</id>
+        <link href="https://chriscoyier.net/2026/12/28/punch-card-wreath/"/>
+        <updated>2026-12-28T14:53:09.000Z</updated>
+        <summary type="html"><![CDATA[My mom mentioned off-hand a weird quirk in computer science history: punch card wreathes. Like, literal holiday wreathes. Surely you know that the very first computer programs were written as punch cards. I found a good blog post about it from Dave Tabler: In 1928, IBM introduced a standard punched card format of 80 columns, […]]]></summary>
+        <author>
+            <name>Chris Coyier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Making the Skyview Pebble watchface]]></title>
+        <id>https://cassidoo.co/post/skyview-pebble/</id>
+        <link href="https://cassidoo.co/post/skyview-pebble/"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I made a watchface for the latest Pebble watches, called Skyview! Here's how I did it.]]></summary>
+        <author>
+            <name>Cassidy Williams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Leap Seconds]]></title>
+        <id>https://xkcd.com/3343/</id>
+        <link href="https://xkcd.com/3343/"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/leap_seconds.png" title="Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule." alt="Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Vibe Check №44]]></title>
         <id>https://daverupert.com/2026/12/vibe-check-44/</id>
@@ -2573,39 +2603,6 @@ The AI assistant that never clocks out (and doesn’t live on your laptop)
 AI agents are …]]></summary>
         <author>
             <name>Stefan Judis Web Development</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show them the lie]]></title>
-        <id>https://gomakethings.com/articles/show-them-the-lie/</id>
-        <link href="https://gomakethings.com/articles/show-them-the-lie/"/>
-        <updated>2026-11-29T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Lately, I’ve been hearing more in leftist media about the idea of solidarity with people want to harm you or people you care about but are actually victims of the same oppressive systems you are.
-There’s basically two schools of thought…
- Show no quarter. Punch all Nazis. The only path to victory is class solidarity.  I believe in class solidarity, but also in punching Nazis and not tolerating intolerance.]]></summary>
-        <author>
-            <name>Go Make Things</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[On the 2026 general elections in Spain]]></title>
-        <id>https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/</id>
-        <link href="https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/"/>
-        <updated>2026-11-29T10:55:43.000Z</updated>
-        <summary type="html"><![CDATA[I'm but a mere immigrant in Spain 🇪🇸—albeit, I guess, a mostly welcome one, as they throw the Beckham law at me and call me an expat—but as such, I can't vote in the #29N elections. If you can, please do your best in the #Elecciones29N and keep us on track toward a world with climate action, renter protection, immigration friendliness, calling out injustice, and, with greetings from the German #FCKAfD movement: #FCKVox. ¡Gracias!
-This post appeared first on https://blog.tomayac.com/2026/11/29/on-the-2026-general-elections-in-spain/.]]></summary>
-        <author>
-            <name>Blogccasion</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trump’s crypto company scrambles to save a loan backed by its own token]]></title>
-        <id>6b0b2cfebfe0f805d55ae68a</id>
-        <link href="https://www.citationneeded.news/world-liberty-dolomite-loan/"/>
-        <updated>2026-11-29T01:34:00.000Z</updated>
-        <summary type="html"><![CDATA[To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.]]></summary>
-        <author>
-            <name>Molly White</name>
         </author>
     </entry>
     <entry>
