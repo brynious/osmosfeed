@@ -2,10 +2,68 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T05:30:27.116Z</updated>
+    <updated>2026-12-30T04:28:52.424Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2026 year-end blog review]]></title>
+        <id>http://nolanlawson.com/?p=20006</id>
+        <link href="https://nolanlawson.com/2026/12/29/2026-year-end-blog-review/"/>
+        <updated>2026-12-29T23:40:40.000Z</updated>
+        <summary type="html"><![CDATA[It’s become cliché to say that 2026 was a tumultuous year where everything changed about software development. So I won’t belabor that point. When frogs are raining from the sky, the seas have started boiling, and dogs and cats are living together, it gets kind of boring to mention it for the…]]></summary>
+        <author>
+            <name>Nolan Lawson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 book review]]></title>
+        <id>http://nolanlawson.com/?p=16181</id>
+        <link href="https://nolanlawson.com/2026/12/29/2026-book-review/"/>
+        <updated>2026-12-29T20:46:59.000Z</updated>
+        <summary type="html"><![CDATA[I said recently that I believe it’s important these days to find sources of artistic nourishment outside of the lukewarm, easily-digestible goo extruded by AI agents. And I still believe that. I’m not a perfect embodiment of this principle, and I certainly spent a lot of time this year reading…]]></summary>
+        <author>
+            <name>Nolan Lawson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Manual Vs. Automated Accessibility Testing: Where Each One Failed Me]]></title>
+        <id>https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/</id>
+        <link href="https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"/>
+        <updated>2026-12-29T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Mythili Raju)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026: the year in lists]]></title>
+        <id>https://localghost.dev/blog/2026-the-year-in-lists/</id>
+        <link href="https://localghost.dev/blog/2026-the-year-in-lists/"/>
+        <updated>2026-12-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[It's that time again!
+Skip to bits you care about:
+...blog posts
+...emails, and spam
+...conferences
+...social media
+...albums
+...gigs
+...games
+...books
+...TV shows
+...work
+See you next year
+It has been A Year.
+The depression cannon hit me pretty hard this year and I got quite burned out as a result. I also kept getting ill, and took a good few sick days (thank goodness for video games). It’s been hard work this week to even get myself to write this post - I really had to motivate myself to finish it off. My remaining crumb of sanity I owe to my patient husband; my very sympathetic manager; Lucia Caminos and Jason Duval; and my dog's eternal love of cuddles.
+...blog posts
+This year I wrote about:
+a very nerdy electronics project featuring an old Jubilee line door button
+redesigning my skyli…]]></summary>
+        <author>
+            <name>localghost</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Punch Card Wreath]]></title>
         <id>https://chriscoyier.net/?p=30127</id>
@@ -2510,99 +2568,6 @@ That's not the only way language tags can appear in HTML. If you want your web p
         <summary type="html"><![CDATA[I use multiple watches for multiple reasons, and it's been an interesting experiment.]]></summary>
         <author>
             <name>Cassidy Williams</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quick Holiday Project: DragonWood Rules]]></title>
-        <id>https://chriscoyier.net/?p=29997</id>
-        <link href="https://chriscoyier.net/2026/11/30/quick-holiday-project-dragonwood-rules/"/>
-        <updated>2026-11-30T15:13:43.000Z</updated>
-        <summary type="html"><![CDATA[I bought the game DragonWood on Marc Grabanski’s recommendation. We had our annual hang out and hike trip recently and this year we invites some extra dudes and their boys. We hiked, we ate, we hung out, and it was great. I saw Marc and his boy brought the game DragonWood, and while I didn’t […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Noscript November challenge]]></title>
-        <id>https://dbushell.com/2026/11/30/no-javascript-november-challenge/</id>
-        <link href="https://dbushell.com/2026/11/30/no-javascript-november-challenge/"/>
-        <updated>2026-11-30T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[For the entire month of November I blocked JavaScript by default in my web browser. The idea of “Noscript November”† came to me when I had to dismiss one of the Beeb’s incessant nag modals for the umpteenth time that day. Dear BBC: no I won’t sign up, but thank you accessibility team for a wonderful […]]]></summary>
-        <author>
-            <name>dbushell.com (blog)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Another Q&A with JavaScript for Everyone author, Mat Marquis]]></title>
-        <id>https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/?ref=main-rss-feed</id>
-        <link href="https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/?ref=main-rss-feed"/>
-        <updated>2026-11-30T14:55:00.000Z</updated>
-        <summary type="html"><![CDATA[FYI
-What, above anything else, encouraged you to pick up your text editor and do such a big update?
-Well, hubris was a factor, clearly. Maybe spite, if I'm being totally honest with myself.
-It wasn't that I was dissatisfied with the original launch version of JavaScript for Everyone, I can say that much without hesitation. Content-wise, I feel like things were in pretty good shape. Granted, there were a few things I'd wanted to cover that I knew I wouldn't have time to get to, and a few things that I only realized I should've covered after it had shipped — pretty standard "big project launch" stuff. There were some additions and updates based on feedback from folks who had already taken the course, like the coding exercises. I absolutely think New Game+ is stronger for it all, but I was st…]]></summary>
-        <author>
-            <name>Mat Marquis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
-        <id>https://css-tricks.com/?p=395601</id>
-        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
-        <updated>2026-11-30T14:51:09.000Z</updated>
-        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
-CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Preethi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Little Magic In December’s Hustle (2026 Wallpapers Edition)]]></title>
-        <id>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</id>
-        <link href="https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"/>
-        <updated>2026-11-30T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Home Advice]]></title>
-        <id>https://xkcd.com/3331/</id>
-        <link href="https://xkcd.com/3331/"/>
-        <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/home_advice.png" title="'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'" alt="'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'" />]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Web Weekly #204 (#blogPost)]]></title>
-        <id>https://www.stefanjudis.com/blog/web-weekly-204/</id>
-        <link href="https://www.stefanjudis.com/blog/web-weekly-204/"/>
-        <updated>2026-11-29T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Guten Tag! Guten Tag! 👋
-
-Have you heard of CSS mixins? Are you interested in using the interestfor attribute? And are you annoyed by Apple's iOS monopoly and would like things to change?
-Turn on the Web Weekly tune and find some answers below. Enjoy!
-::: song by="David" title="Ryan Beatty - Phantom" youtube="h5jxwuMbuTY"
-It's a smooth Elton John-esque modern easy listening song.
-:::
-Do you want to share your favorite song with the Web Weekly community? Hit reply; there are six more songs left in the queue.
-If you enjoy Web Weekly, share it with your friends and family.
-🦋 Bluesky
-🐘 Mastodon
-💼 LinkedIn
-A quick "repost" really helps this indie newsletter out. Thank you! ❤️
-
-      
-          
-Sponsored
-The AI assistant that never clocks out (and doesn’t live on your laptop)
-
-AI agents are …]]></summary>
-        <author>
-            <name>Stefan Judis Web Development</name>
         </author>
     </entry>
     <entry>
