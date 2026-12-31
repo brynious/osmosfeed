@@ -240,16 +240,6 @@
           "wordCount": 2060,
           "title": "Accessible Fallback HTML for Canvas Elements",
           "imageUrl": "https://www.htmhell.dev/images/og/advent26_2.png?s=171224"
-        },
-        {
-          "id": "https://htmhell.dev/adventcalendar/2026/1/",
-          "author": null,
-          "description": "by Terence Eden\nHere's a fun little historic mystery for HTML nerds.\nMost websites report the language they're written in using the lang attribute.\n<html lang=\"en-GB\">\nBut on the <meta> element, it's common to see:\n<meta content=\"en_GB\" property=\"og:locale\">\nWhy does that use an underscore rather than a hyphen?\nWhat is a language anyway?\nHere's how the lang attribute works:\n3.2.6.2 The lang and xml:lang attributes\n\nOK, so what is a valid BCP 47 language tag?\n6.  Character Set Considerations\n\nFor example, en is English. en-GB is British English and en-CA is Canadian English.  The two parts are separated by a hyphen.\nWhere else is language specificity useful?\nThat's not the only way language tags can appear in HTML. If you want your web page to show a little preview when you share it - perha…",
-          "link": "https://htmhell.dev/adventcalendar/2026/1/",
-          "publishedOn": "2026-12-01T00:00:00.000Z",
-          "wordCount": 855,
-          "title": "HTML esoterica - en-GB vs en_GB",
-          "imageUrl": "https://www.htmhell.dev/images/og/advent26_1.png?s=171224"
         }
       ]
     },
@@ -640,16 +630,6 @@
           "wordCount": null,
           "title": "Welcome to the UX Speed Museum",
           "imageUrl": null
-        },
-        {
-          "id": "https://calendar.perfplanet.com/?p=3179",
-          "author": "Mark Kimmerle",
-          "description": "As a developer, I’ve always thought of myself as the “accessibility guy,” not the “performance guy.” Semantic HTML and clean CSS were my bread and butter. Sure, accessibility and performance tend to overlap — you can’t think about alt text without looking at the nuances of <img> elements, you inherently reach for <details> and <summary> […]",
-          "link": "https://calendar.perfplanet.com/2026/not-the-performance-guy-taking-out-the-trash/",
-          "publishedOn": "2026-12-01T08:01:00.000Z",
-          "wordCount": null,
-          "title": "Not the Performance Guy: A Case Study in Taking Out the Trash",
-          "imageUrl": null
         }
       ]
     },
@@ -897,16 +877,6 @@
           "wordCount": null,
           "title": "Books my 3-year-old loves",
           "imageUrl": null
-        },
-        {
-          "id": "https://cassidoo.co/post/watches-2026/",
-          "author": null,
-          "description": "I use multiple watches for multiple reasons, and it's been an interesting experiment.",
-          "link": "https://cassidoo.co/post/watches-2026/",
-          "publishedOn": "2026-12-01T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Regular watches vs. Apple Watch vs. Pebble Watch",
-          "imageUrl": null
         }
       ]
     },
@@ -1137,6 +1107,16 @@
       "siteUrl": "https://csswizardry.com/",
       "articles": [
         {
+          "id": "https://csswizardry.com/2026/12/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce/",
+          "author": null,
+          "description": "Use a quiet week to make one lingering web performance bug easier for someone else to reproduce.",
+          "link": "https://csswizardry.com/2026/12/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce/",
+          "publishedOn": "2026-12-30T12:00:00.000Z",
+          "wordCount": 2877,
+          "title": "Web-Perf Wednesday 024 – Make One Performance Bug Easier to Reproduce",
+          "imageUrl": "https://csswizardry.com/img/css/masthead-small.jpg"
+        },
+        {
           "id": "https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/",
           "author": null,
           "description": "TalksMedia shows why third-party scripts need testing on the publisher pages where they run; Prebid and Safari provide practical follow-ups.",
@@ -1357,6 +1337,16 @@
       "feedUrl": "https://dracos.co.uk/feed/",
       "siteUrl": "https://dracos.co.uk/",
       "articles": [
+        {
+          "id": "https://dracos.co.uk/wrote/input-type-number-web-component/",
+          "author": null,
+          "description": "Turning the standard input into something a bit nicer to use",
+          "link": "https://dracos.co.uk/wrote/input-type-number-web-component/",
+          "publishedOn": "2026-12-30T19:37:00.000Z",
+          "wordCount": 406,
+          "title": "A web component for <input type=\"number\">",
+          "imageUrl": null
+        },
         {
           "id": "https://dracos.co.uk/wrote/asns-of-note/",
           "author": null,
@@ -2402,16 +2392,6 @@
           "wordCount": null,
           "title": "What moving to Post-Quantum Cryptography means for WebRTC",
           "imageUrl": null
-        },
-        {
-          "id": "https://webrtchacks.com/?p=5142",
-          "author": "Sam Bhattacharyya",
-          "description": "Sam Bhattacharyya puts WebGPU, WebGL, WASM, and WebNN to the test on a virtual background and walks through practical examples using LiteRT.js, Longpipe, and Dawn.\nThe post WebGPU Wins for WebRTC Video Effects appeared first on webrtcHacks.",
-          "link": "https://webrtchacks.com/webgpu-wins-for-webrtc-video-effects/",
-          "publishedOn": "2026-12-01T13:00:00.000Z",
-          "wordCount": null,
-          "title": "WebGPU Wins for WebRTC Video Effects",
-          "imageUrl": null
         }
       ]
     },
@@ -2443,6 +2423,21 @@
       "feedUrl": "https://www.bram.us/feed/",
       "siteUrl": "https://www.bram.us",
       "articles": [
+        {
+          "id": "https://www.bram.us/?p=37199",
+          "author": "Bramus!",
+          "description": "The Democorder is an open format + CLI recorder + editor web app (“The Democorder Studio”) + social platform for creating and sharing scripted, reproducible web demo recordings.",
+          "link": "https://www.bram.us/2026/12/30/the-democorder/",
+          "publishedOn": "2026-12-30T16:40:34.000Z",
+          "wordCount": 3810,
+          "title": "Introducing “The Democorder”: Scripted, Reproducible Web Demo Recordings",
+          "enclosure": {
+            "url": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/democorder-website.mp4",
+            "length": "7254150",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/democorder-website.jpg"
+        },
         {
           "id": "https://www.bram.us/?p=37179",
           "author": "Bramus!",
@@ -2574,16 +2569,6 @@
           "wordCount": 3622,
           "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain",
           "imageUrl": "https://www.citationneeded.news/content/images/size/w1200/2026/12/tmtg-collateral-chart.jpg"
-        },
-        {
-          "id": "6b0e351dbfe0f805d55b5664",
-          "author": "Molly White",
-          "description": "AI Financial borrowed against nearly all its WLFI tokens on a lending platform co-founded by a World Liberty Financial executive. Now the loan is in trouble.",
-          "link": "https://www.citationneeded.news/ai-financial-dolomite-concrete/",
-          "publishedOn": "2026-12-01T14:31:59.000Z",
-          "wordCount": null,
-          "title": "Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders",
-          "imageUrl": null
         }
       ]
     },
@@ -2720,21 +2705,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
-          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-          "publishedOn": "2026-12-01T10:00:00.000Z",
-          "wordCount": 6223,
-          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
         }
       ]
     },
@@ -2767,6 +2737,16 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://xkcd.com/3344/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/full_control.png\" title=\"Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.\" alt=\"Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.\" />",
+          "link": "https://xkcd.com/3344/",
+          "publishedOn": "2026-12-30T00:00:00.000Z",
+          "wordCount": 187,
+          "title": "Full Control",
+          "imageUrl": "https://imgs.xkcd.com/comics/full_control_2x.png"
+        },
         {
           "id": "https://xkcd.com/3343/",
           "author": null,

@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-30T04:28:52.424Z</updated>
+    <updated>2026-12-31T04:38:11.410Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[A web component for <input type="number">]]></title>
+        <id>https://dracos.co.uk/wrote/input-type-number-web-component/</id>
+        <link href="https://dracos.co.uk/wrote/input-type-number-web-component/"/>
+        <updated>2026-12-30T19:37:00.000Z</updated>
+        <summary type="html"><![CDATA[Turning the standard input into something a bit nicer to use]]></summary>
+        <author>
+            <name>Matthew Somerville</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing “The Democorder”: Scripted, Reproducible Web Demo Recordings]]></title>
+        <id>https://www.bram.us/?p=37199</id>
+        <link href="https://www.bram.us/2026/12/30/the-democorder/"/>
+        <updated>2026-12-30T16:40:34.000Z</updated>
+        <summary type="html"><![CDATA[The Democorder is an open format + CLI recorder + editor web app (“The Democorder Studio”) + social platform for creating and sharing scripted, reproducible web demo recordings.]]></summary>
+        <author>
+            <name>Bramus!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web-Perf Wednesday 024 – Make One Performance Bug Easier to Reproduce]]></title>
+        <id>https://csswizardry.com/2026/12/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce/</id>
+        <link href="https://csswizardry.com/2026/12/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce/"/>
+        <updated>2026-12-30T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Use a quiet week to make one lingering web performance bug easier for someone else to reproduce.]]></summary>
+        <author>
+            <name>CSS Wizardry</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Full Control]]></title>
+        <id>https://xkcd.com/3344/</id>
+        <link href="https://xkcd.com/3344/"/>
+        <updated>2026-12-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/full_control.png" title="Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all." alt="Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026 year-end blog review]]></title>
         <id>http://nolanlawson.com/?p=20006</id>
@@ -2491,83 +2531,6 @@ This is a critical opportunity to secure a future in which browsers, browser eng
 alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders]]></title>
-        <id>6b0e351dbfe0f805d55b5664</id>
-        <link href="https://www.citationneeded.news/ai-financial-dolomite-concrete/"/>
-        <updated>2026-12-01T14:31:59.000Z</updated>
-        <summary type="html"><![CDATA[AI Financial borrowed against nearly all its WLFI tokens on a lending platform co-founded by a World Liberty Financial executive. Now the loan is in trouble.]]></summary>
-        <author>
-            <name>Molly White</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WebGPU Wins for WebRTC Video Effects]]></title>
-        <id>https://webrtchacks.com/?p=5142</id>
-        <link href="https://webrtchacks.com/webgpu-wins-for-webrtc-video-effects/"/>
-        <updated>2026-12-01T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Sam Bhattacharyya puts WebGPU, WebGL, WASM, and WebNN to the test on a virtual background and walks through practical examples using LiteRT.js, Longpipe, and Dawn.
-The post WebGPU Wins for WebRTC Video Effects appeared first on webrtcHacks.]]></summary>
-        <author>
-            <name>Sam Bhattacharyya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
-        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
-        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
-        <updated>2026-12-01T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Not the Performance Guy: A Case Study in Taking Out the Trash]]></title>
-        <id>https://calendar.perfplanet.com/?p=3179</id>
-        <link href="https://calendar.perfplanet.com/2026/not-the-performance-guy-taking-out-the-trash/"/>
-        <updated>2026-12-01T08:01:00.000Z</updated>
-        <summary type="html"><![CDATA[As a developer, I’ve always thought of myself as the “accessibility guy,” not the “performance guy.” Semantic HTML and clean CSS were my bread and butter. Sure, accessibility and performance tend to overlap — you can’t think about alt text without looking at the nuances of <img> elements, you inherently reach for <details> and <summary> […]]]></summary>
-        <author>
-            <name>Mark Kimmerle</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HTML esoterica - en-GB vs en_GB]]></title>
-        <id>https://htmhell.dev/adventcalendar/2026/1/</id>
-        <link href="https://htmhell.dev/adventcalendar/2026/1/"/>
-        <updated>2026-12-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[by Terence Eden
-Here's a fun little historic mystery for HTML nerds.
-Most websites report the language they're written in using the lang attribute.
-<html lang="en-GB">
-But on the <meta> element, it's common to see:
-<meta content="en_GB" property="og:locale">
-Why does that use an underscore rather than a hyphen?
-What is a language anyway?
-Here's how the lang attribute works:
-3.2.6.2 The lang and xml:lang attributes
-
-OK, so what is a valid BCP 47 language tag?
-6.  Character Set Considerations
-
-For example, en is English. en-GB is British English and en-CA is Canadian English.  The two parts are separated by a hyphen.
-Where else is language specificity useful?
-That's not the only way language tags can appear in HTML. If you want your web page to show a little preview when you share it - perha…]]></summary>
-        <author>
-            <name>HTMHell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Regular watches vs. Apple Watch vs. Pebble Watch]]></title>
-        <id>https://cassidoo.co/post/watches-2026/</id>
-        <link href="https://cassidoo.co/post/watches-2026/"/>
-        <updated>2026-12-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I use multiple watches for multiple reasons, and it's been an interesting experiment.]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
         </author>
     </entry>
     <entry>
