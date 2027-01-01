@@ -230,16 +230,6 @@
           "wordCount": null,
           "title": "The struggle with the IME composition issue during form submit events",
           "imageUrl": null
-        },
-        {
-          "id": "https://htmhell.dev/adventcalendar/2026/2/",
-          "author": null,
-          "description": "by Rhiana Heppenstall\nCanvas, the Good, the Bad and the Inaccessible\nIf you’re a parent (or primary school teacher) you’re probably familiar with Readingeggs. A colourful, engaging, learning to read program with ants that sing and dance. Activities range from tapping the correct letter, matching words with their pictures, reading books and answering quiz questions.\nBack when it was being developed it was using Flash, which supported that fun, interactive mix of animations and activities. With the decline of Flash, especially for iOS apps, in 2010, the team quickly converted the hundreds and possibly thousands of activities and videos onto Canvas, an HTML element that can support this functionality. With it you are free to draw, add images, animations, sound effects and interactive elements…",
-          "link": "https://htmhell.dev/adventcalendar/2026/2/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": 2060,
-          "title": "Accessible Fallback HTML for Canvas Elements",
-          "imageUrl": "https://www.htmhell.dev/images/og/advent26_2.png?s=171224"
         }
       ]
     },
@@ -355,6 +345,16 @@
       "siteUrl": "https://brucelawson.co.uk",
       "articles": [
         {
+          "id": "https://brucelawson.co.uk/?p=16865",
+          "author": "Bruce",
+          "description": "It’s been another busy year. I’ve been to Brussels three times to speak to the European Commission about Big Tech, and Strasbourg to brief a Member of the European Parliament. There was an epic 2 day meeting between browser vendors, Open Web Advocacy, and Queen of the Digital Markets Act, Lucia Bonova and some of […]",
+          "link": "https://brucelawson.co.uk/2026/2026-brucefest-india-and-fighting-big-tech/",
+          "publishedOn": "2026-12-31T12:31:41.000Z",
+          "wordCount": 1585,
+          "title": "My 2026: BruceFest, India, and fighting Big Tech",
+          "imageUrl": "/wp-content/themes/HTML5/images/coast-icon.png"
+        },
+        {
           "id": "https://brucelawson.co.uk/?p=16818",
           "author": "Bruce",
           "description": "I’ve been thinking about the increasingly hysterical debate over protecting children from social media, and it strikes me that we’ve got this entirely backwards. Kids haven’t yet managed to vote for Brexit, elect Donald Trump or spend several years forwarding fabricated stories about paedophile rings, secret globalist conspiracies and immigrants receiving free houses. Older people, […]",
@@ -391,6 +391,86 @@
       "feedUrl": "https://calendar.perfplanet.com/feed/",
       "siteUrl": "https://calendar.perfplanet.com",
       "articles": [
+        {
+          "id": "https://calendar.perfplanet.com/?p=3244",
+          "author": "Estela Franco",
+          "description": "Only 35% of Next.js sites have good Core Web Vitals. For comparison, 53% of all sites do. If you look at the top 100k sites only, the gap is 24% against 42%. That number surprised me enough to dig into it. Next.js ships with an impressive list of performance features: static generation, image and script […]",
+          "link": "https://calendar.perfplanet.com/2026/next-js-fast-on-paper-slow-in-the-field/",
+          "publishedOn": "2026-12-31T23:15:42.000Z",
+          "wordCount": null,
+          "title": "Next.js: fast on paper, slow in the field",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3242",
+          "author": "Jenna Zeigen",
+          "description": "Keeping websites and apps loading and running smoothly is a perennial challenge and is essential for creating a great experience for our users and keeping them coming back. AI has changed the way we work, and it can feel like everything is new, performance problems included. So, what’s making performance even harder in the Age […]",
+          "link": "https://calendar.perfplanet.com/2026/client-performance-in-the-age-of-ai/",
+          "publishedOn": "2026-12-31T23:00:52.000Z",
+          "wordCount": null,
+          "title": "Client performance in the age of AI",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3240",
+          "author": "Sander van Surksum",
+          "description": "Next.js can stream a page. The server sends a static shell first, and the slower parts follow later in the same response, each in a Suspense boundary. For visitors this works well, because they see something quickly. But visitors are not the only ones reading the page. Googlebot reads it, and AI systems do too. […]",
+          "link": "https://calendar.perfplanet.com/2026/safe-google-risky-ai-crawlers-streamed-page/",
+          "publishedOn": "2026-12-31T22:49:55.000Z",
+          "wordCount": null,
+          "title": "Safe for Google, risky for AI: what crawlers see of a streamed page",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3239",
+          "author": "Michael Kozicki",
+          "description": "For years, frontend and backend observability have lived in reasonably comfortable parallel universes. Frontend engineers have their Core Web Vitals, waterfalls and JavaScript errors. Backend engineers have their distributed traces, service latency and database queries. And when something goes wrong? Everyone opens a different dashboard. The user, somewhat inconveniently, experiences them as one application. Imagine […]",
+          "link": "https://calendar.perfplanet.com/2026/opentelemetry-browser-frontend-backend/",
+          "publishedOn": "2026-12-31T21:28:47.000Z",
+          "wordCount": null,
+          "title": "OpenTelemetry in the Browser: Bringing Frontend and Backend Together",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3237",
+          "author": "Tsvetan Stoychev",
+          "description": "In 2022, we connected Basicrum to the Web Performance Calendar, and we shared a few findings with the community in this blog post — https://calendar.perfplanet.com/2022/web-performance-calendar-meets-rum/ In this article, I would like to share a bit more about the latest iteration of Basicrum, what trends we see in the RUM data of the Web Performance Calendar […]",
+          "link": "https://calendar.perfplanet.com/2026/rum-a-basicrum-review-of-the-web-performance-calendar/",
+          "publishedOn": "2026-12-31T19:52:16.000Z",
+          "wordCount": null,
+          "title": "RUM: a Basicrum review of the Web Performance Calendar",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3235",
+          "author": "Michael Hladky",
+          "description": "What is CPU profiling and why do we need it? CPU profiling is a technique used to analyze the performance of a program by collecting data about its CPU usage. It helps identify which parts of the code consume the most CPU resources, allowing developers to optimize performance. Create a CPU Profile To create a […]",
+          "link": "https://calendar.perfplanet.com/2026/node-cpu-profiling/",
+          "publishedOn": "2026-12-31T19:39:07.000Z",
+          "wordCount": null,
+          "title": "Node CPU Profiling",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3233",
+          "author": "Sergei Patrakeev",
+          "description": "Hey folks, I’m here to share with you my experience of speeding up WASM modules from several perspectives: building, compressing, caching and loading. My experience can’t cover every small detail of this pretty difficult flow, but when I was facing it for the first time, I found some quite counterintuitive things that can be helpful. […]",
+          "link": "https://calendar.perfplanet.com/2026/delivering-wasm-fast/",
+          "publishedOn": "2026-12-31T19:09:38.000Z",
+          "wordCount": null,
+          "title": "Delivering WASM fast",
+          "imageUrl": null
+        },
+        {
+          "id": "https://calendar.perfplanet.com/?p=3231",
+          "author": "Om Shankar",
+          "description": "At LinkedIn, I designed the LinkedIn Insight Tag. The previous technique was to load a snippet that loaded a tracking image. I replaced it with a JavaScript library that site owners could drop into a page. HTTP Archive’s 2025 crawl found this tag on 221,959 desktop sites. I have never seen most of those pages, […]",
+          "link": "https://calendar.perfplanet.com/2026/what-a-third-party-script-really-costs/",
+          "publishedOn": "2026-12-31T18:51:12.000Z",
+          "wordCount": null,
+          "title": "What a third-party script really costs",
+          "imageUrl": null
+        },
         {
           "id": "https://calendar.perfplanet.com/?p=3227",
           "author": "Ivailo Hristov",
@@ -867,16 +947,6 @@
           "wordCount": null,
           "title": "Taming my social media habits in 2026",
           "imageUrl": null
-        },
-        {
-          "id": "https://cassidoo.co/post/books-for-3-year-old/",
-          "author": null,
-          "description": "My kids love these books, and might be a good fit for the kids in your life, too!",
-          "link": "https://cassidoo.co/post/books-for-3-year-old/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Books my 3-year-old loves",
-          "imageUrl": null
         }
       ]
     },
@@ -1078,26 +1148,6 @@
           "wordCount": 3484,
           "title": "translate3d()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396152",
-          "author": "Geoff Graham",
-          "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/expanded-font-fallbacks/",
-          "publishedOn": "2026-12-02T15:03:43.000Z",
-          "wordCount": 2186,
-          "title": "Expanded Font Fallbacks",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=398844",
-          "author": "Geoff Graham",
-          "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/a/alpha/",
-          "publishedOn": "2026-12-01T17:39:54.000Z",
-          "wordCount": 2947,
-          "title": "alpha()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -1145,16 +1195,6 @@
           "wordCount": null,
           "title": "Web-Perf Wednesday 021 – CrUX’s LCP Improvement Needs an Explanation",
           "imageUrl": null
-        },
-        {
-          "id": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
-          "author": null,
-          "description": "Prebid 11.55 cuts repeated auction and configuration work, while Firefox prepares to stream request bodies without buffering them in full.",
-          "link": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
-          "publishedOn": "2026-12-02T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Web-Perf Wednesday 020 – Prebid Cuts Repeated Auction Work",
-          "imageUrl": null
         }
       ]
     },
@@ -1163,6 +1203,16 @@
       "feedUrl": "https://daverupert.com/atom.xml",
       "siteUrl": "https://daverupert.com",
       "articles": [
+        {
+          "id": "https://daverupert.com/2026/12/damn-ocles/",
+          "author": null,
+          "description": "It’s a secret to everyone! This post is for RSS subscribers only.\nRead more about RSS Club.\n\nThe Sword of Damocles, Guiseppe Piattoli (1785-1807)\n\nThe GAD-7 intake questionnaire is seven question form designed to measure your generalized anxiety over the last two weeks by how often (not at all, several days, most days, nearly every day) you’ve experienced different types of anxious behaviors:\nFeeling nervous, anxious, or on edge\nNot being able to stop or control worrying\nWorrying too much about different things\nTrouble relaxing\nBeing so restless that it’s hard to sit still\nBecoming easily annoyed or irritable\nFeeling afraid something awful might happen\nMy GAD-7 scores are not improving. Even my psychiatrist grimaces with a “yikes” face when I tell her about all the large, looming, unresolv…",
+          "link": "https://daverupert.com/2026/12/damn-ocles/",
+          "publishedOn": "2026-12-31T20:57:00.000Z",
+          "wordCount": null,
+          "title": "Damn. How many swords does this Damocles guy have?",
+          "imageUrl": null
+        },
         {
           "id": "https://daverupert.com/2026/12/vibe-check-44/",
           "author": null,
@@ -1180,6 +1230,16 @@
       "feedUrl": "https://dbushell.com/rss.xml",
       "siteUrl": "https://dbushell.com/blog/",
       "articles": [
+        {
+          "id": "https://dbushell.com/2026/12/31/no-other-choice/",
+          "author": null,
+          "description": "No Other Choice (어쩔수가없다) is a good movie that would’ve benefitted from a shorter runtime. But this is not a movie review. No, this is a moan about software! I’m sneaking it out before 2027 so I can honour a promise to myself to keep my blog fun next year :) My ISP decided to take a few days off this […]",
+          "link": "https://dbushell.com/2026/12/31/no-other-choice/",
+          "publishedOn": "2026-12-31T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Fash-tech, slopware, security theatre, no other choice",
+          "imageUrl": null
+        },
         {
           "id": "https://dbushell.com/2026/12/16/year-in-review/",
           "author": null,
@@ -1312,16 +1372,6 @@
           "publishedOn": "2026-12-08T08:00:00.000Z",
           "wordCount": null,
           "title": "CSS Wrapped 2026",
-          "imageUrl": null
-        },
-        {
-          "id": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
-          "author": null,
-          "description": "Shopify shipped WebMCP tools to every storefront and to Checkout. Here's what they learned, and why it validates the approach behind WebMCP.",
-          "link": "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
-          "publishedOn": "2026-12-02T08:00:00.000Z",
-          "wordCount": null,
-          "title": "Shopify shares lessons from shipping WebMCP at scale",
           "imageUrl": null
         }
       ]
@@ -1479,16 +1529,6 @@
           "wordCount": 446,
           "title": "Writing Accessible Training Instructions for Screen Reader Users",
           "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/writing-accessible-training-instructions-for-screen-reader-users/&screenshot=true&meta=false&embed=screenshot.url"
-        },
-        {
-          "id": "https://ellyloel.com/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/",
-          "author": null,
-          "description": "View link",
-          "link": "https://ellyloel.com/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/",
-          "publishedOn": "2026-12-01T22:05:33.000Z",
-          "wordCount": 422,
-          "title": "The Goblin Market of Access: Why Survival Isn't an Excuse to Impede Others., Sightless Scribbles",
-          "imageUrl": "https://api.microlink.io/?url=https%3A%2F%2Fwww.ellyloel.com%2Fog/the-goblin-market-of-access-why-survival-isnt-an-excuse-to-impede-others-sightless-scribbles/&screenshot=true&meta=false&embed=screenshot.url"
         }
       ]
     },
@@ -1512,16 +1552,6 @@
           "wordCount": 1871,
           "title": "How I think about providing advice and guidance as an accessibility designer",
           "imageUrl": "https://ericwbailey.website/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/share-image-facebook.png"
-        },
-        {
-          "id": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
-          "author": null,
-          "description": "This is an article about user preferences. It is also about the larger framework of decisions designers sit inside of when employing them, and the outcomes that they can create.\nI wrote this article because the power dynamics and downstream effects surrounding user preferences is something multiple accessibility practitioners I know are aware of. My, and their thinking about these dynamics and end results is worth being aware of.\nDiscussing the concerns that surround how user preferences are introduced can also be, ahem, counterproductive to healthy working relationships when brought up in the moment. So, I am writing it out here instead for people to read and digest at their own pace.\nWhat are user preferences?\nFor the uninitiated, user preferences are different modes you can set in your …",
-          "link": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": 1540,
-          "title": "User preferences, exclusion, and understanding what you’re deciding",
-          "imageUrl": "https://ericwbailey.website/img/posts/user-preferences-exclusion-and-understanding-what-youre-deciding/share-image-facebook.png"
         }
       ]
     },
@@ -2029,38 +2059,7 @@
       "title": "Open Web Advocacy\n    RSS Feed",
       "feedUrl": "https://open-web-advocacy.org/feed.xml",
       "siteUrl": "https://open-web-advocacy.org/feed.xml",
-      "articles": [
-        {
-          "id": "https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
-          "author": null,
-          "description": "Apple was legally required to comply with the Digital Markets Act 1,000 days ago. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.\nArticle 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations be effective in achieving their objectives. A compliance measure that leaves 100% of consumers and businesses unable to enjoy their rights to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is demonstrably ineffective and therefore does not comply with the DMA.\nLast Day to Sign\nSigning closes:\n      \n\n      \nThis is a critical opportunity to secure a future in which browsers, browser engines and web…",
-          "link": "https://open-web-advocacy.org/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": null,
-          "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/ja/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
-          "author": null,
-          "description": "Apple was legally required to comply with the Digital Markets Act 1,000 days ago. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.\nArticle 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations be effective in achieving their objectives. A compliance measure that leaves 100% of consumers and businesses unable to enjoy their rights to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is demonstrably ineffective and therefore does not comply with the DMA.\nLast Day to Sign\nSigning closes:\n      \n\n      \nThis is a critical opportunity to secure a future in which browsers, browser engines and web…",
-          "link": "https://open-web-advocacy.org/ja/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": null,
-          "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://open-web-advocacy.org/es/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
-          "author": null,
-          "description": "Apple was legally required to comply with the Digital Markets Act 1,000 days ago. Yet, nearly three years after that deadline, not a single browser vendor has been able to upgrade its existing EU users from Apple's WebKit engine to its own.\nArticle 8(1) of the DMA explicitly requires that the measures implemented by gatekeepers to comply with their obligations be effective in achieving their objectives. A compliance measure that leaves 100% of consumers and businesses unable to enjoy their rights to a fair and competitive ecosystem for browsers, browser engines and web apps on iOS is demonstrably ineffective and therefore does not comply with the DMA.\nLast Day to Sign\nSigning closes:\n      \n\n      \nThis is a critical opportunity to secure a future in which browsers, browser engines and web…",
-          "link": "https://open-web-advocacy.org/es/blog/1000-days-past-the-dma-deadline-why-are-we-still-waiting-for-browser-competition/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": null,
-          "title": "1,000 Days Past the DMA Deadline: Why Are We Still Waiting for Browser Competition?",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Patrick Brosset",
@@ -2193,16 +2192,6 @@
           "wordCount": null,
           "title": "The Index: Issue #209",
           "imageUrl": null
-        },
-        {
-          "id": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
-          "author": "Steve Frenzel",
-          "description": "While I was studying for my DHS Trusted Tester certification, there was one section of the exam that particularly caught my attention: “Topic 3: Flashing.” This section covers how to evaluate flashing content on a website from an accessibility perspective. Here’s the part that made me raise an eyebrow (excerpt from the “Trusted Tester Training for Web 2025” course):\n[…] The Trusted Tester process does not yet have a tool that can check if flashing content is within safe limits. Therefore, if flashing content is found, the Test ID is marked NOT TESTED. There are no options to mark this test as PASS or FAIL.\nThis led me to ask myself: How can people with seizure and vestibular disorders test this step? What about testers who are prone to headaches, dizziness, and nausea? Can automated tools …",
-          "link": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
-          "publishedOn": "2026-12-02T11:55:00.000Z",
-          "wordCount": null,
-          "title": "Testing flashing content for accessibility issues",
-          "imageUrl": null
         }
       ]
     },
@@ -2223,6 +2212,16 @@
       "feedUrl": "https://remysharp.com/feed.xml",
       "siteUrl": "https://remysharp.com",
       "articles": [
+        {
+          "id": "my-2026",
+          "author": null,
+          "description": "Now on my 19th edition of \"My 20xx\" post where I do attempt a bit of reflection to record what I got up to and on the odd occasion try to make a plan for the next year (read: fail to make a plan for the next year).",
+          "link": "https://remysharp.com/2026/12/31/my-2026",
+          "publishedOn": "2026-12-31T00:00:00.000Z",
+          "wordCount": null,
+          "title": "My 2026 [blog]",
+          "imageUrl": null
+        },
         {
           "id": "the-twelve-days-of-murder",
           "author": null,
@@ -2865,16 +2864,6 @@
           "publishedOn": "2026-12-03T00:00:00.000Z",
           "wordCount": null,
           "title": "the xkcd store is back",
-          "imageUrl": null
-        },
-        {
-          "id": "https://xkcd.com/3332/",
-          "author": null,
-          "description": "<img src=\"https://imgs.xkcd.com/comics/dark_water.png\" title=\"The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.\" alt=\"The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.\" />",
-          "link": "https://xkcd.com/3332/",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Dark Water",
           "imageUrl": null
         }
       ]
