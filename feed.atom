@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://brynious.github.io/osmosfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T04:52:49.742Z</updated>
+    <updated>2027-01-02T04:23:05.363Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://brynious.github.io/osmosfeed/index.html"/>
     <link rel="self" href="https://brynious.github.io/osmosfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2026 in review]]></title>
+        <id>https://dracos.co.uk/wrote/2026/</id>
+        <link href="https://dracos.co.uk/wrote/2026/"/>
+        <updated>2027-01-01T10:35:00.000Z</updated>
+        <summary type="html"><![CDATA[Some things I got up to last year]]></summary>
+        <author>
+            <name>Matthew Somerville</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Measuring the impact of branch prediction]]></title>
+        <id>https://samwho.dev/measuring-branch-prediction/</id>
+        <link href="https://samwho.dev/measuring-branch-prediction/"/>
+        <updated>2027-01-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This post
+  includes custom components
+      that
+      need to be viewed on my website. Sorry, I know it's not ideal.]]></summary>
+        <author>
+            <name>samwho.dev</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cover]]></title>
+        <id>https://xkcd.com/3345/</id>
+        <link href="https://xkcd.com/3345/"/>
+        <updated>2027-01-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<img src="https://imgs.xkcd.com/comics/cover.png" title="You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun." alt="You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun." />]]></summary>
+        <author>
+            <name>xkcd.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Next.js: fast on paper, slow in the field]]></title>
         <id>https://calendar.perfplanet.com/?p=3244</id>
@@ -127,6 +160,16 @@ My GAD-7 scores are not improving. Even my psychiatrist grimaces with a “yikes
         <summary type="html"><![CDATA[It’s been another busy year. I’ve been to Brussels three times to speak to the European Commission about Big Tech, and Strasbourg to brief a Member of the European Parliament. There was an epic 2 day meeting between browser vendors, Open Web Advocacy, and Queen of the Digital Markets Act, Lucia Bonova and some of […]]]></summary>
         <author>
             <name>Bruce</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Year, New Horizons (January 2027 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/</id>
+        <link href="https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/"/>
+        <updated>2026-12-31T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
         </author>
     </entry>
     <entry>
@@ -2423,75 +2466,6 @@ Get half price courses]]></summary>
 translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Gabriel Shoyombo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The struggle with the IME composition issue during form submit events]]></title>
-        <id>https://htmhell.dev/adventcalendar/2026/3/</id>
-        <link href="https://htmhell.dev/adventcalendar/2026/3/"/>
-        <updated>2026-12-03T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[by mehm8128
-Many of us in Japan have accidentally submitted a form or a command by pressing Enter while typing. That's not a Japanese-specific problem: it can affect Chinese and Korean users as well.
-So why does it happen? Let's dive into the cause and its solutions.
-The problem
-First, please watch the GIF.
-The user types "標準化団体" (standards organization) with an IME (Input Method Editor). Pressing Enter to confirm the conversion also submits the form.[1]
-
-Chinese, Japanese, and Korean (CJK) users type text with an IME. With an IME, we type the sounds of the words on a keyboard, and the IME converts them into the intended characters. The conversion is called "composition", and the Enter key is typically used to confirm the converted text.
-An IME operates at the OS level, so it works in ever…]]></summary>
-        <author>
-            <name>HTMHell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taming my social media habits in 2026]]></title>
-        <id>https://cassidoo.co/post/social-media-timers/</id>
-        <link href="https://cassidoo.co/post/social-media-timers/"/>
-        <updated>2026-12-03T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I made a resolution this year to actually obey my app limits on my phone... and it went well!]]></summary>
-        <author>
-            <name>Cassidy Williams</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[8-Bit Nostalgia Meets Modern CSS: My ZX Spectrum Blog Theme]]></title>
-        <id>https://nooshu.com/blog/2026/12/03/8-bit-nostalgia-meets-modern-css-my-zx-spectrum-blog-theme/</id>
-        <link href="https://nooshu.com/blog/2026/12/03/8-bit-nostalgia-meets-modern-css-my-zx-spectrum-blog-theme/"/>
-        <updated>2026-12-03T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A couple of months ago, I decided my blog needed a little more personality than the usual light and dark themes. I started experimenting with themes inspired by early monochrome computer terminals, beginning with the familiar green-on-black display, reminiscent of the command line I spend far too much time staring at as a web developer. That was soon followed by an amber variation, once common in computing, finance, and industrial systems, and perhaps more recognisable today from the Pip-Boy interface in Fallout. They looked good, I love their simplicity, but they're hardly groundbreaking.
-Then, during a conversation with my youngest son about the computer games I played growing up, inspiration struck. Why not create themes inspired by retro computers and gaming? I started with the distinc…]]></summary>
-        <author>
-            <name>Matt Hobbs</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[the xkcd store is back]]></title>
-        <id>https://store.xkcd.com/</id>
-        <link href="https://store.xkcd.com/"/>
-        <updated>2026-12-03T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<a href="https://store.xkcd.com/"><img src="https://imgs.xkcd.com/store_news/news_back.png" srcset="https://imgs.xkcd.com/store_news/news_back_2x.png 2x" alt="The xkcd store is back, with shirts, stickers, and posters for sale." title="xkcd store news" /></ a>]]></summary>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quick Holiday Project: Mashed Potatoes]]></title>
-        <id>https://chriscoyier.net/?p=30012</id>
-        <link href="https://chriscoyier.net/2026/12/02/quick-holiday-project-mashed-potatoes/"/>
-        <updated>2026-12-02T21:23:22.000Z</updated>
-        <summary type="html"><![CDATA[I was in charge of the mashed potatoes for Thanksgiving. I watched the swearing guy’s advice. I read the New York Times Cooking stuff. I called my mom. I wrote up my own notes. And then I passed what I had to CodePen AI to make a little recipe website, which it was happy to […]]]></summary>
-        <author>
-            <name>Chris Coyier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Welcome to the UX Speed Museum]]></title>
-        <id>https://calendar.perfplanet.com/?p=3181</id>
-        <link href="https://calendar.perfplanet.com/2026/welcome-to-the-ux-speed-museum/"/>
-        <updated>2026-12-02T18:49:59.000Z</updated>
-        <summary type="html"><![CDATA[Many of us have spent years trying to convince our organizations to invest in a strange tech field called “web performance”. The three-letter abbreviation soup is hard for the best of us to memorize and understand, and we hope that through numbers we will convince people to make the right decision. Being engineers, we believe […]]]></summary>
-        <author>
-            <name>Sergey Chernyshev</name>
         </author>
     </entry>
     <entry>
